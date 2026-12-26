@@ -12,7 +12,7 @@
   { "id": "l2", "who": ["tango"], "beat": 1, "act": "out of breath, impressed", "en": "He's fast. He's very fast!", "es": "Es rápido. ¡Es rapidísimo!" },
   { "id": "l3", "who": ["pip"], "beat": 1, "act": "admiring, innocent", "en": "He's so handsome!", "es": "¡Es muy lindo!" },
   { "id": "l4", "who": ["tango"], "beat": 1, "act": "flattered, suddenly shy", "en": "Do you think so?", "es": "¿Te parece?" },
-  { "id": "l5", "who": ["tango"], "beat": 2, "act": "triumphant, over the top", "en": "He ran away! I won!", "es": "¡Se escapó! ¡Gané!" },
+  { "id": "l5", "who": ["tango"], "beat": 2, "act": "triumphant, over the top", "en": "He ran away! I am the winner!", "es": "¡Se escapó! ¡Gané!" },
   { "id": "l6", "who": ["tango"], "beat": 3, "act": "short terrified yelp", "en": "He's back!", "es": "¡Volvió!" },
   { "id": "l7", "who": ["bento"], "beat": 3, "act": "completely calm, mildly interested", "en": "That one has an orange too.", "es": "Ese también tiene una naranja." }
  ]
