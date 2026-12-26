@@ -5,3 +5,5 @@ test('release times: right day, right language, never one in use', () => { const
 test('uploads are private until their time and always made for kids', () => { const s = status('public', '2027-01-01T21:00:00Z'); assert.equal(s.privacyStatus, 'private'); assert.equal(s.selfDeclaredMadeForKids, true); });
 test('every queued video has clean titles in one language', () => { for (const i of Q.items) for (const l of LANGS) assert.ok(meta(i.id, l).title); });
 test('subtitles never overlap and hide the acting notes', () => { const t = srt(it.id, 'en', [{ key: 'l3-bento', at: 1, len: 2 }, { key: 'l4-leo', at: 3.1, len: 1 }]); assert.match(t, /00:00:01,000 --> 00:00:03,060\nNo\. You see a lamp\./); assert.ok(!/</.test(t)); });
+
+test('a long video never asks for voices of its own', () => { const long = { id: 'long01-crazy-day', scene: 'card', parts: ['sh04-the-toast-machine'] }; assert.notEqual(stage(long, 'en', () => false, {}), 'voices'); assert.notEqual(stage(long, 'xx', () => false, {}), 'voices'); });
