@@ -3,10 +3,11 @@ name: Channel
 on:
   workflow_dispatch:
     inputs:
-      action: { type: choice, options: [read, old-videos, setup], default: read }
+      action: { type: choice, options: [read, old-videos, setup, reschedule, hide-old-playlist], default: read }
       privacy: { type: choice, options: [private, public], default: private }
       apply: { type: boolean, default: false }
-permissions: { contents: read }
+permissions: { contents: write }
+concurrency: { group: flow, cancel-in-progress: false }
 jobs:
   channel:
     runs-on: ubuntu-latest
@@ -23,3 +24,10 @@ jobs:
         run: node tools/old-videos.mjs ${{ inputs.privacy }} ${{ inputs.apply && '--apply' || '' }}
       - if: inputs.action == 'setup'
         run: node tools/channel-setup.mjs ${{ inputs.apply && '--apply' || '' }}
+      - if: inputs.action == 'hide-old-playlist'
+        run: node tools/flow.mjs hide-playlist "Tutoriales Minecraft 1.8" ${{ inputs.apply && '--apply' || '' }}
+      - if: inputs.action == 'reschedule'
+        run: |
+          node tools/flow.mjs reschedule ${{ inputs.apply && '--apply' || '' }}
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data; git diff --cached --quiet || { git commit -qm "chore: new release times [skip ci]"; git pull -q --rebase; git push -q; }

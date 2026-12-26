@@ -54,5 +54,35 @@
     "Tilonga"
    ]
   }
+ },
+ "sh02-do-not-wake-bento": {
+  "en": {
+   "title": "Shhh! Do Not Wake Bento 😴 | Tilonga",
+   "description": "Bento fell asleep on the ball. Tango and Pip only have to get it back without a sound. How hard can it be?\n\nTilonga: four animals live on the rooftops and look after the city."
+  },
+  "es": {
+   "title": "¡Shhh! No despierten a Bento 😴 | Tilonga",
+   "description": "Bento se durmió arriba de la pelota. Tango y Pip tienen que recuperarla sin hacer ruido. ¿Qué puede salir mal?\n\nTilonga: cuatro animales viven en los tejados y cuidan la ciudad."
+  },
+  "tags": {
+   "en": [
+    "cartoon",
+    "funny animals",
+    "capybara",
+    "do not wake",
+    "puppy",
+    "raccoon",
+    "Tilonga"
+   ],
+   "es": [
+    "dibujos animados",
+    "animales graciosos",
+    "carpincho",
+    "no despertar",
+    "perrito",
+    "mapache",
+    "Tilonga"
+   ]
+  }
  }
 }
