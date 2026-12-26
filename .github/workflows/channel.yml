@@ -33,4 +33,5 @@ jobs:
           git add data; git diff --cached --quiet || { git commit -qm "chore: new release times [skip ci]"; git pull -q --rebase; git push -q; }
       - if: inputs.action == 'ears'
         env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}" }
-        run: node tools/ears.mjs sh02-do-not-wake-bento sh03-the-brave-dog sh04-the-toast-machine
+        run: |
+          for x in sh03-the-brave-dog:en sh04-the-toast-machine:es sh04-the-toast-machine:en; do node tools/ears.mjs $x > /tmp/$x.txt 2>&1 & done; wait; cat /tmp/sh0*.txt
