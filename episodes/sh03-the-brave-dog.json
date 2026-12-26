@@ -1,95 +1,19 @@
 {
  "id": "sh03-the-brave-dog",
- "title": {
-  "en": "The Dog in the Window",
-  "es": "El perro de la ventana"
- },
+ "title": { "en": "The Dog in the Window", "es": "El perro de la ventana" },
  "cast": {
-  "tango": [
-   "Puck",
-   "Tango, a young stray dog, brave and breathless. He smiles while he talks and always rushes."
-  ],
-  "pip": [
-   "Leda",
-   "Pip, a tiny baby raccoon. High, sweet, eager and fast, never shrill."
-  ],
-  "bento": [
-   "Algenib",
-   "Bento, a huge calm capybara. Very deep, slow and warm, almost asleep. Never in a hurry."
-  ]
+  "tango": ["Puck", "young, breathless, eager"],
+  "pip": ["Leda", "tiny, sweet, bubbling with excitement"],
+  "bento": ["Algenib", "very deep, very slow, warm, half asleep"]
  },
- "beats": [
-  {
-   "at": 0,
-   "name": "A rival"
-  },
-  {
-   "at": 5,
-   "name": "The duel"
-  },
-  {
-   "at": 16,
-   "name": "The defeat"
-  },
-  {
-   "at": 22,
-   "name": "Another one"
-  }
- ],
+ "beats": [ { "at": 0, "name": "A rival" }, { "at": 5, "name": "The duel" }, { "at": 16, "name": "The defeat" }, { "at": 22, "name": "Another one" } ],
  "lines": [
-  {
-   "id": "l1",
-   "who": [
-    "tango"
-   ],
-   "beat": 0,
-   "en": "Hey! Who's that dog?",
-   "es": "¡Ey! ¿Quién es ese perro?"
-  },
-  {
-   "id": "l2",
-   "who": [
-    "tango"
-   ],
-   "beat": 1,
-   "en": "He's fast. He's very fast!",
-   "es": "Es rápido. ¡Es rapidísimo!"
-  },
-  {
-   "id": "l3",
-   "who": [
-    "pip"
-   ],
-   "beat": 1,
-   "en": "He's so handsome!",
-   "es": "¡Es muy lindo!"
-  },
-  {
-   "id": "l4",
-   "who": [
-    "tango"
-   ],
-   "beat": 1,
-   "en": "Do you think so?",
-   "es": "¿Te parece?"
-  },
-  {
-   "id": "l5",
-   "who": [
-    "tango"
-   ],
-   "beat": 2,
-   "en": "He ran away! I won!",
-   "es": "¡Se escapó! ¡Gané!"
-  },
-  {
-   "id": "l6",
-   "who": [
-    "bento"
-   ],
-   "beat": 3,
-   "en": "That one has an orange too.",
-   "es": "Ese también tiene una naranja."
-  }
+  { "id": "l1", "who": ["tango"], "beat": 0, "act": "suspicious, protective, a little puffed up", "en": "Hey! Who's that dog?", "es": "¡Ey! ¿Quién es ese perro?" },
+  { "id": "l2", "who": ["tango"], "beat": 1, "act": "out of breath, impressed", "en": "He's fast. He's very fast!", "es": "Es rápido. ¡Es rapidísimo!" },
+  { "id": "l3", "who": ["pip"], "beat": 1, "act": "admiring, innocent", "en": "He's so handsome!", "es": "¡Es muy lindo!" },
+  { "id": "l4", "who": ["tango"], "beat": 1, "act": "flattered, suddenly shy", "en": "Do you think so?", "es": "¿Te parece?" },
+  { "id": "l5", "who": ["tango"], "beat": 2, "act": "triumphant, over the top", "en": "He ran away! I won!", "es": "¡Se escapó! ¡Gané!" },
+  { "id": "l6", "who": ["tango"], "beat": 3, "act": "short terrified yelp", "en": "He's back!", "es": "¡Volvió!" },
+  { "id": "l7", "who": ["bento"], "beat": 3, "act": "completely calm, mildly interested", "en": "That one has an orange too.", "es": "Ese también tiene una naranja." }
  ]
 }

@@ -84,5 +84,65 @@
     "Tilonga"
    ]
   }
+ },
+ "sh03-the-brave-dog": {
+  "en": {
+   "title": "Who Is That Dog?! 🐶 | Tilonga",
+   "description": "Tango finds a dog in the window who copies everything he does. He is very fast. And very handsome.\n\nTilonga: four animals live on the rooftops and look after the city."
+  },
+  "es": {
+   "title": "¿Quién es ese perro? 🐶 | Tilonga",
+   "description": "Tango encuentra en la ventana un perro que le copia todo. Es rapidísimo. Y muy lindo.\n\nTilonga: cuatro animales viven en los tejados y cuidan la ciudad."
+  },
+  "tags": {
+   "en": [
+    "cartoon",
+    "funny animals",
+    "puppy",
+    "mirror",
+    "reflection",
+    "capybara",
+    "Tilonga"
+   ],
+   "es": [
+    "dibujos animados",
+    "animales graciosos",
+    "perrito",
+    "espejo",
+    "reflejo",
+    "carpincho",
+    "Tilonga"
+   ]
+  }
+ },
+ "sh04-the-toast-machine": {
+  "en": {
+   "title": "The Perfect Toast 🍞 | Tilonga",
+   "description": "Oliva's new machine makes one perfect toast. Just one. Probably.\n\nTilonga: four animals live on the rooftops and look after the city."
+  },
+  "es": {
+   "title": "La tostada perfecta 🍞 | Tilonga",
+   "description": "La nueva máquina de Oliva hace una tostada perfecta. Una sola. Seguramente.\n\nTilonga: cuatro animales viven en los tejados y cuidan la ciudad."
+  },
+  "tags": {
+   "en": [
+    "cartoon",
+    "funny animals",
+    "toast",
+    "invention",
+    "capybara",
+    "cat",
+    "Tilonga"
+   ],
+   "es": [
+    "dibujos animados",
+    "animales graciosos",
+    "tostada",
+    "invento",
+    "carpincho",
+    "gatita",
+    "Tilonga"
+   ]
+  }
  }
 }

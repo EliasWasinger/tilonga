@@ -1,99 +1,19 @@
 {
  "id": "sh04-the-toast-machine",
- "title": {
-  "en": "The Perfect Toast",
-  "es": "La tostada perfecta"
- },
+ "title": { "en": "The Perfect Toast", "es": "La tostada perfecta" },
  "cast": {
-  "oliva": [
-   "Kore",
-   "Oliva, an elegant cat inventor. Dry, precise, deadpan. She never admits a mistake."
-  ],
-  "pip": [
-   "Leda",
-   "Pip, a tiny baby raccoon. High, sweet, eager and fast, never shrill."
-  ],
-  "tango": [
-   "Puck",
-   "Tango, a young stray dog, brave and breathless. He smiles while he talks and always rushes."
-  ],
-  "bento": [
-   "Algenib",
-   "Bento, a huge calm capybara. Very deep, slow and warm, almost asleep. Never in a hurry."
-  ]
+  "tango": ["Puck", "young, breathless, eager"],
+  "pip": ["Leda", "tiny, sweet, bubbling with excitement"],
+  "oliva": ["Kore", "clever, elegant, dry"],
+  "bento": ["Algenib", "very deep, very slow, warm, half asleep"]
  },
- "beats": [
-  {
-   "at": 0,
-   "name": "The machine"
-  },
-  {
-   "at": 6,
-   "name": "Up"
-  },
-  {
-   "at": 15,
-   "name": "Down"
-  },
-  {
-   "at": 23,
-   "name": "The last one"
-  }
- ],
+ "beats": [ { "at": 0, "name": "The machine" }, { "at": 6, "name": "Up" }, { "at": 15, "name": "Down" }, { "at": 23, "name": "The last one" } ],
  "lines": [
-  {
-   "id": "l1",
-   "who": [
-    "oliva"
-   ],
-   "beat": 0,
-   "en": "One perfect toast. Watch.",
-   "es": "Una tostada perfecta. Miren."
-  },
-  {
-   "id": "l2",
-   "who": [
-    "pip"
-   ],
-   "beat": 1,
-   "en": "Is it coming back?",
-   "es": "¿Va a volver?"
-  },
-  {
-   "id": "l3",
-   "who": [
-    "oliva"
-   ],
-   "beat": 1,
-   "en": "Naturally.",
-   "es": "Naturalmente."
-  },
-  {
-   "id": "l4",
-   "who": [
-    "tango"
-   ],
-   "beat": 2,
-   "en": "You said one toast!",
-   "es": "¡Dijiste una tostada!"
-  },
-  {
-   "id": "l5",
-   "who": [
-    "oliva"
-   ],
-   "beat": 2,
-   "en": "One each.",
-   "es": "Una para cada uno."
-  },
-  {
-   "id": "l6",
-   "who": [
-    "bento"
-   ],
-   "beat": 3,
-   "en": "Now it is perfect.",
-   "es": "Ahora sí, perfecta."
-  }
+  { "id": "l1", "who": ["oliva"], "beat": 0, "act": "proud inventor, elegant", "en": "One perfect toast. Watch.", "es": "Una tostada perfecta. Miren." },
+  { "id": "l2", "who": ["pip"], "beat": 1, "act": "small worried voice, looking up", "en": "Is it coming back?", "es": "¿Va a volver?" },
+  { "id": "l3", "who": ["oliva"], "beat": 1, "act": "very dry, hiding doubt", "en": "Naturally.", "es": "Naturalmente." },
+  { "id": "l4", "who": ["tango"], "beat": 2, "act": "shouting over the noise", "en": "You said one toast!", "es": "¡Dijiste una tostada!" },
+  { "id": "l5", "who": ["oliva"], "beat": 2, "act": "smug, refuses to admit anything", "en": "One each.", "es": "Una para cada uno." },
+  { "id": "l6", "who": ["bento"], "beat": 3, "act": "deeply satisfied", "en": "Now it is perfect.", "es": "Ahora sí, perfecta." }
  ]
 }
