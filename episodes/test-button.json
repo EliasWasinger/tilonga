@@ -1,0 +1,8 @@
+{"id":"test-button","title":{"en":"Don't Press the Button!","es":"¡No aprietes el botón!"},
+"cast":{"oliva":["Kore","An elegant cat inventor in a funny cartoon. Dry, precise, deadpan, proud. Natural acting."],"pip":["Leda","A tiny baby raccoon in a funny cartoon. High, sweet, eager, whispering with excitement, never shrill."],"bento":["Algenib","A huge calm capybara in a funny cartoon. Very deep, very slow, warm, almost asleep."]},
+"lines":[{"id":"l1","who":["oliva"],"en":"My new flying machine. Nobody touches it.","es":"Mi nueva máquina voladora. Que nadie la toque."},
+{"id":"l2","who":["pip"],"en":"Can I press the button?","es":"¿Puedo apretar el botón?"},
+{"id":"l3","who":["oliva"],"en":"No, Pip. Absolutely not.","es":"No, Pip. De ninguna manera."},
+{"id":"l4","who":["pip"],"en":"Not even... a little bit?","es":"¿Ni siquiera... un poquito?"},
+{"id":"l5","who":["bento"],"en":"Hmm. What a nice view.","es":"Mmm. Qué linda vista."},
+{"id":"l6","who":["oliva"],"en":"I meant to do that.","es":"Eso fue a propósito."}]}

@@ -1,0 +1,11 @@
+{"id":"button2","title":{"en":"Don't Press the Button!","es":"¡No aprietes el botón!"},
+"cast":{"oliva":["Kore","elegant, dry, theatrical"],"pip":["Leda","tiny, sweet, bubbling with excitement"],"bento":["Algenib","very deep, very slow, warm, half asleep"]},
+"lines":[
+{"id":"l1","who":["oliva"],"act":"grand and showing off, then a sharp warning","en":"Behold! <short pause> My new flying machine. Nobody... touches it.","es":"¡Contemplen! <short pause> Mi nueva máquina voladora. Que nadie... la toque."},
+{"id":"l2","who":["pip"],"act":"amazed, bursting with excitement, quick","en":"<gasp> Ooooh! Can I press the button?","es":"<gasp> ¡Uuuuh! ¿Puedo apretar el botón?"},
+{"id":"l3","who":["oliva"],"act":"flat, icy, each word separate","en":"No, Pip. Ab-so-lute-ly not.","es":"No, Pip. De ninguna manera."},
+{"id":"l4","who":["pip"],"act":"begging softly, almost a whisper, irresistible","en":"Not even... a teeny, tiny bit?","es":"¿Ni siquiera... un poquitito?"},
+{"id":"l5","who":["oliva"],"act":"shouting in panic, stretched out","en":"PIIIIIP!","es":"¡PIIIIIP!"},
+{"id":"l6","who":["bento"],"act":"peaceful, delighted, in no hurry at all","en":"Mmmm. <short pause> What a lovely view.","es":"Mmmm. <short pause> Qué linda vista."},
+{"id":"l7","who":["pip"],"act":"caught red-handed, then a naughty little giggle","en":"Oops! <giggle>","es":"¡Uy! <giggle>"},
+{"id":"l8","who":["oliva"],"act":"embarrassed, recovering dignity, pretending","en":"<throat-clearing> I... meant to do that.","es":"<throat-clearing> Eso... fue a propósito."}]}

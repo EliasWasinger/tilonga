@@ -1,0 +1,299 @@
+{
+ "id": "ep02-the-shiny-thief",
+ "title": {
+  "en": "Who Took the Shine?",
+  "es": "¿Quién se llevó el brillo?"
+ },
+ "cast": {
+  "mayor": [
+   "Iapetus",
+   "The Mayor, pompous and nasal, always one step from panic."
+  ],
+  "oliva": [
+   "Kore",
+   "Oliva, an elegant cat inventor. Dry, precise, deadpan. She never admits a mistake."
+  ],
+  "tango": [
+   "Puck",
+   "Tango, a young stray dog, brave and breathless. He smiles while he talks and always rushes."
+  ],
+  "pip": [
+   "Leda",
+   "Pip, a tiny baby raccoon. High, sweet, eager and fast, never shrill."
+  ],
+  "bento": [
+   "Algenib",
+   "Bento, a huge calm capybara. Very deep, slow and warm, almost asleep. Never in a hurry."
+  ],
+  "cuca": [
+   "Aoede",
+   "Cuca, a proud magpie who is secretly worried."
+  ]
+ },
+ "beats": [
+  {
+   "at": 0,
+   "name": "Cold open"
+  },
+  {
+   "at": 12,
+   "name": "The accident"
+  },
+  {
+   "at": 35,
+   "name": "Title sting"
+  },
+  {
+   "at": 40,
+   "name": "Try 1: Tango accuses"
+  },
+  {
+   "at": 80,
+   "name": "Try 2: Oliva's trap"
+  },
+  {
+   "at": 120,
+   "name": "Song: \"Who Took the Shine?\" / \"¿Quién se llevó el brillo?\""
+  },
+  {
+   "at": 145,
+   "name": "Stop and think"
+  },
+  {
+   "at": 170,
+   "name": "Try 3: listen first"
+  },
+  {
+   "at": 215,
+   "name": "Payoff"
+  }
+ ],
+ "lines": [
+  {
+   "id": "l1",
+   "who": [
+    "mayor"
+   ],
+   "beat": 0,
+   "en": "Citizens! Behold my golden medal!",
+   "es": "¡Ciudadanos! ¡Admiren mi medalla de oro!"
+  },
+  {
+   "id": "l2",
+   "who": [
+    "mayor"
+   ],
+   "beat": 0,
+   "en": "This is not my medal.",
+   "es": "Esta no es mi medalla."
+  },
+  {
+   "id": "l3",
+   "who": [
+    "oliva"
+   ],
+   "beat": 1,
+   "en": "Someone took everything that shines.",
+   "es": "Alguien se llevó todo lo que brilla."
+  },
+  {
+   "id": "l4",
+   "who": [
+    "tango"
+   ],
+   "beat": 1,
+   "en": "A mystery! My nose knows!",
+   "es": "¡Un misterio! ¡Mi nariz no falla!"
+  },
+  {
+   "id": "l5",
+   "who": [
+    "mayor"
+   ],
+   "beat": 3,
+   "en": "A mask! A thief wears a mask!",
+   "es": "¡Un antifaz! ¡Los ladrones usan antifaz!"
+  },
+  {
+   "id": "l6",
+   "who": [
+    "pip"
+   ],
+   "beat": 3,
+   "en": "It's not a mask. It's my face.",
+   "es": "No es un antifaz. Es mi cara."
+  },
+  {
+   "id": "l7",
+   "who": [
+    "tango"
+   ],
+   "beat": 3,
+   "en": "But... the spoon?",
+   "es": "Pero... ¿y la cuchara?"
+  },
+  {
+   "id": "l8",
+   "who": [
+    "pip"
+   ],
+   "beat": 3,
+   "en": "It's for my yogurt.",
+   "es": "Es para mi yogur."
+  },
+  {
+   "id": "l9",
+   "who": [
+    "bento"
+   ],
+   "beat": 3,
+   "en": "Hmm. Bad idea.",
+   "es": "Mmm. Mala idea."
+  },
+  {
+   "id": "l10",
+   "who": [
+    "oliva"
+   ],
+   "beat": 4,
+   "en": "The thief will come. And... click!",
+   "es": "El ladrón vendrá. Y... ¡clic!"
+  },
+  {
+   "id": "l11",
+   "who": [
+    "oliva"
+   ],
+   "beat": 4,
+   "en": "I meant to catch us.",
+   "es": "Quería atraparnos a nosotros."
+  },
+  {
+   "id": "l12",
+   "who": [
+    "tango"
+   ],
+   "beat": 6,
+   "en": "I blamed you without knowing. I'm sorry.",
+   "es": "Te culpé sin saber. Perdóname."
+  },
+  {
+   "id": "l13",
+   "who": [
+    "pip"
+   ],
+   "beat": 6,
+   "en": "It hurt here.",
+   "es": "Me dolió aquí."
+  },
+  {
+   "id": "l14",
+   "who": [
+    "pip"
+   ],
+   "beat": 6,
+   "en": "Look. Black and white. Who has feathers like this?",
+   "es": "Mira. Blanca y negra. ¿Quién tiene plumas así?"
+  },
+  {
+   "id": "l15",
+   "who": [
+    "tango",
+    "pip"
+   ],
+   "beat": 6,
+   "en": "A BIRD!",
+   "es": "¡UN PÁJARO!"
+  },
+  {
+   "id": "l16",
+   "who": [
+    "mayor"
+   ],
+   "beat": 7,
+   "en": "Thief!",
+   "es": "¡Ladrona!"
+  },
+  {
+   "id": "l17",
+   "who": [
+    "pip"
+   ],
+   "beat": 7,
+   "en": "Wait! Let's ask first.",
+   "es": "¡Esperen! Primero preguntemos."
+  },
+  {
+   "id": "l18",
+   "who": [
+    "pip"
+   ],
+   "beat": 7,
+   "en": "Why do you need the shine?",
+   "es": "¿Para qué necesitas el brillo?"
+  },
+  {
+   "id": "l19",
+   "who": [
+    "cuca"
+   ],
+   "beat": 7,
+   "en": "My little brother can't find his way home.",
+   "es": "Mi hermanito no encuentra el camino a casa."
+  },
+  {
+   "id": "l20",
+   "who": [
+    "cuca"
+   ],
+   "beat": 7,
+   "en": "The lighthouse is broken.",
+   "es": "El faro está roto."
+  },
+  {
+   "id": "l21",
+   "who": [
+    "bento"
+   ],
+   "beat": 7,
+   "en": "We help.",
+   "es": "Ayudamos."
+  },
+  {
+   "id": "l22",
+   "who": [
+    "pip"
+   ],
+   "beat": 7,
+   "en": "Now!",
+   "es": "¡Ahora!"
+  },
+  {
+   "id": "l23",
+   "who": [
+    "mayor"
+   ],
+   "beat": 8,
+   "en": "Pip, this medal is for you.",
+   "es": "Pip, esta medalla es para ti."
+  },
+  {
+   "id": "l24",
+   "who": [
+    "pip"
+   ],
+   "beat": 8,
+   "en": "It's the best medal ever.",
+   "es": "Es la mejor medalla del mundo."
+  },
+  {
+   "id": "l25",
+   "who": [
+    "bento"
+   ],
+   "beat": 8,
+   "en": "Shhh.",
+   "es": "Shhh."
+  }
+ ]
+}

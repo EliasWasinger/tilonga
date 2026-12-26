@@ -1,0 +1,115 @@
+{
+ "id": "sh01-hide-and-seek",
+ "title": {
+  "en": "The Best Hiding Spot",
+  "es": "El mejor escondite"
+ },
+ "cast": {
+  "leo": [
+   "Zephyr",
+   "bright, playful, confident"
+  ],
+  "tango": [
+   "Puck",
+   "young, breathless, eager"
+  ],
+  "bento": [
+   "Algenib",
+   "very deep, very slow, warm, half asleep"
+  ],
+  "pip": [
+   "Leda",
+   "tiny, sweet, bubbling with excitement"
+  ]
+ },
+ "beats": [
+  {
+   "at": 0,
+   "name": "The count"
+  },
+  {
+   "at": 5,
+   "name": "The lamp post"
+  },
+  {
+   "at": 12,
+   "name": "Leo looks"
+  },
+  {
+   "at": 18,
+   "name": "The switch"
+  }
+ ],
+ "lines": [
+  {
+   "id": "l1",
+   "who": [
+    "leo"
+   ],
+   "beat": 0,
+   "act": "counting aloud, playful, then a loud happy call",
+   "en": "Eight... nine... ten! Ready or not!",
+   "es": "Ocho... nueve... ¡diez! ¡Allá voy!"
+  },
+  {
+   "id": "l2",
+   "who": [
+    "tango"
+   ],
+   "beat": 1,
+   "act": "loud urgent whisper, amused",
+   "en": "Bento! I can see you!",
+   "es": "¡Bento! ¡Te veo!"
+  },
+  {
+   "id": "l3",
+   "who": [
+    "bento"
+   ],
+   "beat": 1,
+   "act": "deadpan, completely calm",
+   "en": "No. <short pause> You see a lamp.",
+   "es": "No. <short pause> Ves un farol."
+  },
+  {
+   "id": "l4",
+   "who": [
+    "leo"
+   ],
+   "beat": 2,
+   "act": "suspicious hum, then honestly delighted",
+   "en": "Hmmm... <short pause> Nice lamp!",
+   "es": "Mmm... <short pause> ¡Qué lindo farol!"
+  },
+  {
+   "id": "l5",
+   "who": [
+    "tango"
+   ],
+   "beat": 2,
+   "act": "outraged disbelief",
+   "en": "Lamp?!",
+   "es": "¿¡Farol!?"
+  },
+  {
+   "id": "l6",
+   "who": [
+    "pip"
+   ],
+   "beat": 3,
+   "act": "soft sweet bedtime voice",
+   "en": "Night night, lamp!",
+   "es": "¡Buenas noches, farol!"
+  },
+  {
+   "id": "l7",
+   "who": [
+    "bento"
+   ],
+   "beat": 3,
+   "act": "smug, sleepy, very quiet",
+   "en": "Works every time.",
+   "es": "Nunca falla."
+  }
+ ]
+}

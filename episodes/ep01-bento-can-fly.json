@@ -1,0 +1,323 @@
+{
+ "id": "ep01-bento-can-fly",
+ "title": {
+  "en": "Bento Can Fly",
+  "es": "Bento vuela"
+ },
+ "cast": {
+  "bento": [
+   "Algenib",
+   "Bento, a huge calm capybara. Very deep, slow and warm, almost asleep. Never in a hurry."
+  ],
+  "tango": [
+   "Puck",
+   "Tango, a young stray dog, brave and breathless. He smiles while he talks and always rushes."
+  ],
+  "mayor": [
+   "Iapetus",
+   "The Mayor, pompous and nasal, always one step from panic."
+  ],
+  "pip": [
+   "Leda",
+   "Pip, a tiny baby raccoon. High, sweet, eager and fast, never shrill."
+  ],
+  "oliva": [
+   "Kore",
+   "Oliva, an elegant cat inventor. Dry, precise, deadpan. She never admits a mistake."
+  ],
+  "leo": [
+   "Zephyr",
+   "Leo, a confident and kind seven year old boy."
+  ],
+  "rosa": [
+   "Gacrux",
+   "Rosa, a warm baker in her sixties who laughs easily."
+  ]
+ },
+ "beats": [
+  {
+   "at": 0,
+   "name": "Cold open"
+  },
+  {
+   "at": 12,
+   "name": "The accident"
+  },
+  {
+   "at": 35,
+   "name": "Title sting"
+  },
+  {
+   "at": 40,
+   "name": "Try 1: Tango runs"
+  },
+  {
+   "at": 80,
+   "name": "Try 2: Oliva's machine"
+  },
+  {
+   "at": 120,
+   "name": "Song: \"Up, Up, Bento!\" / \"¡Sube, Bento!\""
+  },
+  {
+   "at": 145,
+   "name": "Stop and think"
+  },
+  {
+   "at": 170,
+   "name": "Try 3: all together"
+  },
+  {
+   "at": 215,
+   "name": "Payoff"
+  }
+ ],
+ "lines": [
+  {
+   "id": "l1",
+   "who": [
+    "bento"
+   ],
+   "beat": 0,
+   "en": "Hello.",
+   "es": "Hola."
+  },
+  {
+   "id": "l2",
+   "who": [
+    "tango"
+   ],
+   "beat": 0,
+   "en": "Let me explain!",
+   "es": "¡Puedo explicarlo!"
+  },
+  {
+   "id": "l3",
+   "who": [
+    "mayor"
+   ],
+   "beat": 1,
+   "en": "My party balloon! Nobody touch it!",
+   "es": "¡El globo de mi fiesta! ¡Que nadie lo toque!"
+  },
+  {
+   "id": "l4",
+   "who": [
+    "pip"
+   ],
+   "beat": 1,
+   "en": "That knot is very tight. I can help!",
+   "es": "Ese nudo está muy apretado. ¡Yo ayudo!"
+  },
+  {
+   "id": "l5",
+   "who": [
+    "pip"
+   ],
+   "beat": 1,
+   "en": "...Less tight now.",
+   "es": "...Ya no está apretado."
+  },
+  {
+   "id": "l6",
+   "who": [
+    "tango"
+   ],
+   "beat": 3,
+   "en": "Don't worry, Bento! I'm fast!",
+   "es": "¡Tranquilo, Bento! ¡Soy rápido!"
+  },
+  {
+   "id": "l7",
+   "who": [
+    "bento"
+   ],
+   "beat": 3,
+   "en": "No rush.",
+   "es": "Sin apuro."
+  },
+  {
+   "id": "l8",
+   "who": [
+    "tango"
+   ],
+   "beat": 3,
+   "en": "Oh. Now we are two.",
+   "es": "Ay. Ahora somos dos."
+  },
+  {
+   "id": "l9",
+   "who": [
+    "oliva"
+   ],
+   "beat": 4,
+   "en": "The wind will push him down.",
+   "es": "El viento lo empujará hacia abajo."
+  },
+  {
+   "id": "l10",
+   "who": [
+    "pip"
+   ],
+   "beat": 4,
+   "en": "Can I press the button?",
+   "es": "¿Aprieto el botón?"
+  },
+  {
+   "id": "l11",
+   "who": [
+    "oliva"
+   ],
+   "beat": 4,
+   "en": "No.",
+   "es": "No."
+  },
+  {
+   "id": "l12",
+   "who": [
+    "oliva"
+   ],
+   "beat": 4,
+   "en": "I meant to do that.",
+   "es": "Eso fue a propósito."
+  },
+  {
+   "id": "l13",
+   "who": [
+    "bento"
+   ],
+   "beat": 6,
+   "en": "Hungry.",
+   "es": "Hambre."
+  },
+  {
+   "id": "l14",
+   "who": [
+    "pip"
+   ],
+   "beat": 6,
+   "en": "This is my fault. I didn't ask.",
+   "es": "Es mi culpa. No pregunté."
+  },
+  {
+   "id": "l15",
+   "who": [
+    "leo"
+   ],
+   "beat": 6,
+   "en": "Wait. He goes up because he's light.",
+   "es": "Esperen. Sube porque pesa poco."
+  },
+  {
+   "id": "l16",
+   "who": [
+    "leo"
+   ],
+   "beat": 6,
+   "en": "So, to come down, he has to be...?",
+   "es": "Entonces, para bajar, tiene que pesar..."
+  },
+  {
+   "id": "l17",
+   "who": [
+    "pip"
+   ],
+   "beat": 6,
+   "en": "HEAVY!",
+   "es": "¡MUCHO!"
+  },
+  {
+   "id": "l18",
+   "who": [
+    "rosa"
+   ],
+   "beat": 6,
+   "en": "Did somebody say hungry?",
+   "es": "¿Alguien dijo hambre?"
+  },
+  {
+   "id": "l19",
+   "who": [
+    "pip"
+   ],
+   "beat": 7,
+   "en": "Oliva, may I help?",
+   "es": "Oliva, ¿puedo ayudar?"
+  },
+  {
+   "id": "l20",
+   "who": [
+    "oliva"
+   ],
+   "beat": 7,
+   "en": "Yes. Now, yes.",
+   "es": "Sí. Ahora sí."
+  },
+  {
+   "id": "l21",
+   "who": [
+    "tango"
+   ],
+   "beat": 7,
+   "en": "My nose knows! Left!",
+   "es": "¡Mi nariz no falla! ¡A la izquierda!"
+  },
+  {
+   "id": "l22",
+   "who": [
+    "pip",
+    "tango",
+    "leo",
+    "oliva"
+   ],
+   "beat": 7,
+   "en": "One! Two! Three! Four!",
+   "es": "¡Uno! ¡Dos! ¡Tres! ¡Cuatro!"
+  },
+  {
+   "id": "l23",
+   "who": [
+    "mayor"
+   ],
+   "beat": 7,
+   "en": "At last, everything is perfect.",
+   "es": "Al fin, todo está perfecto."
+  },
+  {
+   "id": "l24",
+   "who": [
+    "mayor"
+   ],
+   "beat": 7,
+   "en": "...Vanilla!",
+   "es": "...¡Vainilla!"
+  },
+  {
+   "id": "l25",
+   "who": [
+    "pip"
+   ],
+   "beat": 8,
+   "en": "Sorry, Bento. Were you scared?",
+   "es": "Perdón, Bento. ¿Tuviste miedo?"
+  },
+  {
+   "id": "l26",
+   "who": [
+    "bento"
+   ],
+   "beat": 8,
+   "en": "Again.",
+   "es": "Otra vez."
+  },
+  {
+   "id": "l27",
+   "who": [
+    "oliva"
+   ],
+   "beat": 8,
+   "en": "We meant to do that!",
+   "es": "¡Eso fue a propósito!"
+  }
+ ]
+}

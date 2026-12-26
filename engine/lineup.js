@@ -1,0 +1,6 @@
+import * as THREE from 'three'; import { studio } from './look.js'; import { CAST, face } from './cast.js'; import { rooftop, machine } from './set-rooftop.js';
+const { S, C, render } = studio(document.getElementById('out'), 1920, 1080); S.add(rooftop());
+const at = { tango: [-1.05, .35], oliva: [-.1, .05], bento: [1.35, -.35], pip: [.62, .75] }, c = {}; for (const k in at) { c[k] = CAST[k](); c[k].position.set(at[k][0], 0, at[k][1]); S.add(c[k]); }
+c.tango.rotation.y = .18; c.pip.rotation.y = -.15; c.bento.rotation.y = -.25; face(c.tango, { talk: .7, brow: .6, open: 1 }); face(c.oliva, { open: .62, brow: -.1, look: [.5, -.3] }); face(c.bento, { open: .42 }); face(c.pip, { talk: .5, brow: .5, open: 1, look: [-.2, .3] });
+c.tango.userData.J.armL.rotation.z = 2.3; c.pip.userData.J.armR.rotation.z = -2.2; c.oliva.userData.J.armR.rotation.z = -.5; const m = machine(); m.position.set(3, 0, -1.2); m.rotation.y = -.3; S.add(m);
+window.total = 1; window.frame = t => { const v = new URLSearchParams(location.search).get('cam'); if (v === 'close') { C.position.set(.2, 1.15, 3.6); C.lookAt(.2, 1, 0); render(3.1); } else { C.position.set(.35, 1.5, 7); C.lookAt(.2, 1.05, 0); render(6.8); } return document.getElementById('out').toDataURL('image/jpeg', .93).split(',')[1]; }; window.ready = true;

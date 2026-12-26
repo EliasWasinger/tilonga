@@ -1,0 +1,8 @@
+// Acting helpers: eased ramps, idle life (breathing, blinking, ears) and lip movement.
+import { face } from './cast.js'; import { level } from './sound.js';
+export const clamp = x => Math.min(1, Math.max(0, x)), ramp = (t, a, d = .3) => { const x = clamp((t - a) / d); return x * x * (3 - 2 * x); }, back = (t, a, d = .35) => { const x = clamp((t - a) / d) - 1; return t < a ? 0 : 1 + 2.4 * x * x * x + 1.4 * x * x; }, mixv = (a, b, k) => a + (b - a) * k, hop = (t, a, d = .35) => t > a && t < a + d ? Math.sin((t - a) / d * Math.PI) : 0;
+const REST = { armL: [0, 0, .12], armR: [0, 0, -.12] };
+// p: {at:[x,y,z], ry, squash, lean, head:[x,y,z], armL, armR, legL, legR, tail, ...face options, say: [[key, start]]}
+export function act(c, t, seed, p) { const J = c.userData.J, br = Math.sin(t * 2.6 + seed) * .012, q = p.squash || 0; c.position.set(...p.at); c.rotation.set(0, p.ry || 0, 0); const s = c.userData.s ??= c.scale.x; c.scale.set(s * (1 - q * .5), s * (1 + q), s * (1 - q * .5)); J.body.scale.set(1 + br, 1 - br * .5, 1 + br); J.body.rotation.set(p.lean || 0, 0, p.tilt || 0);
+  for (const k of ['armL', 'armR', 'legL', 'legR', 'tail']) if (J[k]) J[k].rotation.set(...(p[k] || REST[k] || [0, 0, 0])); if (J.tail && !p.tail) J.tail.rotation.z = Math.sin(t * 3 + seed) * .15; const talk = Math.max(0, ...(p.say || []).map(([k, a]) => level(k, t - a))), h = p.head || [0, 0, 0]; J.head.rotation.set(h[0] - talk * .07, h[1], h[2] + Math.sin(t * 1.7 + seed) * .012); const ew = Math.sin(t * 2.2 + seed) * .03 + (p.ears || 0); J.earL.rotation.z = ew; J.earR.rotation.z = -ew;
+  const bl = (t * .37 + seed * .13) % 1, blink = p.noBlink ? 1 : bl > .955 ? .05 : 1; face(c, { ...p, talk: Math.max(talk, p.talk || 0), open: (p.open ?? .9) * blink }); }

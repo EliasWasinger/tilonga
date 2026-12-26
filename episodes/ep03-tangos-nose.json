@@ -1,0 +1,356 @@
+{
+ "id": "ep03-tangos-nose",
+ "title": {
+  "en": "Tango's Nose Is Broken",
+  "es": "La nariz de Tango"
+ },
+ "cast": {
+  "tango": [
+   "Puck",
+   "Tango, a young stray dog, brave and breathless. He smiles while he talks and always rushes."
+  ],
+  "leo": [
+   "Zephyr",
+   "Leo, a confident and kind seven year old boy."
+  ],
+  "oliva": [
+   "Kore",
+   "Oliva, an elegant cat inventor. Dry, precise, deadpan. She never admits a mistake."
+  ],
+  "mayor": [
+   "Iapetus",
+   "The Mayor, pompous and nasal, always one step from panic."
+  ],
+  "pip": [
+   "Leda",
+   "Pip, a tiny baby raccoon. High, sweet, eager and fast, never shrill."
+  ],
+  "bento": [
+   "Algenib",
+   "Bento, a huge calm capybara. Very deep, slow and warm, almost asleep. Never in a hurry."
+  ],
+  "rosa": [
+   "Gacrux",
+   "Rosa, a warm baker in her sixties who laughs easily."
+  ]
+ },
+ "beats": [
+  {
+   "at": 0,
+   "name": "Cold open"
+  },
+  {
+   "at": 12,
+   "name": "The accident"
+  },
+  {
+   "at": 35,
+   "name": "Title sting"
+  },
+  {
+   "at": 40,
+   "name": "Try 1: Tango's nose"
+  },
+  {
+   "at": 80,
+   "name": "Try 2: Oliva's machine"
+  },
+  {
+   "at": 120,
+   "name": "Song: \"Achoo!\" / \"¡Achís!\""
+  },
+  {
+   "at": 145,
+   "name": "Stop and think"
+  },
+  {
+   "at": 170,
+   "name": "Try 3: everyone looks"
+  },
+  {
+   "at": 215,
+   "name": "Payoff"
+  }
+ ],
+ "lines": [
+  {
+   "id": "l1",
+   "who": [
+    "tango"
+   ],
+   "beat": 0,
+   "en": "Aaaa... aaaa...",
+   "es": "Aaaa... aaaa..."
+  },
+  {
+   "id": "l2",
+   "who": [
+    "tango"
+   ],
+   "beat": 0,
+   "en": "I'm fine!",
+   "es": "¡Estoy bien!"
+  },
+  {
+   "id": "l3",
+   "who": [
+    "leo"
+   ],
+   "beat": 1,
+   "en": "I lost Blue, my rabbit!",
+   "es": "¡Perdí a Azulín, mi conejo!"
+  },
+  {
+   "id": "l4",
+   "who": [
+    "leo"
+   ],
+   "beat": 1,
+   "en": "I can't sleep without him.",
+   "es": "No puedo dormir sin él."
+  },
+  {
+   "id": "l5",
+   "who": [
+    "tango"
+   ],
+   "beat": 1,
+   "en": "By dose dows!",
+   "es": "¡Bi dariz do falla!"
+  },
+  {
+   "id": "l6",
+   "who": [
+    "oliva"
+   ],
+   "beat": 1,
+   "en": "You have a cold.",
+   "es": "Estás resfriado."
+  },
+  {
+   "id": "l7",
+   "who": [
+    "tango"
+   ],
+   "beat": 1,
+   "en": "Do I don't!",
+   "es": "¡Do estoy resfriado!"
+  },
+  {
+   "id": "l8",
+   "who": [
+    "tango"
+   ],
+   "beat": 3,
+   "en": "Here! Soft... with ears!",
+   "es": "¡Aquí! Suave... ¡con orejas!"
+  },
+  {
+   "id": "l9",
+   "who": [
+    "mayor"
+   ],
+   "beat": 3,
+   "en": "That is... my cat.",
+   "es": "Ese es... mi gato."
+  },
+  {
+   "id": "l10",
+   "who": [
+    "oliva"
+   ],
+   "beat": 4,
+   "en": "The Super Nose never fails.",
+   "es": "La Supernariz nunca falla."
+  },
+  {
+   "id": "l11",
+   "who": [
+    "pip"
+   ],
+   "beat": 4,
+   "en": "I can help!",
+   "es": "¡Yo ayudo!"
+  },
+  {
+   "id": "l12",
+   "who": [
+    "oliva"
+   ],
+   "beat": 4,
+   "en": "Pip. What did you put in it?",
+   "es": "Pip. ¿Qué le pusiste?"
+  },
+  {
+   "id": "l13",
+   "who": [
+    "pip"
+   ],
+   "beat": 4,
+   "en": "...Flavour.",
+   "es": "...Sabor."
+  },
+  {
+   "id": "l14",
+   "who": [
+    "oliva"
+   ],
+   "beat": 4,
+   "en": "I meant to do that.",
+   "es": "Eso fue a propósito."
+  },
+  {
+   "id": "l15",
+   "who": [
+    "leo"
+   ],
+   "beat": 6,
+   "en": "It's okay, Tango. You tried.",
+   "es": "No importa, Tango. Lo intentaste."
+  },
+  {
+   "id": "l16",
+   "who": [
+    "tango"
+   ],
+   "beat": 6,
+   "en": "My nose is broken. I was scared to say it.",
+   "es": "Mi nariz no funciona. Me dio miedo decirlo."
+  },
+  {
+   "id": "l17",
+   "who": [
+    "tango"
+   ],
+   "beat": 6,
+   "en": "Without it... what am I?",
+   "es": "Sin ella... ¿qué soy yo?"
+  },
+  {
+   "id": "l18",
+   "who": [
+    "bento"
+   ],
+   "beat": 6,
+   "en": "You are Tango. With or without a nose.",
+   "es": "Eres Tango. Con nariz o sin nariz."
+  },
+  {
+   "id": "l19",
+   "who": [
+    "tango"
+   ],
+   "beat": 6,
+   "en": "Will you help me look?",
+   "es": "¿Me ayudan a buscar?"
+  },
+  {
+   "id": "l20",
+   "who": [
+    "pip"
+   ],
+   "beat": 6,
+   "en": "With our eyes!",
+   "es": "¡Con los ojos!"
+  },
+  {
+   "id": "l21",
+   "who": [
+    "pip"
+   ],
+   "beat": 6,
+   "en": "Do YOU see the rabbit?",
+   "es": "¿TÚ ves el conejo?"
+  },
+  {
+   "id": "l22",
+   "who": [
+    "leo"
+   ],
+   "beat": 7,
+   "en": "Left!",
+   "es": "¡A la izquierda!"
+  },
+  {
+   "id": "l23",
+   "who": [
+    "oliva"
+   ],
+   "beat": 7,
+   "en": "Behind you!",
+   "es": "¡Detrás de ti!"
+  },
+  {
+   "id": "l24",
+   "who": [
+    "bento"
+   ],
+   "beat": 7,
+   "en": "Where?",
+   "es": "¿Dónde?"
+  },
+  {
+   "id": "l25",
+   "who": [
+    "tango"
+   ],
+   "beat": 7,
+   "en": "Aaaa... ACHOO!",
+   "es": "Aaaa... ¡ACHÍS!"
+  },
+  {
+   "id": "l26",
+   "who": [
+    "leo"
+   ],
+   "beat": 7,
+   "en": "Blue!",
+   "es": "¡Azulín!"
+  },
+  {
+   "id": "l27",
+   "who": [
+    "pip"
+   ],
+   "beat": 7,
+   "en": "The nose DID work!",
+   "es": "¡La nariz SÍ funcionó!"
+  },
+  {
+   "id": "l28",
+   "who": [
+    "rosa"
+   ],
+   "beat": 8,
+   "en": "Soup, blanket, and rest.",
+   "es": "Sopa, manta y a descansar."
+  },
+  {
+   "id": "l29",
+   "who": [
+    "tango"
+   ],
+   "beat": 8,
+   "en": "Thank you for helping me.",
+   "es": "Gracias por ayudarme."
+  },
+  {
+   "id": "l30",
+   "who": [
+    "bento"
+   ],
+   "beat": 8,
+   "en": "Oh oh.",
+   "es": "Oh, oh."
+  },
+  {
+   "id": "l31",
+   "who": [
+    "bento"
+   ],
+   "beat": 8,
+   "en": "No rush.",
+   "es": "Sin apuro."
+  }
+ ]
+}

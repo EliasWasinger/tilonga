@@ -1,0 +1,62 @@
+name: Flow
+# The whole line: missing voices -> render on a Kaggle GPU -> checks -> upload with a release time. Each pass does what it can and ends.
+# The schedule stays asleep until the repository variable AUTO is "true", and nothing is uploaded unless AUTO_PUBLISH is also "true".
+# Secrets: GEMINI_API_KEY, KAGGLE_API_TOKEN, YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET, YOUTUBE_REFRESH_TOKEN.
+on:
+  workflow_dispatch:
+    inputs:
+      publish: { description: "Upload checked videos now (they become public at their release time)", type: boolean, default: false }
+  schedule:
+    - cron: "37 9,15,20 * * *"
+permissions: { contents: write }
+concurrency: { group: flow, cancel-in-progress: false }
+jobs:
+  flow:
+    if: github.event_name == 'workflow_dispatch' || vars.AUTO == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env: { GH_TOKEN: "${{ github.token }}", GH_REPO: "${{ github.repository }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: |
+          node --test tests/*.test.mjs && python3 tests/cloud_test.py && python3 tests/workflow_test.py && node tools/flow.mjs status
+      # Recorded lines are kept, so a run stopped by the daily free quota goes on the next day.
+      - name: Voices
+        id: voices
+        continue-on-error: true
+        env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}" }
+        run: |
+          set -o pipefail
+          node tools/flow.mjs status | sed -n 's/^\([a-z0-9-]*\) \(..\): voices.*/\1 \2/p' | while read -r id lang; do node tools/voices.mjs "$id" "$lang" < /dev/null || exit 1; done
+      - name: Render
+        id: render
+        continue-on-error: true
+        env: { KAGGLE_API_TOKEN: "${{ secrets.KAGGLE_API_TOKEN }}" }
+        run: |
+          [ -n "$KAGGLE_API_TOKEN" ] || { echo "::notice::no KAGGLE_API_TOKEN: videos are rendered on the PC (node tools/flow.mjs pc --store)"; exit 0; }
+          mapfile -t todo < <(node tools/flow.mjs status | sed -n 's/^\([a-z0-9-]*\) \(..\): render.*/\1-\2/p')
+          [ "${#todo[@]}" -gt 0 ] || [ -s data/render-state.json ] || exit 0
+          pip install -q "kaggle==2.2.5" six
+          python tools/kaggle/cloud.py "${todo[@]}"
+      - name: Keep the finished videos
+        run: |
+          if ls out/final/*.mp4 > /dev/null 2>&1; then node tools/flow.mjs store; fi
+      - name: Publish
+        id: publish
+        if: ${{ !cancelled() && (inputs.publish || (github.event_name == 'schedule' && vars.AUTO_PUBLISH == 'true')) }}
+        env:
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+        run: node tools/flow.mjs check && node tools/flow.mjs publish
+      - name: Save the state
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add voices data; git diff --cached --quiet || { git commit -qm "chore: voices and state [skip ci]"; git pull -q --rebase --autostash; git push -q; }
+      - name: Report failures
+        if: steps.voices.outcome == 'failure' || steps.render.outcome == 'failure'
+        run: |
+          echo "::error::voices ${{ steps.voices.outcome }}, render ${{ steps.render.outcome }} (the next pass tries again)"; exit 1

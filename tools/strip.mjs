@@ -1,0 +1,3 @@
+// Strip of rendered frames: node tools/strip.mjs <framesDir> <out.jpg> <from> <to> <step>
+import fs from 'node:fs'; import { chromium } from 'playwright'; const [d, o, a, z, s] = process.argv.slice(2), h = []; for (let i = +a; i <= +z; i += +s) h.push(`<img style="width:375px;float:left" src="data:image/jpeg;base64,${fs.readFileSync(`${d}/${String(i).padStart(5, '0')}.jpg`).toString('base64')}">`);
+const b = await chromium.launch({ channel: 'chrome' }), p = await b.newPage({ viewport: { width: 1500, height: 100 } }); await p.setContent('<body style="margin:0">' + h.join('')); await p.screenshot({ path: o, fullPage: true, type: 'jpeg', quality: 85 }); await b.close();

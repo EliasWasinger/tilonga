@@ -1,0 +1,2 @@
+// Peak, clipping and loudness of a WAV: node tools/level.mjs <file.wav>
+import fs from 'node:fs'; const b = fs.readFileSync(process.argv[2]); let p = 0, c = 0, q = 0; const n = (b.length - 44) / 2; for (let i = 44; i + 1 < b.length; i += 2) { const v = Math.abs(b.readInt16LE(i)) / 32768; p = Math.max(p, v); if (v > .999) c++; q += v * v; } console.log(process.argv[2], 'peak', p.toFixed(3), 'clipped', c, 'rms', (10 * Math.log10(q / n)).toFixed(1), 'dB', (n / 2 / 48000).toFixed(1), 's');

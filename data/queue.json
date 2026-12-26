@@ -1,0 +1,11 @@
+{
+ "settings": {
+  "channel_title": "Tilonga",
+  "slots": [ { "lang": "es", "day": 5, "time": "21:00" }, { "lang": "en", "day": 5, "time": "22:00" } ],
+  "days_ahead": 8
+ },
+ "items": [
+  { "id": "sh01-hide-and-seek", "scene": "sh01-hide-and-seek", "size": "1080x1920" },
+  { "id": "button2", "scene": "button2", "size": "1920x1080" }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "id": "sh03-the-brave-dog",
+ "title": {
+  "en": "The Dog in the Window",
+  "es": "El perro de la ventana"
+ },
+ "cast": {
+  "tango": [
+   "Puck",
+   "Tango, a young stray dog, brave and breathless. He smiles while he talks and always rushes."
+  ],
+  "pip": [
+   "Leda",
+   "Pip, a tiny baby raccoon. High, sweet, eager and fast, never shrill."
+  ],
+  "bento": [
+   "Algenib",
+   "Bento, a huge calm capybara. Very deep, slow and warm, almost asleep. Never in a hurry."
+  ]
+ },
+ "beats": [
+  {
+   "at": 0,
+   "name": "A rival"
+  },
+  {
+   "at": 5,
+   "name": "The duel"
+  },
+  {
+   "at": 16,
+   "name": "The defeat"
+  },
+  {
+   "at": 22,
+   "name": "Another one"
+  }
+ ],
+ "lines": [
+  {
+   "id": "l1",
+   "who": [
+    "tango"
+   ],
+   "beat": 0,
+   "en": "Hey! Who's that dog?",
+   "es": "¡Ey! ¿Quién es ese perro?"
+  },
+  {
+   "id": "l2",
+   "who": [
+    "tango"
+   ],
+   "beat": 1,
+   "en": "He's fast. He's very fast!",
+   "es": "Es rápido. ¡Es rapidísimo!"
+  },
+  {
+   "id": "l3",
+   "who": [
+    "pip"
+   ],
+   "beat": 1,
+   "en": "He's so handsome!",
+   "es": "¡Es muy lindo!"
+  },
+  {
+   "id": "l4",
+   "who": [
+    "tango"
+   ],
+   "beat": 1,
+   "en": "Do you think so?",
+   "es": "¿Te parece?"
+  },
+  {
+   "id": "l5",
+   "who": [
+    "tango"
+   ],
+   "beat": 2,
+   "en": "He ran away! I won!",
+   "es": "¡Se escapó! ¡Gané!"
+  },
+  {
+   "id": "l6",
+   "who": [
+    "bento"
+   ],
+   "beat": 3,
+   "en": "That one has an orange too.",
+   "es": "Ese también tiene una naranja."
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "button2": {
+  "en": {
+   "title": "Don't Press the Button! 🔴 | Tilonga",
+   "description": "Oliva built a flying machine. Pip only has one question.\n\nTilonga: four animals live on the rooftops and look after the city."
+  },
+  "es": {
+   "title": "¡No aprietes el botón! 🔴 | Tilonga",
+   "description": "Oliva inventó una máquina voladora. Pip tiene una sola pregunta.\n\nTilonga: cuatro animales viven en los tejados y cuidan la ciudad."
+  },
+  "tags": {
+   "en": [
+    "cartoon",
+    "funny animals",
+    "capybara",
+    "raccoon",
+    "Tilonga"
+   ],
+   "es": [
+    "dibujos animados",
+    "animales graciosos",
+    "carpincho",
+    "mapache",
+    "Tilonga"
+   ]
+  }
+ },
+ "sh01-hide-and-seek": {
+  "en": {
+   "title": "The Best Hiding Spot 💡 | Tilonga",
+   "description": "Leo counts to ten. Bento, the biggest capybara in town, hides behind the thinnest lamp post in town. It works every time.\n\nTilonga: four animals live on the rooftops and look after the city."
+  },
+  "es": {
+   "title": "El mejor escondite 💡 | Tilonga",
+   "description": "Leo cuenta hasta diez. Bento, el carpincho más grande de la ciudad, se esconde detrás del farol más finito de la ciudad. Nunca falla.\n\nTilonga: cuatro animales viven en los tejados y cuidan la ciudad."
+  },
+  "tags": {
+   "en": [
+    "cartoon",
+    "hide and seek",
+    "funny animals",
+    "capybara",
+    "puppy",
+    "raccoon",
+    "Tilonga"
+   ],
+   "es": [
+    "dibujos animados",
+    "escondite",
+    "animales graciosos",
+    "carpincho",
+    "perrito",
+    "mapache",
+    "Tilonga"
+   ]
+  }
+ }
+}

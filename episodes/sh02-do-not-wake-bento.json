@@ -1,0 +1,90 @@
+{
+ "id": "sh02-do-not-wake-bento",
+ "title": {
+  "en": "Do Not Wake Bento",
+  "es": "No despierten a Bento"
+ },
+ "cast": {
+  "tango": [
+   "Puck",
+   "Tango, a young stray dog, brave and breathless. He smiles while he talks and always rushes."
+  ],
+  "pip": [
+   "Leda",
+   "Pip, a tiny baby raccoon. High, sweet, eager and fast, never shrill."
+  ],
+  "bento": [
+   "Algenib",
+   "Bento, a huge calm capybara. Very deep, slow and warm, almost asleep. Never in a hurry."
+  ],
+  "oliva": [
+   "Kore",
+   "Oliva, an elegant cat inventor. Dry, precise, deadpan. She never admits a mistake."
+  ]
+ },
+ "beats": [
+  {
+   "at": 0,
+   "name": "The problem"
+  },
+  {
+   "at": 7,
+   "name": "Louder and louder"
+  },
+  {
+   "at": 18,
+   "name": "The whisper"
+  },
+  {
+   "at": 24,
+   "name": "The ball"
+  }
+ ],
+ "lines": [
+  {
+   "id": "l1",
+   "who": [
+    "tango"
+   ],
+   "beat": 0,
+   "en": "He's on our ball. Very, very quiet.",
+   "es": "Está sobre la pelota. Muy, muy despacito."
+  },
+  {
+   "id": "l2",
+   "who": [
+    "pip"
+   ],
+   "beat": 0,
+   "en": "Quiet like a mouse!",
+   "es": "¡Despacito como un ratón!"
+  },
+  {
+   "id": "l3",
+   "who": [
+    "tango"
+   ],
+   "beat": 1,
+   "en": "He's still asleep!",
+   "es": "¡Sigue dormido!"
+  },
+  {
+   "id": "l4",
+   "who": [
+    "bento"
+   ],
+   "beat": 2,
+   "en": "Is that a cookie?",
+   "es": "¿Eso es una galletita?"
+  },
+  {
+   "id": "l5",
+   "who": [
+    "oliva"
+   ],
+   "beat": 3,
+   "en": "Quiet. As I planned.",
+   "es": "Silencio. Como lo planeé."
+  }
+ ]
+}

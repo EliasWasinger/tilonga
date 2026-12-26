@@ -1,0 +1,6 @@
+node_modules/
+out/
+k/
+client_secret*.json
+.env
+__pycache__/

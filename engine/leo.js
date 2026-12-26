@@ -1,0 +1,5 @@
+// Leo test: ?ry=0..; frames 0-3 = neutral, talking, thinking, profile
+import * as THREE from 'three'; import { studio } from './look.js'; import { CAST, face } from './cast.js'; import { simulate, show } from './rig.js'; import { wheelchair } from './set-plaza.js';
+const q = new URLSearchParams(location.search), W = +(q.get('w') || 720), H = +(q.get('h') || 900), cv = document.getElementById('out'), { S, C, render } = studio(cv, W, H), r = CAST.leo(), c = wheelchair(); S.add(r, c); const RY = [0, .5, -.6, 1.4];
+const A = { rig: r, seed: 3, pose: () => ({ y: .12, legL: 1.42, legR: 1.42, kneeL: 1.42, kneeR: 1.42, lf: .25, rf: .25, ls: .3, rs: .3, le: .6, re: .6 }) }; simulate(1, { A });
+window.total = 4; window.frame = t => { const i = Math.floor(t); show(A, .5); r.rotation.y = c.rotation.y = RY[i]; face(r, [{}, { talk: .8, smile: 1.1 }, { smile: .3, brow: .4, slant: .1, open: .7, look: [.6, .2] }, { smile: 1.5 }][i]); const z = +(q.get('z') || 4.2), y = +(q.get('y') || .85); C.position.set(0, y + .15, z); C.fov = 26; C.updateProjectionMatrix(); C.lookAt(0, y, 0); render(z); return cv.toDataURL('image/jpeg', .92).split(',')[1]; }; window.ready = true;
