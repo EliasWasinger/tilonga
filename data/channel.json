@@ -1,0 +1,11 @@
+{
+ "country": "AR",
+ "default_language": "es",
+ "keywords": ["Tilonga", "dibujos animados", "animales graciosos", "carpincho", "mapache", "perrito", "gata inventora", "cuentos divertidos", "serie animada", "cartoon", "funny animals", "capybara", "raccoon", "puppy", "animated series", "cartoons in Spanish"],
+ "text": {
+  "es": "¡Bienvenidos a Tilonga! En esta ciudad de techos naranjas viven cuatro animales que la cuidan... aunque a veces la ciudad estaría mejor si dejaran de ayudar.\n\nTango, un perrito que corre antes de pensar. Oliva, una gata que inventa máquinas. Bento, un carpincho con una naranja en la cabeza y ningún apuro. Pip, un mapache chiquito con preguntas enormes. Y Leo, el repartidor de pan más rápido de la ciudad.\n\nHistorias nuevas los viernes, en español y en inglés.\n\nPersonajes e historias originales. Imágenes, voces y música hechas con software e IA.",
+  "en": "Welcome to Tilonga! Four animals look after a city of orange rooftops... although the city might be better off if they stopped helping.\n\nTango, a puppy who runs before he thinks. Oliva, a cat who invents machines. Bento, a capybara with an orange on his head and no hurry at all. Pip, a tiny raccoon with enormous questions. And Leo, the fastest bread delivery boy in town.\n\nNew stories on Fridays, in English and Spanish.\n\nOriginal characters and stories. Images, voices and music made with software and AI."
+ },
+ "playlist": { "es": "Tilonga en español", "en": "Tilonga in English" },
+ "playlists": { "Tilonga en español": "Todas las aventuras de Tango, Oliva, Bento, Pip y Leo, en español.", "Tilonga in English": "Every adventure of Tango, Oliva, Bento, Pip and Leo, in English." }
+}

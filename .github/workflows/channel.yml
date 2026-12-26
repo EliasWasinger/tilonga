@@ -1,9 +1,9 @@
 name: Channel
-# "read" shows which YouTube channel the secrets belong to. "old-videos" hides or shows the 12 Minecraft tutorials of 2014; it only lists them unless apply is on.
+# "read" shows which YouTube channel the secrets belong to. "old-videos" hides or shows the 12 Minecraft tutorials of 2014; "setup" sets texts and banner. Both only show the plan unless apply is on.
 on:
   workflow_dispatch:
     inputs:
-      action: { type: choice, options: [read, old-videos], default: read }
+      action: { type: choice, options: [read, old-videos, setup], default: read }
       privacy: { type: choice, options: [private, public], default: private }
       apply: { type: boolean, default: false }
 permissions: { contents: read }
@@ -21,3 +21,5 @@ jobs:
         run: node tools/flow.mjs channel
       - if: inputs.action == 'old-videos'
         run: node tools/old-videos.mjs ${{ inputs.privacy }} ${{ inputs.apply && '--apply' || '' }}
+      - if: inputs.action == 'setup'
+        run: node tools/channel-setup.mjs ${{ inputs.apply && '--apply' || '' }}
