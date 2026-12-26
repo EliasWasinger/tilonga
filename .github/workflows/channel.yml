@@ -3,7 +3,7 @@ name: Channel
 on:
   workflow_dispatch:
     inputs:
-      action: { type: choice, options: [read, old-videos, setup, reschedule, hide-old-playlist], default: read }
+      action: { type: choice, options: [read, old-videos, setup, reschedule, hide-old-playlist, ears], default: read }
       privacy: { type: choice, options: [private, public], default: private }
       apply: { type: boolean, default: false }
 permissions: { contents: write }
@@ -31,3 +31,6 @@ jobs:
           node tools/flow.mjs reschedule ${{ inputs.apply && '--apply' || '' }}
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data; git diff --cached --quiet || { git commit -qm "chore: new release times [skip ci]"; git pull -q --rebase; git push -q; }
+      - if: inputs.action == 'ears'
+        env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}" }
+        run: node tools/ears.mjs sh02-do-not-wake-bento sh03-the-brave-dog sh04-the-toast-machine
