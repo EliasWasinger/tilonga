@@ -22,6 +22,7 @@
  "items": [
   {"id":"sh01-hide-and-seek","scene":"sh01-hide-and-seek","size":"1080x1920"},
   {"id":"button2","scene":"button2","size":"1920x1080"},
+  {"id":"long01-crazy-day","scene":"card","size":"1920x1080","parts":["sh04-the-toast-machine","sh02-do-not-wake-bento","button2","sh03-the-brave-dog","sh01-hide-and-seek"]},
   {"id":"sh02-do-not-wake-bento","scene":"sh02-do-not-wake-bento","size":"1080x1920"},
   {"id":"sh03-the-brave-dog","scene":"sh03-the-brave-dog","size":"1080x1920"},
   {"id":"sh04-the-toast-machine","scene":"sh04-the-toast-machine","size":"1080x1920"}

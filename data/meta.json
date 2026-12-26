@@ -144,5 +144,37 @@
     "Tilonga"
    ]
   }
+ },
+ "long01-crazy-day": {
+  "en": {
+   "title": "It's Raining Toast! 🍞 5 Funny Stories | Tilonga",
+   "description": "Five stories from the rooftops: a toast machine that works too well, a capybara nobody can wake, a button nobody should press, a very handsome dog in a window and the best hiding spot in the city.\n\nTilonga: four animals live on the rooftops and look after the city."
+  },
+  "es": {
+   "title": "¡Llueven tostadas! 🍞 5 historias divertidas | Tilonga",
+   "description": "Cinco historias en los tejados: una máquina de tostadas que funciona demasiado bien, un carpincho que nadie logra despertar, un botón que no hay que apretar, un perro muy lindo en una ventana y el mejor escondite de la ciudad.\n\nTilonga: cuatro animales viven en los tejados y cuidan la ciudad."
+  },
+  "tags": {
+   "en": [
+    "cartoon",
+    "funny animals",
+    "cartoon episodes",
+    "capybara",
+    "puppy",
+    "cat",
+    "raccoon",
+    "Tilonga"
+   ],
+   "es": [
+    "dibujos animados",
+    "animales graciosos",
+    "capítulos",
+    "carpincho",
+    "perrito",
+    "gatita",
+    "mapache",
+    "Tilonga"
+   ]
+  }
  }
 }
