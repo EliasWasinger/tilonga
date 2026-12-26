@@ -1,0 +1,8 @@
+// The channel's 2014 Minecraft tutorials: node tools/old-videos.mjs private|public [--apply]. Without --apply it only lists. Everything else of each video stays as it was.
+import { API, call } from './youtube.mjs';
+const [to, apply] = process.argv.slice(2); if (!['private', 'public'].includes(to)) throw Error('private or public?');
+const c = (await call('GET', `${API}/channels?part=snippet,contentDetails&mine=true`, null, 'channel')).items[0]; if (!c.snippet.title.includes('Tilonga')) throw Error('another channel');
+const ids = (await call('GET', `${API}/playlistItems?part=contentDetails&maxResults=50&playlistId=${c.contentDetails.relatedPlaylists.uploads}`, null, 'uploads')).items.map(x => x.contentDetails.videoId), old = v => v.snippet.publishedAt.startsWith('2014-') && /minecr/i.test(v.snippet.title);
+const read = async () => (await call('GET', `${API}/videos?part=snippet,status&id=${ids.join(',')}`, null, 'videos')).items.filter(old), vs = await read(); if (vs.length !== 12) throw Error(`expected 12 old videos, found ${vs.length}`);
+for (const v of vs) { const s = v.status; console.log('video', v.id, s.privacyStatus, '->', to, v.snippet.title); if (apply !== '--apply' || s.privacyStatus === to) continue; await call('PUT', `${API}/videos?part=status`, { id: v.id, status: { privacyStatus: to, license: s.license, embeddable: s.embeddable, publicStatsViewable: s.publicStatsViewable, ...(s.selfDeclaredMadeForKids === undefined ? {} : { selfDeclaredMadeForKids: s.selfDeclaredMadeForKids }) } }, 'videos.update'); }
+if (apply === '--apply') { const n = (await read()).filter(v => v.status.privacyStatus === to).length; console.log('RESULT', n, 'of 12 are', to); if (n !== 12) process.exit(1); } else console.log('RESULT dry run, nothing changed');
