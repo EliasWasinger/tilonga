@@ -11,7 +11,9 @@ function compileBlob(b) {
 // Naive surface nets: one vertex per crossed cell, averaged edge crossings.
 // Height field of a blob body seen from the front: z of the skin at (x, y), with optional balls resting on it
 export function front(blobs, k = .12, balls = []) { const fs = blobs.map(compileBlob), p = V(0, 0, 0), f = (x, y, z) => { let d = 1e9; p.set(x, y, z); for (const q of fs) d = smin(d, q(p), k); for (const b of balls) d = Math.min(d, Math.hypot(x - b[0], y - b[1], z - b[2]) - b[3]); return d; }; return (x, y) => { let z = 1.2; for (let i = 0; i < 90 && z > -.6; i++) { const d = f(x, y, z); if (d < .0008) break; z -= Math.max(.0008, d * .7); } return z; }; }
+const HQ = +(new URLSearchParams(globalThis.location?.search).get('hq') || 1); // finer meshes for stills
 export function blobGeometry(blobs, { k = .12, res = 54, color = '#ffffff', paint = [], trim = [] } = {}) {
+  res = Math.round(res * HQ);
   const fs = blobs.map(compileBlob), sdf = p => { let d = 1e9; for (const f of fs) d = smin(d, f(p), k); return d; };
   const box = new THREE.Box3(); for (const b of blobs) for (const [c, r] of b.a ? [[b.a, b.r[0]], [b.b, b.r[1]]] : [[b.c, Math.max(...b.r)]]) { box.expandByPoint(V(...c).addScalar(r + .06)); box.expandByPoint(V(...c).addScalar(-r - .06)); }
   const size = box.getSize(V(0, 0, 0)), h = Math.max(size.x, size.y, size.z) / res, n = [size.x, size.y, size.z].map(s => Math.ceil(s / h) + 2), at = (i, j, l) => i + n[0] * (j + n[1] * l), g = new Float32Array(n[0] * n[1] * n[2]), p = V(0, 0, 0);
