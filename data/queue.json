@@ -37,6 +37,12 @@
   {"id": "long03-little-cloud", "scene": "card", "size": "1920x1080", "parts": ["sh11-the-little-cloud", "sh13-the-seesaw", "sh10-the-hiccups", "sh14-the-mystery-box", "sh12-the-tallest-ice-cream"]},
   {"id": "sh12-the-tallest-ice-cream", "scene": "sh12-the-tallest-ice-cream", "size": "1080x1920"},
   {"id": "sh10-the-hiccups", "scene": "sh10-the-hiccups", "size": "1080x1920"},
-  {"id": "sh14-the-mystery-box", "scene": "sh14-the-mystery-box", "size": "1080x1920"}
+  {"id": "sh14-the-mystery-box", "scene": "sh14-the-mystery-box", "size": "1080x1920"},
+  {"id": "sh15-the-shy-plant", "scene": "sh15-the-shy-plant", "size": "1080x1920"},
+  {"id": "sh18-the-giant-hat", "scene": "sh18-the-giant-hat", "size": "1080x1920"},
+  {"id": "long04-shy-plant", "scene": "card", "size": "1920x1080", "parts": ["sh15-the-shy-plant", "sh19-the-strong-bubble", "sh16-the-slowest-race", "sh18-the-giant-hat", "sh17-the-big-yawn"]},
+  {"id": "sh19-the-strong-bubble", "scene": "sh19-the-strong-bubble", "size": "1080x1920"},
+  {"id": "sh16-the-slowest-race", "scene": "sh16-the-slowest-race", "size": "1080x1920"},
+  {"id": "sh17-the-big-yawn", "scene": "sh17-the-big-yawn", "size": "1080x1920"}
  ]
 }
