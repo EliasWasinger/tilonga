@@ -30,6 +30,7 @@
   {"id": "sh06-statues", "scene": "sh06-statues", "size": "1080x1920"},
   {"id": "sh07-pips-balloon", "scene": "sh07-pips-balloon", "size": "1080x1920"},
   {"id": "sh08-the-lost-orange", "scene": "sh08-the-lost-orange", "size": "1080x1920"},
-  {"id": "sh09-the-echo", "scene": "sh09-the-echo", "size": "1080x1920"}
+  {"id": "sh09-the-echo", "scene": "sh09-the-echo", "size": "1080x1920"},
+  {"id": "long02-big-sneeze", "scene": "card", "size": "1920x1080", "parts": ["sh05-the-big-sneeze", "sh08-the-lost-orange", "sh09-the-echo", "sh06-statues", "sh07-pips-balloon"]}
  ]
 }

@@ -328,5 +328,37 @@
     "Tilonga"
    ]
   }
+ },
+ "long02-big-sneeze": {
+  "en": {
+   "title": "The Biggest Sneeze in the City! 🤧 5 Funny Stories | Tilonga",
+   "description": "Five stories in the square: a sneeze that sends everybody flying, an orange that is closer than it looks, an echo that answers back, a game of statues with a surprise winner and a balloon that goes up and up.\n\nTilonga: four animals live on the rooftops and look after the city."
+  },
+  "es": {
+   "title": "¡El estornudo más grande de la ciudad! 🤧 5 historias divertidas | Tilonga",
+   "description": "Cinco historias en la plaza: un estornudo que hace volar a todos, una naranja que está más cerca de lo que parece, un eco que contesta, un juego de estatuas con un ganador inesperado y un globo que sube y sube.\n\nTilonga: cuatro animales viven en los tejados y cuidan la ciudad."
+  },
+  "tags": {
+   "en": [
+    "cartoon",
+    "funny animals",
+    "cartoon episodes",
+    "capybara",
+    "puppy",
+    "cat",
+    "raccoon",
+    "Tilonga"
+   ],
+   "es": [
+    "dibujos animados",
+    "animales graciosos",
+    "capítulos",
+    "carpincho",
+    "perrito",
+    "gatita",
+    "mapache",
+    "Tilonga"
+   ]
+  }
  }
 }
