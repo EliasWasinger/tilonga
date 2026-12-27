@@ -1,0 +1,4 @@
+// Side by side: node tools/compare.mjs <out.jpg> <width> <before.jpg> <after.jpg> [<before> <after> ...]
+import fs from 'node:fs'; import { chromium } from 'playwright';
+const [out, w, ...f] = process.argv.slice(2), b = await chromium.launch({ channel: 'chrome' }), p = await b.newPage({ viewport: { width: +w * 2 + 30, height: 600 } }), src = x => `data:image/jpeg;base64,${fs.readFileSync(x).toString('base64')}`;
+await p.setContent(`<body style="margin:0;padding:10px;background:#fff;display:grid;grid-template-columns:1fr 1fr;gap:10px;font:600 30px sans-serif;text-align:center"><div>Antes</div><div>Ahora</div>${f.map(x => `<img src="${src(x)}" style="width:100%;display:block">`).join('')}`); await p.waitForFunction(() => [...document.images].every(i => i.complete)); await p.screenshot({ path: out, fullPage: true, type: 'jpeg', quality: 90 }); await b.close();
