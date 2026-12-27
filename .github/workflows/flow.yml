@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       publish: { description: "Upload checked videos now (they become public at their release time)", type: boolean, default: false }
-      now: { description: "With publish: everything that is ready goes public at once, without waiting for its release time", type: boolean, default: false }
+      now: { description: "With publish: only publishes; everything that is ready goes public at once (no recording, no rendering)", type: boolean, default: false }
       test: { description: "Only try the cloud render with this video, e.g. sh01-hide-and-seek-es (run again to collect it; kept in the release \"test\")", type: string, default: "" }
   schedule:
     - cron: "37 9,15,20 * * *"
@@ -27,7 +27,7 @@ jobs:
       # Recorded lines are kept, so a run stopped by the daily free quota goes on the next day.
       - name: Voices
         id: voices
-        if: ${{ !inputs.test }}
+        if: ${{ !inputs.test && !inputs.now }}
         continue-on-error: true
         env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}" }
         run: |
@@ -36,12 +36,13 @@ jobs:
       # Each line is compared with the script before anything is rendered: a take cut in the wrong place puts words in the wrong line.
       - name: Listen
         id: listen
-        if: ${{ !inputs.test }}
+        if: ${{ !inputs.test && !inputs.now }}
         continue-on-error: true
         env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}" }
         run: node tools/hear.mjs pending
       - name: Render
         id: render
+        if: ${{ !inputs.now }}
         continue-on-error: true
         env: { KAGGLE_API_TOKEN: "${{ secrets.KAGGLE_API_TOKEN }}", TEST: "${{ inputs.test }}" }
         run: |
