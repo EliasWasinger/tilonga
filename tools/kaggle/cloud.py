@@ -56,5 +56,8 @@ def main(wanted):
         out = kaggle("kernels", "push", "-p", "k/run")
         if "error" in out.lower(): sys.exit("push failed: " + out[-300:])
         s["jobs"] = jobs; save(s); print("started", *jobs); return
+    if act == "running":   # say what it is doing, so a stuck notebook is seen at once
+        print(status.strip()[-300:]); log = kaggle("kernels", "logs", f"{user}/{KERNEL}", check=False).replace("\r", "\n").split("\n")
+        print(*("K| " + l[:300] for l in log[-25:] if l.strip()), sep="\n")
     print(act)
 if __name__ == "__main__": main(sys.argv[1:])
