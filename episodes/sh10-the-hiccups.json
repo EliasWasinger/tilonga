@@ -1,0 +1,16 @@
+{
+ "id": "sh10-the-hiccups",
+ "title": {"en":"Tango Has the Hiccups","es":"El hipo de Tango"},
+ "cast": {"bento":["Algenib","very deep, very slow, warm, half asleep"],"tango":["Puck","young, breathless, eager"],"pip":["Leda","tiny, sweet, bubbling with excitement"],"oliva":["Kore","clever, elegant, dry"]},
+ "beats": [{"at":0,"name":"Hic"},{"at":7,"name":"Cures"},{"at":14,"name":"Hello"},{"at":21,"name":"Gone"}],
+ "lines": [
+  {"id":"l1","who":["tango"],"beat":0,"act":"worried, surprised by his own body","en":"Oh no. I have the hiccups!","es":"Ay, no. ¡Tengo hipo!"},
+  {"id":"l2","who":["pip"],"beat":0,"act":"amazed, looking up at him","en":"He jumps so high!","es":"¡Salta muy alto!"},
+  {"id":"l3","who":["oliva"],"beat":1,"act":"expert, very sure, dry","en":"A good scare will fix it.","es":"Con un buen susto se va."},
+  {"id":"l4","who":["pip"],"beat":1,"act":"trying to sound terrifying, adorable instead","en":"Boo! I am a monster!","es":"¡Bu! ¡Soy un monstruo!"},
+  {"id":"l5","who":["tango"],"beat":1,"act":"tender, melting","en":"What a cute monster.","es":"Qué monstruo tan lindo."},
+  {"id":"l6","who":["bento"],"beat":2,"act":"very deep and slow, friendly, close to the ear","en":"Hello, Tango.","es":"Hola, Tango."},
+  {"id":"l7","who":["tango"],"beat":3,"act":"out of breath, then happy","en":"They are gone!","es":"¡Se me fue el hipo!"},
+  {"id":"l8","who":["bento"],"beat":3,"act":"calm, warm","en":"That is good news.","es":"Qué buena noticia."}
+ ]
+}

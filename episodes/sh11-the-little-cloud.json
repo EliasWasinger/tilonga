@@ -1,0 +1,16 @@
+{
+ "id": "sh11-the-little-cloud",
+ "title": {"en":"Tango's Little Cloud","es":"La nubecita de Tango"},
+ "cast": {"bento":["Algenib","very deep, very slow, warm, half asleep"],"tango":["Puck","young, breathless, eager"],"pip":["Leda","tiny, sweet, bubbling with excitement"],"oliva":["Kore","clever, elegant, dry"]},
+ "beats": [{"at":0,"name":"Sunny"},{"at":7,"name":"Rain"},{"at":14,"name":"Friends"},{"at":21,"name":"Shower"}],
+ "lines": [
+  {"id":"l1","who":["tango"],"beat":0,"act":"breathing in, delighted","en":"What a beautiful day!","es":"¡Qué día tan lindo!"},
+  {"id":"l2","who":["pip"],"beat":1,"act":"laughing with surprise","en":"It only rains on you!","es":"¡Llueve solo sobre ti!"},
+  {"id":"l3","who":["tango"],"beat":1,"act":"running, out of breath, alarmed","en":"It is following me!","es":"¡Me está siguiendo!"},
+  {"id":"l4","who":["oliva"],"beat":2,"act":"calm, she understands clouds","en":"It just wants a friend.","es":"Solo quiere un amigo."},
+  {"id":"l5","who":["tango"],"beat":2,"act":"shy, looking up, kind","en":"Okay. Are we friends?","es":"Bueno. ¿Somos amigos?"},
+  {"id":"l6","who":["bento"],"beat":3,"act":"pure pleasure, slow","en":"What a nice shower.","es":"Qué rica ducha."},
+  {"id":"l7","who":["oliva"],"beat":3,"act":"cold dignity, a warning","en":"No. Not me.","es":"No. A mí no."},
+  {"id":"l8","who":["pip"],"beat":3,"act":"giggling, very happy","en":"Now it likes you!","es":"¡Ahora le gustas tú!"}
+ ]
+}

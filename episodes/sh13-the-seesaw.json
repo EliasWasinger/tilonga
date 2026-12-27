@@ -1,0 +1,16 @@
+{
+ "id": "sh13-the-seesaw",
+ "title": {"en":"The Seesaw","es":"El sube y baja"},
+ "cast": {"bento":["Algenib","very deep, very slow, warm, half asleep"],"tango":["Puck","young, breathless, eager"],"pip":["Leda","tiny, sweet, bubbling with excitement"],"oliva":["Kore","clever, elegant, dry"]},
+ "beats": [{"at":0,"name":"Who plays"},{"at":7,"name":"Launch"},{"at":14,"name":"Balance"},{"at":21,"name":"Butterfly"}],
+ "lines": [
+  {"id":"l1","who":["tango"],"beat":0,"act":"inviting, full of energy","en":"Who wants to play with me?","es":"¿Quién juega conmigo?"},
+  {"id":"l2","who":["bento"],"beat":0,"act":"slow, happy to be asked","en":"I will play.","es":"Yo juego."},
+  {"id":"l3","who":["tango"],"beat":1,"act":"dizzy, thrilled","en":"That was very high!","es":"¡Eso fue muy alto!"},
+  {"id":"l4","who":["oliva"],"beat":1,"act":"doing sums, sure of herself","en":"We need three on this side.","es":"Hacen falta tres de este lado."},
+  {"id":"l5","who":["pip"],"beat":2,"act":"disappointed, puzzled","en":"It does not move.","es":"No se mueve."},
+  {"id":"l6","who":["oliva"],"beat":2,"act":"thoughtful, precise","en":"We need just a little more.","es":"Falta muy poquito."},
+  {"id":"l7","who":["bento"],"beat":3,"act":"enchanted, soft","en":"What a pretty butterfly.","es":"Qué linda mariposa."},
+  {"id":"l8","who":["pip"],"beat":3,"act":"screaming with joy","en":"We are flying!","es":"¡Estamos volando!"}
+ ]
+}

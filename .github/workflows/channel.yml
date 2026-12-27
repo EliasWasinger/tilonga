@@ -3,7 +3,7 @@ name: Channel
 on:
   workflow_dispatch:
     inputs:
-      action: { type: choice, options: [read, old-videos, setup, reschedule, hide-old-playlist, ears, hear], default: read }
+      action: { type: choice, options: [read, old-videos, setup, reschedule, hide-old-playlist, ears, hear, voices], default: read }
       privacy: { type: choice, options: [private, public], default: private }
       apply: { type: boolean, default: false }
       ids: { description: "ears: stories to listen to, e.g. sh05-the-big-sneeze:es sh06-statues", type: string, default: "" }
@@ -42,3 +42,11 @@ jobs:
         run: |
           [[ "$IDS" =~ ^[a-z0-9,\;\ -]+$ ]] || exit 1
           IFS=';' read -ra groups <<< "$IDS"; for g in "${groups[@]}"; do read -ra a <<< "$g"; node tools/hear.mjs "${a[@]}" || echo "FAILED $g"; done
+      # ids for "voices": stories separated by commas; records what is missing and saves it
+      - if: inputs.action == 'voices'
+        env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", IDS: "${{ inputs.ids }}" }
+        run: |
+          [[ "$IDS" =~ ^[a-z0-9,-]+$ ]] || exit 1
+          node tools/voices.mjs "$IDS" es || true; node tools/voices.mjs "$IDS" en || true
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add voices; git diff --cached --quiet || { git commit -qm "chore: voices [skip ci]"; git pull -q --rebase; git push -q; }

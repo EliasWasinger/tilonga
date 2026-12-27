@@ -1,0 +1,17 @@
+{
+ "id": "sh14-the-mystery-box",
+ "title": {"en":"The Mystery Box","es":"La caja misteriosa"},
+ "cast": {"bento":["Algenib","very deep, very slow, warm, half asleep"],"tango":["Puck","young, breathless, eager"],"pip":["Leda","tiny, sweet, bubbling with excitement"],"oliva":["Kore","clever, elegant, dry"]},
+ "beats": [{"at":0,"name":"A box"},{"at":7,"name":"It walks"},{"at":14,"name":"Open"},{"at":21,"name":"Room for all"}],
+ "lines": [
+  {"id":"l1","who":["pip"],"beat":0,"act":"curious, whispering loudly","en":"What is in the box?","es":"¿Qué hay en la caja?"},
+  {"id":"l2","who":["tango"],"beat":0,"act":"startled","en":"It moved!","es":"¡Se movió!"},
+  {"id":"l3","who":["oliva"],"beat":1,"act":"superior, eyes closed","en":"Boxes do not walk.","es":"Las cajas no caminan."},
+  {"id":"l4","who":["pip"],"beat":1,"act":"very matter of fact","en":"This one does.","es":"Esta sí camina."},
+  {"id":"l5","who":["tango"],"beat":2,"act":"brave voice, shaking a little","en":"Come out, monster!","es":"¡Sal de ahí, monstruo!"},
+  {"id":"l6","who":["bento"],"beat":2,"act":"whispering, slow","en":"I am hiding.","es":"Estoy escondido."},
+  {"id":"l7","who":["oliva"],"beat":2,"act":"puzzled, dry","en":"Hiding from who?","es":"¿Escondido de quién?"},
+  {"id":"l8","who":["bento"],"beat":3,"act":"thinking slowly, honest","en":"I do not remember.","es":"Ya no me acuerdo."},
+  {"id":"l9","who":["pip"],"beat":3,"act":"inviting everybody, joyful","en":"There is room for everybody!","es":"¡Hay lugar para todos!"}
+ ]
+}
