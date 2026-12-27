@@ -1,5 +1,5 @@
 name: Flow
-# The whole line: missing voices -> listen to them -> render on a Kaggle GPU -> checks -> upload with a release time. Each pass does what it can and ends.
+# The whole line: missing voices -> listen to them -> render on a Kaggle GPU -> checks -> upload (scheduled passes: public at once). Each pass does what it can and ends.
 # The schedule stays asleep until the repository variable AUTO is "true", and nothing is uploaded unless AUTO_PUBLISH is also "true".
 # Secrets: GEMINI_API_KEY, KAGGLE_API_TOKEN, YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET, YOUTUBE_REFRESH_TOKEN.
 on:
@@ -9,6 +9,7 @@ on:
       now: { description: "With publish: only publishes; everything that is ready goes public at once (no recording, no rendering)", type: boolean, default: false }
       test: { description: "Only try the cloud render with this video, e.g. sh01-hide-and-seek-es (run again to collect it; kept in the release \"test\")", type: string, default: "" }
   schedule:
+    - cron: "12 8 * * *" # soon after the free quotas renew (08:00 UTC)
     - cron: "37 9,15,20 * * *"
 permissions: { contents: write }
 concurrency: { group: flow, cancel-in-progress: false }
@@ -64,7 +65,7 @@ jobs:
           YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
           YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
-        run: node tools/flow.mjs check && node tools/flow.mjs publish ${{ inputs.now && '--now' || '' }}
+        run: node tools/flow.mjs check && node tools/flow.mjs publish ${{ (inputs.now || github.event_name == 'schedule') && '--now' || '' }}
       - name: Save the state
         if: always()
         run: |
