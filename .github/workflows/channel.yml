@@ -41,4 +41,4 @@ jobs:
         env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", IDS: "${{ inputs.ids }}" }
         run: |
           [[ "$IDS" =~ ^[a-z0-9,\;\ -]+$ ]] || exit 1
-          IFS=';' read -ra groups <<< "$IDS"; for g in "${groups[@]}"; do read -ra a <<< "$g"; node tools/hear.mjs "${a[@]}" || echo "FAILED $g"; done
+          node tools/models.mjs; IFS=';' read -ra groups <<< "$IDS"; for g in "${groups[@]}"; do read -ra a <<< "$g"; node tools/hear.mjs "${a[@]}" || echo "FAILED $g"; done
