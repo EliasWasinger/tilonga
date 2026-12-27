@@ -1,0 +1,37 @@
+{
+ "max_adds": 15,
+ "no_links": true,
+ "show": [],
+ "playlists": [
+  {
+   "title": "Tilonga · Historias largas para ver en familia",
+   "lang": "es",
+   "description": "Cinco historias divertidas en cada video, con Tango, Oliva, Bento, Pip y Leo.",
+   "match": "5 historias",
+   "only_lang": "es"
+  },
+  {
+   "title": "Tilonga · Long Episodes for the Whole Family",
+   "lang": "en",
+   "description": "Five funny stories in every video, with Tango, Oliva, Bento, Pip and Leo.",
+   "match": "5 funny stories",
+   "only_lang": "en"
+  },
+  {
+   "title": "Tilonga · Cuentos cortos y divertidos",
+   "lang": "es",
+   "description": "Aventuras cortas de Tango, Oliva, Bento, Pip y Leo, en español.",
+   "match": "\\| Tilonga",
+   "only_lang": "es",
+   "not": "5 historias"
+  },
+  {
+   "title": "Tilonga · Short Funny Stories",
+   "lang": "en",
+   "description": "Short adventures of Tango, Oliva, Bento, Pip and Leo, in English.",
+   "match": "\\| Tilonga",
+   "only_lang": "en",
+   "not": "5 funny stories"
+  }
+ ]
+}
