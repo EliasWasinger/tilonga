@@ -3,7 +3,7 @@ name: Channel
 on:
   workflow_dispatch:
     inputs:
-      action: { type: choice, options: [read, old-videos, setup, reschedule, hide-old-playlist, ears], default: read }
+      action: { type: choice, options: [read, old-videos, setup, reschedule, hide-old-playlist, ears, hear], default: read }
       privacy: { type: choice, options: [private, public], default: private }
       apply: { type: boolean, default: false }
       ids: { description: "ears: stories to listen to, e.g. sh05-the-big-sneeze:es sh06-statues", type: string, default: "" }
@@ -36,3 +36,9 @@ jobs:
         env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", IDS: "${{ inputs.ids }}" }
         run: |
           read -ra ids <<< "$IDS"; for x in "${ids[@]}"; do [[ "$x" =~ ^[a-z0-9-]+(:(es|en))?$ ]] || exit 1; node tools/ears.mjs "$x" || echo "FAILED $x"; done
+      # ids for "hear": the arguments of tools/hear.mjs, several groups separated by ";"
+      - if: inputs.action == 'hear'
+        env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", IDS: "${{ inputs.ids }}" }
+        run: |
+          [[ "$IDS" =~ ^[a-z0-9,\;\ -]+$ ]] || exit 1
+          IFS=';' read -ra groups <<< "$IDS"; for g in "${groups[@]}"; do read -ra a <<< "$g"; node tools/hear.mjs "${a[@]}" || echo "FAILED $g"; done
