@@ -1,0 +1,16 @@
+{
+ "id": "sh07-pips-balloon",
+ "title": {"en":"Pip's Balloon","es":"El globo de Pip"},
+ "cast": {"pip":["Leda","tiny, sweet, bubbling with excitement"],"tango":["Puck","young, breathless, eager"],"oliva":["Kore","clever, elegant, dry"],"bento":["Algenib","very deep, very slow, warm, half asleep"]},
+ "beats": [{"at":0,"name":"Up"},{"at":7,"name":"Tango"},{"at":13,"name":"Oliva"},{"at":20,"name":"Bento"}],
+ "lines": [
+  {"id":"l1","who":["pip"],"beat":0,"act":"bursting with pride","en":"Look at my balloon!","es":"¡Miren mi globo!"},
+  {"id":"l2","who":["pip"],"beat":0,"act":"puzzled and delighted, floating up","en":"Why are you all so small?","es":"¿Por qué están tan chiquitos?"},
+  {"id":"l3","who":["tango"],"beat":1,"act":"heroic leap","en":"I have got you!","es":"¡Yo te tengo!"},
+  {"id":"l4","who":["tango"],"beat":1,"act":"realising, nervous little laugh","en":"Who has got me?","es":"¿Y a mí quién me tiene?"},
+  {"id":"l5","who":["oliva"],"beat":2,"act":"calm and superior","en":"Relax. I have a plan.","es":"Tranquilos. Tengo un plan."},
+  {"id":"l6","who":["oliva"],"beat":2,"act":"floating away, still elegant, tight voice","en":"This is not the plan.","es":"Este no era el plan."},
+  {"id":"l7","who":["bento"],"beat":3,"act":"slow, unhurried, kind","en":"No rush.","es":"Sin apuro."},
+  {"id":"l8","who":["pip"],"beat":3,"act":"wild joy","en":"Again! Again!","es":"¡Otra vez! ¡Otra vez!"}
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "id": "sh06-statues",
+ "title": {"en":"Statues!","es":"¡Estatuas!"},
+ "cast": {"oliva":["Kore","clever, elegant, dry"],"tango":["Puck","young, breathless, eager"],"pip":["Leda","tiny, sweet, bubbling with excitement"],"bento":["Algenib","very deep, very slow, warm, half asleep"]},
+ "beats": [{"at":0,"name":"Round one"},{"at":9,"name":"Round two"},{"at":19,"name":"Round three"}],
+ "lines": [
+  {"id":"l1","who":["oliva"],"beat":0,"act":"playful game leader, counting slowly, then a sudden loud last word","en":"One, two, three... statues!","es":"Uno, dos, tres... ¡estatuas!"},
+  {"id":"l2","who":["oliva"],"beat":0,"act":"dry judge who saw everything","en":"Tango. You moved.","es":"Tango. Te moviste."},
+  {"id":"l3","who":["tango"],"beat":0,"act":"caught, inventing an excuse","en":"It was the wind!","es":"¡Fue el viento!"},
+  {"id":"l4","who":["oliva"],"beat":1,"act":"counting faster, suspicious, then a sudden loud last word","en":"One, two, three... statues!","es":"Uno, dos, tres... ¡estatuas!"},
+  {"id":"l5","who":["pip"],"beat":1,"act":"whispering without moving the lips, amazed","en":"Did Bento move?","es":"¿Bento se movió?"},
+  {"id":"l6","who":["oliva"],"beat":1,"act":"very sure of herself","en":"Impossible. He is asleep.","es":"Imposible. Está dormido."},
+  {"id":"l7","who":["oliva"],"beat":2,"act":"counting with confidence, about to win","en":"One, two...","es":"Uno, dos..."},
+  {"id":"l8","who":["bento"],"beat":2,"act":"very close, soft, victorious","en":"Statues.","es":"Estatuas."}
+ ]
+}

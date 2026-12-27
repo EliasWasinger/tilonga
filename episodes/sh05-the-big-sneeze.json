@@ -1,0 +1,15 @@
+{
+ "id": "sh05-the-big-sneeze",
+ "title": {"en":"The Big Sneeze","es":"El gran estornudo"},
+ "cast": {"tango":["Puck","young, breathless, eager"],"oliva":["Kore","clever, elegant, dry"],"bento":["Algenib","very deep, very slow, warm, half asleep"],"pip":["Leda","tiny, sweet, bubbling with excitement"]},
+ "beats": [{"at":0,"name":"The warning"},{"at":7,"name":"Nothing"},{"at":13,"name":"Tiny"},{"at":18,"name":"Pip"},{"at":25,"name":"Bless you"}],
+ "lines": [
+  {"id":"l1","who":["tango"],"beat":0,"act":"alarmed warning, urgent","en":"Bento is going to sneeze!","es":"¡Bento va a estornudar!"},
+  {"id":"l2","who":["oliva"],"beat":0,"act":"sharp command, a captain in a storm","en":"Everybody, hold on!","es":"¡Agárrense todos!"},
+  {"id":"l3","who":["bento"],"beat":1,"act":"calm, a little disappointed","en":"It went away.","es":"Se me fue."},
+  {"id":"l4","who":["bento"],"beat":2,"act":"the smallest, most polite sneeze in the world","en":"Ah... choo.","es":"Ah... chís."},
+  {"id":"l5","who":["tango"],"beat":2,"act":"puzzled, almost offended","en":"That was it?","es":"¿Eso fue todo?"},
+  {"id":"l6","who":["pip"],"beat":3,"act":"tiny nervous voice, nose tickling","en":"Uh-oh. My nose.","es":"Ay, ay. Mi nariz."},
+  {"id":"l7","who":["bento"],"beat":4,"act":"completely calm and kind","en":"Bless you.","es":"Salud."}
+ ]
+}

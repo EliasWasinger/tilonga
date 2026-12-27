@@ -2,29 +2,32 @@
  "settings": {
   "channel_title": "Tilonga",
   "slots": [
-   {"lang":"es","day":0,"time":"21:00"},
-   {"lang":"en","day":0,"time":"22:00"},
-   {"lang":"es","day":1,"time":"21:00"},
-   {"lang":"en","day":1,"time":"22:00"},
-   {"lang":"es","day":2,"time":"21:00"},
-   {"lang":"en","day":2,"time":"22:00"},
-   {"lang":"es","day":3,"time":"21:00"},
-   {"lang":"en","day":3,"time":"22:00"},
-   {"lang":"es","day":4,"time":"21:00"},
-   {"lang":"en","day":4,"time":"22:00"},
-   {"lang":"es","day":5,"time":"21:00"},
-   {"lang":"en","day":5,"time":"22:00"},
-   {"lang":"es","day":6,"time":"21:00"},
-   {"lang":"en","day":6,"time":"22:00"}
+   {"lang": "es", "day": 0, "time": "21:00"},
+   {"lang": "en", "day": 0, "time": "22:00"},
+   {"lang": "es", "day": 1, "time": "21:00"},
+   {"lang": "en", "day": 1, "time": "22:00"},
+   {"lang": "es", "day": 2, "time": "21:00"},
+   {"lang": "en", "day": 2, "time": "22:00"},
+   {"lang": "es", "day": 3, "time": "21:00"},
+   {"lang": "en", "day": 3, "time": "22:00"},
+   {"lang": "es", "day": 4, "time": "21:00"},
+   {"lang": "en", "day": 4, "time": "22:00"},
+   {"lang": "es", "day": 5, "time": "21:00"},
+   {"lang": "en", "day": 5, "time": "22:00"},
+   {"lang": "es", "day": 6, "time": "21:00"},
+   {"lang": "en", "day": 6, "time": "22:00"}
   ],
   "days_ahead": 8
  },
  "items": [
-  {"id":"sh01-hide-and-seek","scene":"sh01-hide-and-seek","size":"1080x1920"},
-  {"id":"button2","scene":"button2","size":"1920x1080"},
-  {"id":"long01-crazy-day","scene":"card","size":"1920x1080","parts":["sh04-the-toast-machine","sh02-do-not-wake-bento","button2","sh03-the-brave-dog","sh01-hide-and-seek"]},
-  {"id":"sh02-do-not-wake-bento","scene":"sh02-do-not-wake-bento","size":"1080x1920"},
-  {"id":"sh03-the-brave-dog","scene":"sh03-the-brave-dog","size":"1080x1920"},
-  {"id":"sh04-the-toast-machine","scene":"sh04-the-toast-machine","size":"1080x1920"}
+  {"id": "sh01-hide-and-seek", "scene": "sh01-hide-and-seek", "size": "1080x1920"},
+  {"id": "button2", "scene": "button2", "size": "1920x1080"},
+  {"id": "long01-crazy-day", "scene": "card", "size": "1920x1080", "parts": [ "sh04-the-toast-machine", "sh02-do-not-wake-bento", "button2", "sh03-the-brave-dog", "sh01-hide-and-seek" ]},
+  {"id": "sh02-do-not-wake-bento", "scene": "sh02-do-not-wake-bento", "size": "1080x1920"},
+  {"id": "sh03-the-brave-dog", "scene": "sh03-the-brave-dog", "size": "1080x1920"},
+  {"id": "sh04-the-toast-machine", "scene": "sh04-the-toast-machine", "size": "1080x1920"},
+  {"id": "sh05-the-big-sneeze", "scene": "sh05-the-big-sneeze", "size": "1080x1920"},
+  {"id": "sh06-statues", "scene": "sh06-statues", "size": "1080x1920"},
+  {"id": "sh07-pips-balloon", "scene": "sh07-pips-balloon", "size": "1080x1920"}
  ]
 }

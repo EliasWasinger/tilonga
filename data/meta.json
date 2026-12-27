@@ -176,5 +176,97 @@
     "Tilonga"
    ]
   }
+ },
+ "sh05-the-big-sneeze": {
+  "en": {
+   "title": "The Big Sneeze 🤧 | Tilonga",
+   "description": "Bento is about to sneeze, and everybody holds on tight. But nobody is watching Pip.\n\nTilonga: four animals live on the rooftops and look after the city."
+  },
+  "es": {
+   "title": "El gran estornudo 🤧 | Tilonga",
+   "description": "Bento está por estornudar y todos se agarran fuerte. Pero nadie está mirando a Pip.\n\nTilonga: cuatro animales viven en los tejados y cuidan la ciudad."
+  },
+  "tags": {
+   "en": [
+    "cartoon",
+    "sneeze",
+    "funny animals",
+    "capybara",
+    "puppy",
+    "raccoon",
+    "Tilonga"
+   ],
+   "es": [
+    "dibujos animados",
+    "estornudo",
+    "animales graciosos",
+    "carpincho",
+    "perrito",
+    "mapache",
+    "Tilonga"
+   ]
+  }
+ },
+ "sh06-statues": {
+  "en": {
+   "title": "Statues! Who Moved? 🗿 | Tilonga",
+   "description": "One, two, three, statues! Nobody has ever seen Bento move. Keep your eyes on him.\n\nTilonga: four animals live on the rooftops and look after the city."
+  },
+  "es": {
+   "title": "¡Estatuas! ¿Quién se movió? 🗿 | Tilonga",
+   "description": "Uno, dos, tres, ¡estatuas! Nadie vio nunca moverse a Bento. No le saques los ojos de encima.\n\nTilonga: cuatro animales viven en los tejados y cuidan la ciudad."
+  },
+  "tags": {
+   "en": [
+    "cartoon",
+    "red light green light",
+    "kids game",
+    "funny animals",
+    "capybara",
+    "puppy",
+    "raccoon",
+    "Tilonga"
+   ],
+   "es": [
+    "dibujos animados",
+    "juego de las estatuas",
+    "juegos para niños",
+    "animales graciosos",
+    "carpincho",
+    "perrito",
+    "mapache",
+    "Tilonga"
+   ]
+  }
+ },
+ "sh07-pips-balloon": {
+  "en": {
+   "title": "Pip's Balloon Goes Up, Up, Up! 🎈 | Tilonga",
+   "description": "Pip's balloon is a little too big. Tango grabs Pip, Oliva grabs Tango... and who grabs Oliva?\n\nTilonga: four animals live on the rooftops and look after the city."
+  },
+  "es": {
+   "title": "¡El globo de Pip sube y sube! 🎈 | Tilonga",
+   "description": "El globo de Pip es un poquito grande. Tango agarra a Pip, Oliva agarra a Tango... ¿y quién agarra a Oliva?\n\nTilonga: cuatro animales viven en los tejados y cuidan la ciudad."
+  },
+  "tags": {
+   "en": [
+    "cartoon",
+    "balloon",
+    "funny animals",
+    "capybara",
+    "puppy",
+    "raccoon",
+    "Tilonga"
+   ],
+   "es": [
+    "dibujos animados",
+    "globo",
+    "animales graciosos",
+    "carpincho",
+    "perrito",
+    "mapache",
+    "Tilonga"
+   ]
+  }
  }
 }
