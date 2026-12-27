@@ -1,0 +1,16 @@
+{
+ "id": "sh31-the-great-pip",
+ "title": {"en":"The Great Pip","es":"El Gran Pip"},
+ "cast": {"bento":["Algenib","very deep, very slow, warm, half asleep"],"tango":["Puck","young, breathless, eager"],"pip":["Leda","tiny, sweet, bubbling with excitement"],"oliva":["Kore","clever, elegant, dry"]},
+ "beats": [{"at":0,"name":"Magic"},{"at":7,"name":"Trick"},{"at":14,"name":"Gone"},{"at":21,"name":"Back"}],
+ "lines": [
+  {"id":"l1","who":["pip"],"beat":0,"act":"grand little magician","en":"I am the Great Pip!","es":"¡Yo soy el Gran Pip!"},
+  {"id":"l2","who":["tango"],"beat":0,"act":"excited fan","en":"Do some magic, please!","es":"¡Haz magia, por favor!"},
+  {"id":"l3","who":["pip"],"beat":0,"act":"mysterious, theatrical","en":"One, two, three!","es":"¡Uno, dos, tres!"},
+  {"id":"l4","who":["oliva"],"beat":1,"act":"unimpressed, dry","en":"That is only a trick.","es":"Eso es solo un truco."},
+  {"id":"l5","who":["tango"],"beat":2,"act":"alarmed, funny","en":"Where is Oliva?","es":"¿Dónde está Oliva?"},
+  {"id":"l6","who":["pip"],"beat":2,"act":"tiny panic","en":"I do not know!","es":"¡No lo sé!"},
+  {"id":"l7","who":["bento"],"beat":2,"act":"very calm, slow","en":"Try it backwards.","es":"Prueba al revés."},
+  {"id":"l8","who":["oliva"],"beat":3,"act":"dreamy, elegant, pleased","en":"I liked it over there.","es":"Me gustó ese lugar."}
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "id": "sh33-the-little-egg",
+ "title": {"en":"The Little Egg","es":"El huevito"},
+ "cast": {"bento":["Algenib","very deep, very slow, warm, half asleep"],"tango":["Puck","young, breathless, eager"],"pip":["Leda","tiny, sweet, bubbling with excitement"],"oliva":["Kore","clever, elegant, dry"]},
+ "beats": [{"at":0,"name":"Egg"},{"at":7,"name":"Hello"},{"at":14,"name":"Mom"},{"at":21,"name":"Nap"}],
+ "lines": [
+  {"id":"l1","who":["pip"],"beat":0,"act":"whispering, amazed","en":"Look! An egg!","es":"¡Miren! ¡Un huevo!"},
+  {"id":"l2","who":["tango"],"beat":0,"act":"startled, curious","en":"It is moving!","es":"¡Se está moviendo!"},
+  {"id":"l3","who":["oliva"],"beat":0,"act":"soft, careful","en":"Careful. It is opening.","es":"Cuidado. Se está abriendo."},
+  {"id":"l4","who":["pip"],"beat":1,"act":"tender, sweet","en":"Hello, little chick!","es":"¡Hola, pollito!"},
+  {"id":"l5","who":["tango"],"beat":2,"act":"amused, amazed","en":"It thinks Bento is its mom!","es":"¡Cree que Bento es su mamá!"},
+  {"id":"l6","who":["bento"],"beat":2,"act":"slow, gentle, a little embarrassed","en":"I am not your mom.","es":"Yo no soy tu mamá."},
+  {"id":"l7","who":["bento"],"beat":3,"act":"giving in, very tender","en":"All right. Five minutes.","es":"Bueno. Cinco minutos."},
+  {"id":"l8","who":["oliva"],"beat":3,"act":"dry, amused whisper","en":"That was three hours ago.","es":"Eso fue hace tres horas."}
+ ]
+}

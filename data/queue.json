@@ -55,6 +55,12 @@
   {"id": "long06-little-robot", "scene": "card", "size": "1920x1080", "parts": ["sh28-the-little-robot", "sh25-the-tickly-feather", "sh29-one-hundred-dominoes", "sh26-the-bouncy-shoes", "sh27-the-ball-of-wool"]},
   {"id": "sh25-the-tickly-feather", "scene": "sh25-the-tickly-feather", "size": "1080x1920"},
   {"id": "sh26-the-bouncy-shoes", "scene": "sh26-the-bouncy-shoes", "size": "1080x1920"},
-  {"id": "sh27-the-ball-of-wool", "scene": "sh27-the-ball-of-wool", "size": "1080x1920"}
+  {"id": "sh27-the-ball-of-wool", "scene": "sh27-the-ball-of-wool", "size": "1080x1920"},
+  {"id": "sh33-the-little-egg", "scene": "sh33-the-little-egg", "size": "1080x1920"},
+  {"id": "sh30-the-other-snowman", "scene": "sh30-the-other-snowman", "size": "1080x1920"},
+  {"id": "long07-little-egg", "scene": "card", "size": "1920x1080", "parts": ["sh33-the-little-egg", "sh31-the-great-pip", "sh32-the-flying-pancake", "sh34-the-family-photo", "sh30-the-other-snowman"]},
+  {"id": "sh31-the-great-pip", "scene": "sh31-the-great-pip", "size": "1080x1920"},
+  {"id": "sh32-the-flying-pancake", "scene": "sh32-the-flying-pancake", "size": "1080x1920"},
+  {"id": "sh34-the-family-photo", "scene": "sh34-the-family-photo", "size": "1080x1920"}
  ]
 }

@@ -1,0 +1,16 @@
+{
+ "id": "sh34-the-family-photo",
+ "title": {"en":"The Family Photo","es":"La foto de familia"},
+ "cast": {"bento":["Algenib","very deep, very slow, warm, half asleep"],"tango":["Puck","young, breathless, eager"],"pip":["Leda","tiny, sweet, bubbling with excitement"],"oliva":["Kore","clever, elegant, dry"]},
+ "beats": [{"at":0,"name":"Smile"},{"at":7,"name":"Again"},{"at":14,"name":"Missing"},{"at":21,"name":"Together"}],
+ "lines": [
+  {"id":"l1","who":["oliva"],"beat":0,"act":"organized photographer","en":"Smile, everybody!","es":"¡Sonrían todos!"},
+  {"id":"l2","who":["oliva"],"beat":0,"act":"dry, disappointed","en":"Tango, you moved.","es":"Tango, te moviste."},
+  {"id":"l3","who":["tango"],"beat":1,"act":"apologetic, cheerful","en":"Sorry! One more!","es":"¡Perdón! ¡Otra más!"},
+  {"id":"l4","who":["oliva"],"beat":1,"act":"exasperated, funny","en":"Pip! We only see your nose!","es":"¡Pip! ¡Solo se ve tu nariz!"},
+  {"id":"l5","who":["tango"],"beat":2,"act":"laughing","en":"Oliva, where are you?","es":"Oliva, ¿dónde estás tú?"},
+  {"id":"l6","who":["bento"],"beat":2,"act":"calm, slow, kind","en":"Let me try.","es":"Déjenme a mí."},
+  {"id":"l7","who":["pip"],"beat":3,"act":"delighted","en":"We are all in it!","es":"¡Salimos todos!"},
+  {"id":"l8","who":["oliva"],"beat":3,"act":"warm, moved, elegant","en":"Now it is perfect.","es":"Ahora sí es perfecta."}
+ ]
+}

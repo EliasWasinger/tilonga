@@ -1,0 +1,16 @@
+{
+ "id": "sh30-the-other-snowman",
+ "title": {"en":"The Other Snowman","es":"El otro muñeco de nieve"},
+ "cast": {"bento":["Algenib","very deep, very slow, warm, half asleep"],"tango":["Puck","young, breathless, eager"],"pip":["Leda","tiny, sweet, bubbling with excitement"],"oliva":["Kore","clever, elegant, dry"]},
+ "beats": [{"at":0,"name":"Snow"},{"at":7,"name":"Build"},{"at":14,"name":"Two"},{"at":21,"name":"Surprise"}],
+ "lines": [
+  {"id":"l1","who":["tango"],"beat":0,"act":"amazed, thrilled","en":"It is snowing!","es":"¡Está nevando!"},
+  {"id":"l2","who":["pip"],"beat":0,"act":"bursting with excitement","en":"Let us make a snowman!","es":"¡Hagamos un muñeco de nieve!"},
+  {"id":"l3","who":["oliva"],"beat":1,"act":"elegant, like an artist","en":"Perfect. It needs a nose.","es":"Perfecto. Le falta la nariz."},
+  {"id":"l4","who":["pip"],"beat":2,"act":"surprised, delighted","en":"Now there are two!","es":"¡Ahora hay dos!"},
+  {"id":"l5","who":["tango"],"beat":2,"act":"puzzled, whispering","en":"Who made that one?","es":"¿Quién hizo ese otro?"},
+  {"id":"l6","who":["oliva"],"beat":2,"act":"thoughtful, suspicious","en":"It looks like Bento.","es":"Se parece a Bento."},
+  {"id":"l7","who":["bento"],"beat":3,"act":"very slow, waking up, warm","en":"Good morning.","es":"Buenos días."},
+  {"id":"l8","who":["pip"],"beat":3,"act":"amazed, laughing","en":"The snowman can talk!","es":"¡El muñeco de nieve habla!"}
+ ]
+}

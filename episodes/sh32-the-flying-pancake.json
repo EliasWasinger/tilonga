@@ -1,0 +1,16 @@
+{
+ "id": "sh32-the-flying-pancake",
+ "title": {"en":"The Flying Pancake","es":"El panqueque volador"},
+ "cast": {"bento":["Algenib","very deep, very slow, warm, half asleep"],"tango":["Puck","young, breathless, eager"],"pip":["Leda","tiny, sweet, bubbling with excitement"],"oliva":["Kore","clever, elegant, dry"]},
+ "beats": [{"at":0,"name":"Flip"},{"at":7,"name":"Gone"},{"at":14,"name":"Splat"},{"at":21,"name":"Twelve"}],
+ "lines": [
+  {"id":"l1","who":["tango"],"beat":0,"act":"proud, eager","en":"Watch me flip this pancake!","es":"¡Miren cómo vuela mi panqueque!"},
+  {"id":"l2","who":["pip"],"beat":0,"act":"cheering","en":"Again! Much higher!","es":"¡Otra vez! ¡Mucho más alto!"},
+  {"id":"l3","who":["oliva"],"beat":1,"act":"dry, looking up","en":"It is not coming down.","es":"No vuelve a bajar."},
+  {"id":"l4","who":["tango"],"beat":1,"act":"hopeful, looking up","en":"I can still see it!","es":"¡Todavía lo veo!"},
+  {"id":"l5","who":["pip"],"beat":2,"act":"giggling","en":"You look delicious!","es":"¡Te ves delicioso!"},
+  {"id":"l6","who":["tango"],"beat":2,"act":"content, slightly muffled","en":"It smells so good in here!","es":"¡Qué rico huele aquí adentro!"},
+  {"id":"l7","who":["oliva"],"beat":2,"act":"alarmed","en":"Why are there more?","es":"¿Por qué caen más?"},
+  {"id":"l8","who":["bento"],"beat":3,"act":"slow, satisfied","en":"I asked for twelve.","es":"Yo pedí doce."}
+ ]
+}
