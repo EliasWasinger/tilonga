@@ -11,6 +11,6 @@
   {"id":"l5","who":["oliva"],"beat":2,"act":"almost whispering, tense","en":"Nobody breathe.","es":"Que nadie respire."},
   {"id":"l6","who":["pip"],"beat":2,"act":"bright idea, very excited","en":"It needs a cherry!","es":"¡Le falta la cereza!"},
   {"id":"l7","who":["bento"],"beat":3,"act":"satisfied, slow, mouth just emptied","en":"Very tasty.","es":"Muy rico."},
-  {"id":"l8","who":["bento"],"beat":3,"act":"polite, hopeful","en":"Do you have orange?","es":"¿Hay de naranja?"}
+  {"id":"l8","who":["bento"],"beat":3,"act":"polite, hopeful question, every word clear","en":"Do you have orange?","es":"¿Hay de naranja?"}
  ]
 }
