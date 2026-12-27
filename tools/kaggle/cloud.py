@@ -57,6 +57,9 @@ def main(wanted):
         if "error" in out.lower(): sys.exit("push failed: " + out[-300:])
         s["jobs"] = jobs; save(s); print("started", *jobs); return
     if act == "running":   # say what it is doing, so a stuck notebook is seen at once
+        if "queued" in status.lower():   # an account runs few GPU notebooks at a time: show which others are active
+            refs = [l.split(",")[0] for l in kaggle("kernels", "list", "--mine", "--sort-by", "dateRun", "--page-size", "8", "--csv", check=False).split("\n") if "/" in l.split(",")[0]]
+            for r in refs: print("OTHER", kaggle("kernels", "status", r, check=False).strip()[-120:].replace("\n", " "))
         print(status.strip()[-300:]); log = kaggle("kernels", "logs", f"{user}/{KERNEL}", check=False).replace("\r", "\n").split("\n")
         print(*("K| " + l[:300] for l in log[-25:] if l.strip()), sep="\n")
     print(act)
