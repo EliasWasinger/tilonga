@@ -1,4 +1,9 @@
 {
- "jobs": [],
+ "jobs": [
+  "sh05-the-big-sneeze-es",
+  "sh05-the-big-sneeze-en",
+  "sh06-statues-es",
+  "sh06-statues-en"
+ ],
  "tries": {}
 }
