@@ -6,6 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       publish: { description: "Upload checked videos now (they become public at their release time)", type: boolean, default: false }
+      now: { description: "With publish: everything that is ready goes public at once, without waiting for its release time", type: boolean, default: false }
       test: { description: "Only try the cloud render with this video, e.g. sh01-hide-and-seek-es (run again to collect it; kept in the release \"test\")", type: string, default: "" }
   schedule:
     - cron: "37 9,15,20 * * *"
@@ -62,7 +63,7 @@ jobs:
           YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
           YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
-        run: node tools/flow.mjs check && node tools/flow.mjs publish
+        run: node tools/flow.mjs check && node tools/flow.mjs publish ${{ inputs.now && '--now' || '' }}
       - name: Save the state
         if: always()
         run: |
