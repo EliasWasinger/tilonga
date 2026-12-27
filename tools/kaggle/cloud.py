@@ -52,7 +52,7 @@ def main(wanted):
             if "ready" in kaggle("datasets", "status", f"{user}/{SRC}", check=False): break
         else: sys.exit("the source dataset is not ready")
         src = open("tools/kaggle/render.py").read().replace("'__JOBS__'", repr(json.dumps([k.rsplit("-", 1) for k in jobs]))); open("k/run/render.py", "w").write(src)
-        json.dump({"id": f"{user}/{KERNEL}", "title": KERNEL, "code_file": "render.py", "language": "python", "kernel_type": "script", "is_private": True, "enable_gpu": True, "enable_internet": True, "dataset_sources": [f"{user}/{SRC}"], "competition_sources": [], "kernel_sources": []}, open("k/run/kernel-metadata.json", "w"))
+        json.dump({"id": f"{user}/{KERNEL}", "title": KERNEL, "code_file": "render.py", "language": "python", "kernel_type": "script", "is_private": True, "enable_gpu": True, "machine_shape": "NvidiaTeslaT4", "enable_internet": True, "dataset_sources": [f"{user}/{SRC}"], "competition_sources": [], "kernel_sources": []}, open("k/run/kernel-metadata.json", "w"))
         out = kaggle("kernels", "push", "-p", "k/run")
         if "error" in out.lower(): sys.exit("push failed: " + out[-300:])
         s["jobs"] = jobs; save(s); print("started", *jobs); return
