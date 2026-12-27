@@ -1,0 +1,3 @@
+import test from 'node:test'; import assert from 'node:assert/strict'; import { due } from '../tools/pass.mjs'; const T = s => Date.parse(s + 'Z');
+test('the first pass after a main hour does its work, also when GitHub is late or skipped it', () => { assert.equal(due(T('2026-12-28T08:12:00'), T('2026-12-27T20:40:00')), true); assert.equal(due(T('2026-12-28T11:07:00'), T('2026-12-28T08:15:00')), true); assert.equal(due(T('2026-12-28T11:07:00'), 0), true); });
+test('the other passes only render', () => { assert.equal(due(T('2026-12-28T11:07:00'), T('2026-12-28T09:50:00')), false); assert.equal(due(T('2026-12-28T08:05:00'), T('2026-12-27T20:40:00')), false); });

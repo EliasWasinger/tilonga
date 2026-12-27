@@ -11,7 +11,7 @@ on:
   schedule:
     - cron: "12 8 * * *" # soon after the free quotas renew (08:00 UTC)
     - cron: "37 9,15,20 * * *"
-    - cron: "7 10-14,16-19,21-23 * * *" # render only: collects finished videos and starts the next ones; no recording, no uploading
+    - cron: "7 9-23 * * *" # mostly render only; takes over a main pass that GitHub dropped or delayed (tools/pass.mjs)
 permissions: { contents: write }
 concurrency: { group: flow, cancel-in-progress: false }
 jobs:
@@ -26,10 +26,14 @@ jobs:
         with: { node-version: 22 }
       - run: |
           node --test tests/*.test.mjs && python3 tests/cloud_test.py && python3 tests/workflow_test.py && node tools/flow.mjs status
+      - name: Kind of pass
+        id: pass
+        if: github.event_name == 'schedule'
+        run: node tools/pass.mjs | tee -a "$GITHUB_OUTPUT"
       # Recorded lines are kept, so a run stopped by the daily free quota goes on the next day.
       - name: Voices
         id: voices
-        if: ${{ !inputs.test && !inputs.now && github.event.schedule != '7 10-14,16-19,21-23 * * *' }}
+        if: ${{ !inputs.test && !inputs.now && (github.event_name != 'schedule' || steps.pass.outputs.main == 'true') }}
         continue-on-error: true
         env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}" }
         run: |
@@ -61,7 +65,7 @@ jobs:
           if ls out/final/*.mp4 > /dev/null 2>&1; then node tools/flow.mjs store; fi
       - name: Publish
         id: publish
-        if: ${{ !cancelled() && !inputs.test && (inputs.publish || (github.event_name == 'schedule' && github.event.schedule != '7 10-14,16-19,21-23 * * *' && vars.AUTO_PUBLISH == 'true')) }}
+        if: ${{ !cancelled() && !inputs.test && (inputs.publish || (github.event_name == 'schedule' && steps.pass.outputs.main == 'true' && vars.AUTO_PUBLISH == 'true')) }}
         env:
           YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
