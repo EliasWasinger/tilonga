@@ -1,7 +1,8 @@
 // Gemini TTS, with an acting note per line ("act") and sound tags such as <gasp>: node tools/voices.mjs <story[,story...]> [en,es] [who,who]   (needs GEMINI_API_KEY)
 // The free tier counts requests, not words (10 a day per model), so one take holds everything a character still has to say in all the stories given.
 import fs from 'node:fs'; import { split } from './split.mjs';
-const ACC = { es: 'neutral Latin American Spanish', en: 'natural American English' }, MODELS = ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts'], MAX = 12, wait = ms => new Promise(r => setTimeout(r, ms));
+// Only the main model: the lite one gives some characters (Tango in English) another voice. --lite allows it as a second choice.
+const ACC = { es: 'neutral Latin American Spanish', en: 'natural American English' }, MODELS = ['gemini-3.8-flash-tts', ...(process.argv.includes('--lite') ? ['gemini-3.8-flash-lite-tts'] : [])], MAX = 12, wait = ms => new Promise(r => setTimeout(r, ms));
 const dig = o => { if (!o || typeof o !== 'object') return; if (typeof o.data === 'string' && (o.type === 'audio' || /audio/.test(o.mime_type || ''))) return o.data; for (const v of Object.values(o)) { const f = dig(v); if (f) return f; } };
 // eps: episode files; done(path) tells whether a line is recorded. A story's lines for one character stay in the same take, so the voice does not change halfway.
 export function takes(eps, lang, done, only) { const by = {};
