@@ -31,7 +31,7 @@ def main(wanted):
     api = KaggleApi(); api.authenticate(); user = api.get_config_value("username") or sys.exit("no Kaggle user")
     print(f"::add-mask::{user}"); s = load()
     status = kaggle("kernels", "status", f"{user}/{KERNEL}", check=False) if s["jobs"] else ""
-    act, jobs = decide(s, wanted, status)
+    act, jobs = decide(s, wanted, status); bad = False
     if act == "collect":
         os.makedirs(FINAL, exist_ok=True); kaggle("kernels", "output", f"{user}/{KERNEL}", "-p", FINAL, check=False)
         good = [k for k in jobs if passed(k)]
@@ -39,7 +39,10 @@ def main(wanted):
         s["jobs"] = []; save(s); print("collected", *good)
         for k in set(jobs) - set(good): print(f"::error::{k} did not render, try {s['tries'][k]} of 3 (log in the Kaggle notebook {KERNEL})")
         if len(good) < len(jobs): show_log()
-        sys.exit(0 if len(good) == len(jobs) else 1)
+        bad = len(good) < len(jobs)
+        # The next batch starts in the same pass: waiting for the next one would lose half of the day.
+        act, jobs = decide(s, [k for k in wanted if k not in good], "")
+        if act != "start": sys.exit(1 if bad else 0)
     if act == "start":
         os.makedirs("k/data", exist_ok=True); os.makedirs("k/run", exist_ok=True)
         subprocess.run(["tar", "czf", "k/data/src.dat", "package.json", "package-lock.json", "engine", "episodes", "voices", "tools", "data"], check=True)
@@ -55,7 +58,7 @@ def main(wanted):
         json.dump({"id": f"{user}/{KERNEL}", "title": KERNEL, "code_file": "render.py", "language": "python", "kernel_type": "script", "is_private": True, "enable_gpu": True, "machine_shape": "NvidiaTeslaT4", "enable_internet": True, "dataset_sources": [f"{user}/{SRC}"], "competition_sources": [], "kernel_sources": []}, open("k/run/kernel-metadata.json", "w"))
         out = kaggle("kernels", "push", "-p", "k/run")
         if "error" in out.lower(): sys.exit("push failed: " + out[-300:])
-        s["jobs"] = jobs; save(s); print("started", *jobs); return
+        s["jobs"] = jobs; save(s); print("started", *jobs); sys.exit(1 if bad else 0)
     if act == "running":   # say what it is doing, so a stuck notebook is seen at once
         if "queued" in status.lower():   # an account runs few GPU notebooks at a time: show which others are active
             refs = [l.split(",")[0] for l in kaggle("kernels", "list", "--mine", "--sort-by", "dateRun", "--page-size", "8", "--csv", check=False).split("\n") if "/" in l.split(",")[0]]
