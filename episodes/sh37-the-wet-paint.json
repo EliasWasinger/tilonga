@@ -1,0 +1,16 @@
+{
+ "id": "sh37-the-wet-paint",
+ "title": {"en":"The Wet Paint","es":"La pintura fresca"},
+ "cast": {"bento":["Algenib","very deep, very slow, warm, half asleep"],"tango":["Puck","young, breathless, eager"],"pip":["Leda","tiny, sweet, bubbling with excitement"],"oliva":["Kore","clever, elegant, dry"]},
+ "beats": [{"at":0,"name":"Do not touch"},{"at":7,"name":"Oops"},{"at":14,"name":"Who was it"},{"at":21,"name":"Art"}],
+ "lines": [
+  {"id":"l1","who":["oliva"],"beat":0,"act":"proud, warning","en":"Wet paint. Do not touch!","es":"Pintura fresca. ¡No tocar!"},
+  {"id":"l2","who":["tango"],"beat":0,"act":"very confident","en":"I never touch anything.","es":"Yo nunca toco nada."},
+  {"id":"l3","who":["pip"],"beat":1,"act":"amused","en":"Tango, your paw is blue.","es":"Tango, tienes la pata azul."},
+  {"id":"l4","who":["tango"],"beat":1,"act":"innocent, nervous","en":"It was not me!","es":"¡Yo no fui!"},
+  {"id":"l5","who":["oliva"],"beat":2,"act":"shocked, dramatic","en":"Who touched my bench?","es":"¿Quién tocó mi banco?"},
+  {"id":"l6","who":["bento"],"beat":2,"act":"slow, honest","en":"I only sat down.","es":"Yo solo me senté."},
+  {"id":"l7","who":["pip"],"beat":3,"act":"laughing hard","en":"Bento has stripes!","es":"¡Bento tiene rayas!"},
+  {"id":"l8","who":["oliva"],"beat":3,"act":"thinking, then enchanted","en":"It is a work of art.","es":"Es una obra de arte."}
+ ]
+}

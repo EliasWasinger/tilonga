@@ -1,0 +1,16 @@
+{
+ "id": "sh39-the-surprise-party",
+ "title": {"en":"The Surprise Party","es":"La fiesta sorpresa"},
+ "cast": {"bento":["Algenib","very deep, very slow, warm, half asleep"],"tango":["Puck","young, breathless, eager"],"pip":["Leda","tiny, sweet, bubbling with excitement"],"oliva":["Kore","clever, elegant, dry"]},
+ "beats": [{"at":0,"name":"Hide"},{"at":7,"name":"Wait"},{"at":14,"name":"Asleep"},{"at":21,"name":"Surprise"}],
+ "lines": [
+  {"id":"l1","who":["pip"],"beat":0,"act":"excited whisper","en":"Bento is coming! Hide!","es":"¡Ahí viene Bento! ¡Escóndanse!"},
+  {"id":"l2","who":["tango"],"beat":0,"act":"whispering, impatient","en":"Is he here yet?","es":"¿Ya llegó?"},
+  {"id":"l3","who":["oliva"],"beat":1,"act":"dry whisper","en":"He walks very slowly.","es":"Camina muy despacio."},
+  {"id":"l4","who":["tango"],"beat":1,"act":"tired","en":"And now?","es":"¿Y ahora?"},
+  {"id":"l5","who":["pip"],"beat":1,"act":"yawning, sleepy","en":"Not yet.","es":"Todavía no."},
+  {"id":"l6","who":["bento"],"beat":2,"act":"gentle, cheerful, slow","en":"Surprise!","es":"¡Sorpresa!"},
+  {"id":"l7","who":["pip"],"beat":3,"act":"startled, funny protest","en":"That was our line!","es":"¡Eso lo decíamos nosotros!"},
+  {"id":"l8","who":["bento"],"beat":3,"act":"warm, hungry","en":"Shall we eat the cake?","es":"¿Comemos la torta?"}
+ ]
+}

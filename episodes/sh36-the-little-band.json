@@ -1,0 +1,16 @@
+{
+ "id": "sh36-the-little-band",
+ "title": {"en":"The Little Band","es":"La pequeña orquesta"},
+ "cast": {"bento":["Algenib","very deep, very slow, warm, half asleep"],"tango":["Puck","young, breathless, eager"],"pip":["Leda","tiny, sweet, bubbling with excitement"],"oliva":["Kore","clever, elegant, dry"]},
+ "beats": [{"at":0,"name":"Ready"},{"at":7,"name":"Noise"},{"at":14,"name":"Triangle"},{"at":21,"name":"Again"}],
+ "lines": [
+  {"id":"l1","who":["oliva"],"beat":0,"act":"serious conductor","en":"Orchestra, attention!","es":"¡Orquesta, atención!"},
+  {"id":"l2","who":["pip"],"beat":0,"act":"proud","en":"I play the trumpet!","es":"¡Yo toco la trompeta!"},
+  {"id":"l3","who":["tango"],"beat":0,"act":"bursting with energy","en":"And I play the drum!","es":"¡Y yo toco el tambor!"},
+  {"id":"l4","who":["oliva"],"beat":1,"act":"desperate, funny","en":"Stop! What a noise!","es":"¡Basta! ¡Qué ruido!"},
+  {"id":"l5","who":["tango"],"beat":2,"act":"curious","en":"What do you play, Bento?","es":"Bento, ¿y tú qué tocas?"},
+  {"id":"l6","who":["bento"],"beat":2,"act":"calm, slow, modest","en":"The triangle.","es":"El triángulo."},
+  {"id":"l7","who":["pip"],"beat":3,"act":"awed whisper","en":"That was beautiful!","es":"¡Qué hermoso!"},
+  {"id":"l8","who":["oliva"],"beat":3,"act":"moved, almost crying","en":"One more time, please.","es":"Otra vez, por favor."}
+ ]
+}

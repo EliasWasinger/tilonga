@@ -61,6 +61,12 @@
   {"id": "long07-little-egg", "scene": "card", "size": "1920x1080", "parts": ["sh33-the-little-egg", "sh31-the-great-pip", "sh32-the-flying-pancake", "sh34-the-family-photo", "sh30-the-other-snowman"]},
   {"id": "sh31-the-great-pip", "scene": "sh31-the-great-pip", "size": "1080x1920"},
   {"id": "sh32-the-flying-pancake", "scene": "sh32-the-flying-pancake", "size": "1080x1920"},
-  {"id": "sh34-the-family-photo", "scene": "sh34-the-family-photo", "size": "1080x1920"}
+  {"id": "sh34-the-family-photo", "scene": "sh34-the-family-photo", "size": "1080x1920"},
+  {"id": "sh38-too-much-foam", "scene": "sh38-too-much-foam", "size": "1080x1920"},
+  {"id": "sh39-the-surprise-party", "scene": "sh39-the-surprise-party", "size": "1080x1920"},
+  {"id": "long08-too-much-foam", "scene": "card", "size": "1920x1080", "parts": ["sh38-too-much-foam", "sh35-the-treasure-map", "sh37-the-wet-paint", "sh36-the-little-band", "sh39-the-surprise-party"]},
+  {"id": "sh35-the-treasure-map", "scene": "sh35-the-treasure-map", "size": "1080x1920"},
+  {"id": "sh36-the-little-band", "scene": "sh36-the-little-band", "size": "1080x1920"},
+  {"id": "sh37-the-wet-paint", "scene": "sh37-the-wet-paint", "size": "1080x1920"}
  ]
 }

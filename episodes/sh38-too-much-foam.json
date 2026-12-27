@@ -1,0 +1,16 @@
+{
+ "id": "sh38-too-much-foam",
+ "title": {"en":"Too Much Foam","es":"Demasiada espuma"},
+ "cast": {"bento":["Algenib","very deep, very slow, warm, half asleep"],"tango":["Puck","young, breathless, eager"],"pip":["Leda","tiny, sweet, bubbling with excitement"],"oliva":["Kore","clever, elegant, dry"]},
+ "beats": [{"at":0,"name":"One drop"},{"at":7,"name":"It grows"},{"at":14,"name":"Beards"},{"at":21,"name":"Bento"}],
+ "lines": [
+  {"id":"l1","who":["oliva"],"beat":0,"act":"careful, scientific","en":"One drop of soap. Only one.","es":"Una gota de jabón. Solo una."},
+  {"id":"l2","who":["tango"],"beat":0,"act":"puzzled, innocent","en":"Or was it one bottle?","es":"¿O era una botella?"},
+  {"id":"l3","who":["oliva"],"beat":1,"act":"alarmed","en":"It is growing!","es":"¡Está creciendo!"},
+  {"id":"l4","who":["tango"],"beat":2,"act":"playing an old man, funny","en":"Look! I am a grandpa!","es":"¡Miren! ¡Soy un abuelo!"},
+  {"id":"l5","who":["pip"],"beat":2,"act":"giggling","en":"And I am a sheep!","es":"¡Y yo soy una oveja!"},
+  {"id":"l6","who":["oliva"],"beat":2,"act":"worried, looking around","en":"Where is Bento?","es":"¿Dónde está Bento?"},
+  {"id":"l7","who":["bento"],"beat":3,"act":"blissful, slow","en":"The water is perfect.","es":"El agua está perfecta."},
+  {"id":"l8","who":["pip"],"beat":3,"act":"excited","en":"Make room for me!","es":"¡Háganme lugar!"}
+ ]
+}

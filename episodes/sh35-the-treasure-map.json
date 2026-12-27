@@ -1,0 +1,16 @@
+{
+ "id": "sh35-the-treasure-map",
+ "title": {"en":"The Treasure Map","es":"El mapa del tesoro"},
+ "cast": {"bento":["Algenib","very deep, very slow, warm, half asleep"],"tango":["Puck","young, breathless, eager"],"pip":["Leda","tiny, sweet, bubbling with excitement"],"oliva":["Kore","clever, elegant, dry"]},
+ "beats": [{"at":0,"name":"Map"},{"at":7,"name":"Steps"},{"at":14,"name":"Bento"},{"at":21,"name":"Treasure"}],
+ "lines": [
+  {"id":"l1","who":["pip"],"beat":0,"act":"thrilled, breathless","en":"I found a treasure map!","es":"¡Encontré un mapa del tesoro!"},
+  {"id":"l2","who":["tango"],"beat":0,"act":"amazed, delighted","en":"A real treasure?","es":"¿Un tesoro de verdad?"},
+  {"id":"l3","who":["oliva"],"beat":0,"act":"precise, in charge","en":"Ten steps, and we are there.","es":"Diez pasos y llegamos."},
+  {"id":"l4","who":["tango"],"beat":1,"act":"counting loudly while marching","en":"Eight, nine, ten!","es":"¡Ocho, nueve, diez!"},
+  {"id":"l5","who":["pip"],"beat":2,"act":"puzzled, funny","en":"The treasure is under Bento!","es":"¡El tesoro está debajo de Bento!"},
+  {"id":"l6","who":["oliva"],"beat":2,"act":"polite, impatient","en":"Bento, could you move?","es":"Bento, ¿te puedes mover?"},
+  {"id":"l7","who":["bento"],"beat":3,"act":"slow, calm, a little shy","en":"They are my oranges.","es":"Son mis naranjas."},
+  {"id":"l8","who":["tango"],"beat":3,"act":"overjoyed","en":"Best treasure ever!","es":"¡Es el mejor tesoro!"}
+ ]
+}
