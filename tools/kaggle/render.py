@@ -25,8 +25,13 @@ for name, args, env, lib in TRIES:
     try: gpu = subprocess.run("node tools/gpu.mjs", shell=True, cwd=W, capture_output=True, text=True, timeout=120, env={**os.environ, **env, "CHROME_ARGS": args})
     except subprocess.TimeoutExpired: print("TRY", name, "timeout"); continue
     print("TRY", name, gpu.returncode, gpu.stdout[-300:], gpu.stderr[-300:])
-    if not gpu.returncode: os.environ.update({**env, "CHROME_ARGS": args}); break
-else: sys.exit("NO GPU: Chrome is not using the graphics card")
+    if gpu.returncode: continue
+    # The card must also draw the approved look: a wrong light once made every video too dark.
+    try: look = subprocess.run("node tools/look-check.mjs", shell=True, cwd=W, capture_output=True, text=True, timeout=240, env={**os.environ, **env, "CHROME_ARGS": args})
+    except subprocess.TimeoutExpired: print("LOOK", name, "timeout"); continue
+    print("LOOK", name, look.returncode, look.stdout[-1500:], look.stderr[-500:])
+    if not look.returncode: os.environ.update({**env, "CHROME_ARGS": args}); break
+else: sys.exit("NO GOOD GRAPHICS: no real card, or it does not draw the approved look")
 clock("ready"); failed = []
 for vid, lang in JOBS:
     try: sh(f"node tools/render.mjs {vid} {lang}")
