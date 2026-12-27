@@ -1,0 +1,16 @@
+{
+ "id": "sh23-the-biggest-splash",
+ "title": {"en":"The Biggest Splash","es":"El charco más grande"},
+ "cast": {"bento":["Algenib","very deep, very slow, warm, half asleep"],"tango":["Puck","young, breathless, eager"],"pip":["Leda","tiny, sweet, bubbling with excitement"],"oliva":["Kore","clever, elegant, dry"]},
+ "beats": [{"at":0,"name":"Puddle"},{"at":7,"name":"Not a drop"},{"at":14,"name":"Bento"},{"at":21,"name":"My turn"}],
+ "lines": [
+  {"id":"l1","who":["pip"],"beat":0,"act":"thrilled","en":"Look, a puddle!","es":"¡Miren, un charco!"},
+  {"id":"l2","who":["tango"],"beat":0,"act":"eager, showing off","en":"My turn! Watch this!","es":"¡Me toca! ¡Miren esto!"},
+  {"id":"l3","who":["oliva"],"beat":1,"act":"proud, elegant, dry","en":"Not one drop.","es":"Ni una gota."},
+  {"id":"l4","who":["oliva"],"beat":1,"act":"superior, amused","en":"I am much too quick.","es":"Soy demasiado rápida."},
+  {"id":"l5","who":["bento"],"beat":2,"act":"very polite, slow","en":"May I try?","es":"¿Puedo probar?"},
+  {"id":"l6","who":["oliva"],"beat":2,"act":"flat, sudden worry","en":"Oh no.","es":"Ay, no."},
+  {"id":"l7","who":["pip"],"beat":3,"act":"shouting with joy","en":"That was the best one!","es":"¡Fue el mejor de todos!"},
+  {"id":"l8","who":["oliva"],"beat":3,"act":"giving in, playful, secretly happy","en":"Now it is my turn.","es":"Ahora me toca a mí."}
+ ]
+}

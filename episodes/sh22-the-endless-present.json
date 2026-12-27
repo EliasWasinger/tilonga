@@ -1,0 +1,16 @@
+{
+ "id": "sh22-the-endless-present",
+ "title": {"en":"The Endless Present","es":"El regalo sin fin"},
+ "cast": {"bento":["Algenib","very deep, very slow, warm, half asleep"],"tango":["Puck","young, breathless, eager"],"pip":["Leda","tiny, sweet, bubbling with excitement"],"oliva":["Kore","clever, elegant, dry"]},
+ "beats": [{"at":0,"name":"Huge"},{"at":7,"name":"Another box"},{"at":14,"name":"Empty"},{"at":21,"name":"Hug"}],
+ "lines": [
+  {"id":"l1","who":["pip"],"beat":0,"act":"bursting with excitement","en":"A present for Bento!","es":"¡Un regalo para Bento!"},
+  {"id":"l2","who":["oliva"],"beat":1,"act":"dry, puzzled","en":"Another box.","es":"Otra caja."},
+  {"id":"l3","who":["tango"],"beat":1,"act":"amazed, laughing","en":"And another one!","es":"¡Y otra más!"},
+  {"id":"l4","who":["pip"],"beat":1,"act":"whispering, thrilled","en":"This is the last one.","es":"Esta es la última."},
+  {"id":"l5","who":["bento"],"beat":2,"act":"slow, puzzled, gentle","en":"It is empty.","es":"Está vacía."},
+  {"id":"l6","who":["pip"],"beat":2,"act":"tender, very sure","en":"No! There is a hug inside!","es":"¡No! ¡Tiene un abrazo adentro!"},
+  {"id":"l7","who":["bento"],"beat":3,"act":"moved, warm, slow","en":"My favorite present.","es":"Mi regalo favorito."},
+  {"id":"l8","who":["oliva"],"beat":3,"act":"elegant, cosy, content","en":"I will keep the box.","es":"Yo me quedo con la caja."}
+ ]
+}

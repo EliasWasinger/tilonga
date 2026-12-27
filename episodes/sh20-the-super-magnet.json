@@ -1,0 +1,16 @@
+{
+ "id": "sh20-the-super-magnet",
+ "title": {"en":"The Super Magnet","es":"El superimán"},
+ "cast": {"bento":["Algenib","very deep, very slow, warm, half asleep"],"tango":["Puck","young, breathless, eager"],"pip":["Leda","tiny, sweet, bubbling with excitement"],"oliva":["Kore","clever, elegant, dry"]},
+ "beats": [{"at":0,"name":"Magnet"},{"at":7,"name":"Clang"},{"at":14,"name":"Too strong"},{"at":21,"name":"Switch"}],
+ "lines": [
+  {"id":"l1","who":["oliva"],"beat":0,"act":"proud inventor, elegant","en":"My new invention: a super magnet!","es":"Mi nuevo invento: ¡un superimán!"},
+  {"id":"l2","who":["pip"],"beat":0,"act":"curious, sweet","en":"What does it do?","es":"¿Y qué hace?"},
+  {"id":"l3","who":["tango"],"beat":1,"act":"startled, thrilled","en":"It caught a bucket!","es":"¡Atrapó una cubeta!"},
+  {"id":"l4","who":["oliva"],"beat":2,"act":"struggling, trying to stay elegant","en":"It is too strong!","es":"¡Es demasiado fuerte!"},
+  {"id":"l5","who":["tango"],"beat":2,"act":"shouting, alarmed and funny","en":"Turn it off, Oliva!","es":"¡Apágalo, Oliva!"},
+  {"id":"l6","who":["oliva"],"beat":2,"act":"hanging in the air, embarrassed","en":"I cannot reach the button!","es":"¡No alcanzo el botón!"},
+  {"id":"l7","who":["bento"],"beat":3,"act":"very calm, slow","en":"I found my spoon.","es":"Encontré mi cuchara."},
+  {"id":"l8","who":["pip"],"beat":3,"act":"giggling, very happy","en":"And the soup pot too!","es":"¡Y también la olla!"}
+ ]
+}

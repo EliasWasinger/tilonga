@@ -43,6 +43,12 @@
   {"id": "long04-shy-plant", "scene": "card", "size": "1920x1080", "parts": ["sh15-the-shy-plant", "sh19-the-strong-bubble", "sh16-the-slowest-race", "sh18-the-giant-hat", "sh17-the-big-yawn"]},
   {"id": "sh19-the-strong-bubble", "scene": "sh19-the-strong-bubble", "size": "1080x1920"},
   {"id": "sh16-the-slowest-race", "scene": "sh16-the-slowest-race", "size": "1080x1920"},
-  {"id": "sh17-the-big-yawn", "scene": "sh17-the-big-yawn", "size": "1080x1920"}
+  {"id": "sh17-the-big-yawn", "scene": "sh17-the-big-yawn", "size": "1080x1920"},
+  {"id": "sh24-the-giant-carrot", "scene": "sh24-the-giant-carrot", "size": "1080x1920"},
+  {"id": "sh23-the-biggest-splash", "scene": "sh23-the-biggest-splash", "size": "1080x1920"},
+  {"id": "long05-giant-carrot", "scene": "card", "size": "1920x1080", "parts": ["sh24-the-giant-carrot", "sh20-the-super-magnet", "sh22-the-endless-present", "sh21-the-copycat", "sh23-the-biggest-splash"]},
+  {"id": "sh20-the-super-magnet", "scene": "sh20-the-super-magnet", "size": "1080x1920"},
+  {"id": "sh22-the-endless-present", "scene": "sh22-the-endless-present", "size": "1080x1920"},
+  {"id": "sh21-the-copycat", "scene": "sh21-the-copycat", "size": "1080x1920"}
  ]
 }

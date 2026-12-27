@@ -1,0 +1,16 @@
+{
+ "id": "sh24-the-giant-carrot",
+ "title": {"en":"The Giant Carrot","es":"La zanahoria gigante"},
+ "cast": {"bento":["Algenib","very deep, very slow, warm, half asleep"],"tango":["Puck","young, breathless, eager"],"pip":["Leda","tiny, sweet, bubbling with excitement"],"oliva":["Kore","clever, elegant, dry"]},
+ "beats": [{"at":0,"name":"Leaves"},{"at":7,"name":"Pull"},{"at":14,"name":"Tiny"},{"at":21,"name":"Giant"}],
+ "lines": [
+  {"id":"l1","who":["tango"],"beat":0,"act":"amazed","en":"Look! A giant carrot!","es":"¡Miren! ¡Una zanahoria gigante!"},
+  {"id":"l2","who":["tango"],"beat":0,"act":"straining, out of breath","en":"It will not come out!","es":"¡No quiere salir!"},
+  {"id":"l3","who":["oliva"],"beat":1,"act":"commanding, dry","en":"We need more strength.","es":"Hace falta más fuerza."},
+  {"id":"l4","who":["pip"],"beat":1,"act":"heroic, tiny","en":"I can help!","es":"¡Yo ayudo!"},
+  {"id":"l5","who":["tango"],"beat":1,"act":"calling, straining","en":"Bento! Help us, please!","es":"¡Bento! ¡Ayúdanos, por favor!"},
+  {"id":"l6","who":["oliva"],"beat":2,"act":"flat, disappointed","en":"It is tiny.","es":"Es diminuta."},
+  {"id":"l7","who":["pip"],"beat":2,"act":"innocent, curious","en":"And this little one?","es":"¿Y esta chiquita?"},
+  {"id":"l8","who":["bento"],"beat":3,"act":"deeply satisfied, slow","en":"Now that is lunch.","es":"Eso sí es un almuerzo."}
+ ]
+}

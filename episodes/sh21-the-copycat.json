@@ -1,0 +1,17 @@
+{
+ "id": "sh21-the-copycat",
+ "title": {"en":"The Copycat","es":"El imitador"},
+ "cast": {"bento":["Algenib","very deep, very slow, warm, half asleep"],"tango":["Puck","young, breathless, eager"],"pip":["Leda","tiny, sweet, bubbling with excitement"],"oliva":["Kore","clever, elegant, dry"]},
+ "beats": [{"at":0,"name":"Hello"},{"at":7,"name":"Copy"},{"at":14,"name":"Everybody"},{"at":21,"name":"Bento"}],
+ "lines": [
+  {"id":"l1","who":["tango"],"beat":0,"act":"cheerful, stretching","en":"Good morning!","es":"¡Buenos días!"},
+  {"id":"l2","who":["pip"],"beat":0,"act":"imitating a big dog, cheeky","en":"Good morning!","es":"¡Buenos días!"},
+  {"id":"l3","who":["tango"],"beat":0,"act":"suspicious, amused","en":"Are you copying me?","es":"¿Me estás copiando?"},
+  {"id":"l4","who":["pip"],"beat":1,"act":"imitating a big dog, cheeky","en":"Are you copying me?","es":"¿Me estás copiando?"},
+  {"id":"l5","who":["oliva"],"beat":1,"act":"superior, dry","en":"I never copy anybody.","es":"Yo nunca copio a nadie."},
+  {"id":"l6","who":["tango"],"beat":2,"act":"excited challenge","en":"Then copy this!","es":"¡Entonces copien esto!"},
+  {"id":"l7","who":["bento"],"beat":2,"act":"slow, a little late, calm","en":"Wait for me.","es":"Espérenme."},
+  {"id":"l8","who":["pip"],"beat":3,"act":"delighted, inviting","en":"Now we all copy Bento!","es":"¡Ahora todos copiamos a Bento!"},
+  {"id":"l9","who":["tango"],"beat":3,"act":"friendly, speaking to the viewer","en":"Can you copy us?","es":"¿Y tú, puedes copiarnos?"}
+ ]
+}
