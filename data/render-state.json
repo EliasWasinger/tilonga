@@ -1,6 +1,6 @@
 {
- "jobs": [
-  "sh01-hide-and-seek-es"
- ],
- "tries": {}
+ "jobs": [],
+ "tries": {
+  "sh01-hide-and-seek-es": 1
+ }
 }
