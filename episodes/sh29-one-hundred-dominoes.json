@@ -1,0 +1,16 @@
+{
+ "id": "sh29-one-hundred-dominoes",
+ "title": {"en":"One Hundred Dominoes","es":"Cien fichas de dominó"},
+ "cast": {"bento":["Algenib","very deep, very slow, warm, half asleep"],"tango":["Puck","young, breathless, eager"],"pip":["Leda","tiny, sweet, bubbling with excitement"],"oliva":["Kore","clever, elegant, dry"]},
+ "beats": [{"at":0,"name":"Ready"},{"at":7,"name":"Tail"},{"at":14,"name":"Fall"},{"at":21,"name":"Again"}],
+ "lines": [
+  {"id":"l1","who":["tango"],"beat":0,"act":"proud, thrilled","en":"One hundred dominoes!","es":"¡Cien fichas de dominó!"},
+  {"id":"l2","who":["oliva"],"beat":0,"act":"tense whisper","en":"Nobody move.","es":"Que nadie se mueva."},
+  {"id":"l3","who":["pip"],"beat":0,"act":"tiny, hopeful","en":"Not even a little?","es":"¿Ni un poquito?"},
+  {"id":"l4","who":["oliva"],"beat":1,"act":"alarmed","en":"Tango! Your tail!","es":"¡Tango! ¡Tu cola!"},
+  {"id":"l5","who":["tango"],"beat":1,"act":"cheerful, not noticing","en":"My tail is happy!","es":"¡Mi cola está contenta!"},
+  {"id":"l6","who":["pip"],"beat":2,"act":"amazed, cheering","en":"Look at them go!","es":"¡Miren cómo caen!"},
+  {"id":"l7","who":["bento"],"beat":2,"act":"waking up, slow","en":"Is it over?","es":"¿Ya terminó?"},
+  {"id":"l8","who":["oliva"],"beat":3,"act":"determined, breathless, happy","en":"Again! From the beginning!","es":"¡Otra vez! ¡Desde el principio!"}
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "id": "sh28-the-little-robot",
+ "title": {"en":"The Little Robot","es":"El robotito"},
+ "cast": {"bento":["Algenib","very deep, very slow, warm, half asleep"],"tango":["Puck","young, breathless, eager"],"pip":["Leda","tiny, sweet, bubbling with excitement"],"oliva":["Kore","clever, elegant, dry"]},
+ "beats": [{"at":0,"name":"Robot"},{"at":7,"name":"Dance"},{"at":14,"name":"Tail"},{"at":21,"name":"Everybody"}],
+ "lines": [
+  {"id":"l1","who":["oliva"],"beat":0,"act":"puzzled, suspicious","en":"Did I build that?","es":"¿Eso lo construí yo?"},
+  {"id":"l2","who":["pip"],"beat":0,"act":"imitating a robot, flat and choppy, cute","en":"I am a robot. Beep, boop.","es":"Soy un robot. Bip, bup."},
+  {"id":"l3","who":["tango"],"beat":0,"act":"amazed, thrilled","en":"A real robot!","es":"¡Un robot de verdad!"},
+  {"id":"l4","who":["oliva"],"beat":1,"act":"commanding, testing","en":"Robot, dance!","es":"¡Robot, a bailar!"},
+  {"id":"l5","who":["bento"],"beat":2,"act":"slow, calm, observant","en":"The robot has a tail.","es":"El robot tiene cola."},
+  {"id":"l6","who":["pip"],"beat":2,"act":"imitating a robot, nervous","en":"Robots have tails. Beep.","es":"Los robots tienen cola. Bip."},
+  {"id":"l7","who":["tango"],"beat":2,"act":"surprised, laughing","en":"Pip! It was you!","es":"¡Pip! ¡Eras tú!"},
+  {"id":"l8","who":["pip"],"beat":3,"act":"delighted, inviting","en":"Now we are all robots!","es":"¡Ahora todos somos robots!"}
+ ]
+}

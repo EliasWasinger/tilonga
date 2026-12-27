@@ -1,0 +1,17 @@
+{
+ "id": "sh25-the-tickly-feather",
+ "title": {"en":"The Tickly Feather","es":"La pluma que da cosquillas"},
+ "cast": {"bento":["Algenib","very deep, very slow, warm, half asleep"],"tango":["Puck","young, breathless, eager"],"pip":["Leda","tiny, sweet, bubbling with excitement"],"oliva":["Kore","clever, elegant, dry"]},
+ "beats": [{"at":0,"name":"Try"},{"at":7,"name":"Oliva"},{"at":14,"name":"Bento"},{"at":21,"name":"Laugh"}],
+ "lines": [
+  {"id":"l1","who":["pip"],"beat":0,"act":"giggling, playful dare","en":"Try not to laugh!","es":"¡Intenten no reírse!"},
+  {"id":"l2","who":["tango"],"beat":0,"act":"bragging, very sure","en":"Easy! I never laugh!","es":"¡Fácil! ¡Yo nunca me río!"},
+  {"id":"l3","who":["tango"],"beat":0,"act":"laughing hard, begging","en":"Stop! Stop! It tickles!","es":"¡Basta, basta! ¡Me hace cosquillas!"},
+  {"id":"l4","who":["oliva"],"beat":1,"act":"superior, elegant","en":"A cat can control herself.","es":"Una gata sabe controlarse."},
+  {"id":"l5","who":["oliva"],"beat":1,"act":"recovering her dignity, dry","en":"That was a sneeze.","es":"Eso fue un estornudo."},
+  {"id":"l6","who":["pip"],"beat":2,"act":"excited, mischievous","en":"Now it is your turn, Bento!","es":"¡Ahora te toca a ti, Bento!"},
+  {"id":"l7","who":["bento"],"beat":2,"act":"very calm, slow, puzzled","en":"What are you doing?","es":"¿Qué están haciendo?"},
+  {"id":"l8","sound":true,"who":["bento"],"beat":3,"act":"an enormous, deep, slow, happy belly laugh","en":"Ho! Ho! Ho! Ho!","es":"¡Jo! ¡Jo! ¡Jo! ¡Jo!"},
+  {"id":"l9","who":["bento"],"beat":3,"act":"polite, slow, delighted","en":"Again, please.","es":"Otra vez, por favor."}
+ ]
+}

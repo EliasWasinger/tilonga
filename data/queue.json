@@ -49,6 +49,12 @@
   {"id": "long05-giant-carrot", "scene": "card", "size": "1920x1080", "parts": ["sh24-the-giant-carrot", "sh20-the-super-magnet", "sh22-the-endless-present", "sh21-the-copycat", "sh23-the-biggest-splash"]},
   {"id": "sh20-the-super-magnet", "scene": "sh20-the-super-magnet", "size": "1080x1920"},
   {"id": "sh22-the-endless-present", "scene": "sh22-the-endless-present", "size": "1080x1920"},
-  {"id": "sh21-the-copycat", "scene": "sh21-the-copycat", "size": "1080x1920"}
+  {"id": "sh21-the-copycat", "scene": "sh21-the-copycat", "size": "1080x1920"},
+  {"id": "sh28-the-little-robot", "scene": "sh28-the-little-robot", "size": "1080x1920"},
+  {"id": "sh29-one-hundred-dominoes", "scene": "sh29-one-hundred-dominoes", "size": "1080x1920"},
+  {"id": "long06-little-robot", "scene": "card", "size": "1920x1080", "parts": ["sh28-the-little-robot", "sh25-the-tickly-feather", "sh29-one-hundred-dominoes", "sh26-the-bouncy-shoes", "sh27-the-ball-of-wool"]},
+  {"id": "sh25-the-tickly-feather", "scene": "sh25-the-tickly-feather", "size": "1080x1920"},
+  {"id": "sh26-the-bouncy-shoes", "scene": "sh26-the-bouncy-shoes", "size": "1080x1920"},
+  {"id": "sh27-the-ball-of-wool", "scene": "sh27-the-ball-of-wool", "size": "1080x1920"}
  ]
 }

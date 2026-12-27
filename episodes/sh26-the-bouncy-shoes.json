@@ -1,0 +1,16 @@
+{
+ "id": "sh26-the-bouncy-shoes",
+ "title": {"en":"The Bouncy Shoes","es":"Los zapatos saltarines"},
+ "cast": {"bento":["Algenib","very deep, very slow, warm, half asleep"],"tango":["Puck","young, breathless, eager"],"pip":["Leda","tiny, sweet, bubbling with excitement"],"oliva":["Kore","clever, elegant, dry"]},
+ "beats": [{"at":0,"name":"Shoes"},{"at":7,"name":"Boing"},{"at":14,"name":"Stop"},{"at":21,"name":"Bento"}],
+ "lines": [
+  {"id":"l1","who":["oliva"],"beat":0,"act":"proud inventor","en":"My bouncy shoes are ready!","es":"¡Mis zapatos saltarines están listos!"},
+  {"id":"l2","who":["tango"],"beat":0,"act":"eager, breathless","en":"Can I try them?","es":"¿Puedo probarlos?"},
+  {"id":"l3","who":["tango"],"beat":1,"act":"overjoyed, shouting from the air","en":"I can fly!","es":"¡Puedo volar!"},
+  {"id":"l4","who":["pip"],"beat":1,"act":"cheering, bubbling","en":"Higher! Higher!","es":"¡Más alto! ¡Más alto!"},
+  {"id":"l5","who":["tango"],"beat":2,"act":"a little worried, funny","en":"How do I stop?","es":"¿Cómo se frena?"},
+  {"id":"l6","who":["oliva"],"beat":2,"act":"dry, slightly embarrassed","en":"I did not invent that yet.","es":"Eso todavía no lo inventé."},
+  {"id":"l7","who":["tango"],"beat":3,"act":"relieved, grateful","en":"Thank you, Bento!","es":"¡Gracias, Bento!"},
+  {"id":"l8","who":["bento"],"beat":3,"act":"very slow, quietly amazed","en":"Look. I am flying.","es":"Miren. Estoy volando."}
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "id": "sh27-the-ball-of-wool",
+ "title": {"en":"The Ball of Wool","es":"El ovillo de lana"},
+ "cast": {"bento":["Algenib","very deep, very slow, warm, half asleep"],"tango":["Puck","young, breathless, eager"],"pip":["Leda","tiny, sweet, bubbling with excitement"],"oliva":["Kore","clever, elegant, dry"]},
+ "beats": [{"at":0,"name":"Ball"},{"at":7,"name":"Dignity"},{"at":14,"name":"Chase"},{"at":21,"name":"Cozy"}],
+ "lines": [
+  {"id":"l1","who":["tango"],"beat":0,"act":"curious","en":"What is that?","es":"¿Qué es eso?"},
+  {"id":"l2","who":["pip"],"beat":0,"act":"delighted","en":"A ball of wool!","es":"¡Un ovillo de lana!"},
+  {"id":"l3","who":["oliva"],"beat":1,"act":"superior, trying hard not to look","en":"I do not play with wool.","es":"Yo no juego con lana."},
+  {"id":"l4","who":["tango"],"beat":1,"act":"teasing, amused","en":"Are you sure?","es":"¿Estás segura?"},
+  {"id":"l5","who":["oliva"],"beat":2,"act":"wild, thrilled, running","en":"It is mine! All mine!","es":"¡Es mío! ¡Todo mío!"},
+  {"id":"l6","who":["pip"],"beat":2,"act":"surprised, giggling","en":"We cannot move!","es":"¡No podemos movernos!"},
+  {"id":"l7","who":["bento"],"beat":3,"act":"cozy, sleepy, slow","en":"How cozy.","es":"Qué calentito."},
+  {"id":"l8","who":["oliva"],"beat":3,"act":"out of breath, pretending dignity","en":"I was only checking it.","es":"Solo lo estaba revisando."}
+ ]
+}
