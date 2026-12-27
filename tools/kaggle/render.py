@@ -18,7 +18,8 @@ def show(c): print("$", c, "\n", subprocess.run(c, shell=True, capture_output=Tr
 show("nvidia-smi --query-gpu=name,driver_version --format=csv,noheader; ldconfig -p | grep -iE 'nvidia.*(egl|glx|glvk|glcore)|(egl|glx|glvk|glcore).*nvidia|libvulkan'; ls /dev/dri /dev/nvidia* /usr/share/vulkan/icd.d /etc/vulkan/icd.d /usr/share/glvnd/egl_vendor.d 2>/dev/null")
 E, V = {"__EGL_VENDOR_LIBRARY_FILENAMES": EGL}, {"VK_ICD_FILENAMES": VK, "VK_DRIVER_FILES": VK}
 VULKAN = "--no-sandbox --use-angle=vulkan --enable-features=Vulkan --disable-vulkan-surface --ignore-gpu-blocklist"
-TRIES = [(f"vulkan {lib}", VULKAN, {**E, **V}, lib) for lib in ("libGLX_nvidia.so.0", "libEGL_nvidia.so.0")] + [("egl", "--no-sandbox --use-gl=angle --use-angle=gl-egl --ignore-gpu-blocklist", E, None), ("gles", "--no-sandbox --use-gl=angle --use-angle=gles-egl --ignore-gpu-blocklist", E, None)]
+# Plain EGL goes first: on the T4 it is the one that keeps the reflected light (cloud test of 2026-12-27).
+TRIES = [("egl", "--no-sandbox --use-gl=angle --use-angle=gl-egl --ignore-gpu-blocklist", E, None), ("gles", "--no-sandbox --use-gl=angle --use-angle=gles-egl --ignore-gpu-blocklist", E, None)] + [(f"vulkan {lib}", VULKAN, {**E, **V}, lib) for lib in ("libGLX_nvidia.so.0", "libEGL_nvidia.so.0")]
 # Without the real GPU each picture takes about a minute: stop at once instead of burning the weekly quota.
 for name, args, env, lib in TRIES:
     if lib: json.dump({"file_format_version": "1.0.0", "ICD": {"library_path": lib, "api_version": "1.3.0"}}, open(VK, "w"))
