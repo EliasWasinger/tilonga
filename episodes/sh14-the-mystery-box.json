@@ -7,7 +7,7 @@
   {"id":"l1","who":["pip"],"beat":0,"act":"curious, whispering loudly","en":"What is in the box?","es":"¿Qué hay en la caja?"},
   {"id":"l2","who":["tango"],"beat":0,"act":"startled","en":"It moved!","es":"¡Se movió!"},
   {"id":"l3","who":["oliva"],"beat":1,"act":"superior, eyes closed","en":"Boxes do not walk.","es":"Las cajas no caminan."},
-  {"id":"l4","who":["pip"],"beat":1,"act":"very matter of fact","en":"This one does.","es":"Esta sí camina."},
+  {"id":"l4","who":["pip"],"beat":1,"act":"very matter of fact","en":"This one walks!","es":"Esta sí camina."},
   {"id":"l5","who":["tango"],"beat":2,"act":"brave voice, shaking a little","en":"Come out, monster!","es":"¡Sal de ahí, monstruo!"},
   {"id":"l6","who":["bento"],"beat":2,"act":"whispering, slow","en":"I am hiding.","es":"Estoy escondido."},
   {"id":"l7","who":["oliva"],"beat":2,"act":"puzzled, dry","en":"Hiding from who?","es":"¿Escondido de quién?"},
