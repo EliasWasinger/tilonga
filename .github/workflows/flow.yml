@@ -1,5 +1,5 @@
 name: Flow
-# The whole line: missing voices -> render on a Kaggle GPU -> checks -> upload with a release time. Each pass does what it can and ends.
+# The whole line: missing voices -> listen to them -> render on a Kaggle GPU -> checks -> upload with a release time. Each pass does what it can and ends.
 # The schedule stays asleep until the repository variable AUTO is "true", and nothing is uploaded unless AUTO_PUBLISH is also "true".
 # Secrets: GEMINI_API_KEY, KAGGLE_API_TOKEN, YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET, YOUTUBE_REFRESH_TOKEN.
 on:
@@ -32,6 +32,13 @@ jobs:
         run: |
           set -o pipefail
           for lang in es en; do ids=$(node tools/flow.mjs status | sed -n "s/^\\([a-z0-9-]*\\) $lang: voices.*/\\1/p" | paste -sd, -); [ -z "$ids" ] || node tools/voices.mjs "$ids" "$lang" || exit 1; done
+      # Each line is compared with the script before anything is rendered: a take cut in the wrong place puts words in the wrong line.
+      - name: Listen
+        id: listen
+        if: ${{ !inputs.test }}
+        continue-on-error: true
+        env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}" }
+        run: node tools/hear.mjs pending
       - name: Render
         id: render
         continue-on-error: true
@@ -62,6 +69,6 @@ jobs:
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add voices data; git diff --cached --quiet || { git commit -qm "chore: voices and state [skip ci]"; git pull -q --rebase --autostash; git push -q; }
       - name: Report failures
-        if: steps.voices.outcome == 'failure' || steps.render.outcome == 'failure'
+        if: steps.voices.outcome == 'failure' || steps.listen.outcome == 'failure' || steps.render.outcome == 'failure'
         run: |
-          echo "::error::voices ${{ steps.voices.outcome }}, render ${{ steps.render.outcome }} (the next pass tries again)"; exit 1
+          echo "::error::voices ${{ steps.voices.outcome }}, listening ${{ steps.listen.outcome }}, render ${{ steps.render.outcome }} (the next pass tries again)"; exit 1

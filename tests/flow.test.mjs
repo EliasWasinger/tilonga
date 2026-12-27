@@ -7,3 +7,7 @@ test('every queued video has clean titles in one language', () => { for (const i
 test('subtitles never overlap and hide the acting notes', () => { const t = srt(it.id, 'en', [{ key: 'l3-bento', at: 1, len: 2 }, { key: 'l4-leo', at: 3.1, len: 1 }]); assert.match(t, /00:00:01,000 --> 00:00:03,060\nNo\. You see a lamp\./); assert.ok(!/</.test(t)); });
 
 test('a long video never asks for voices of its own', () => { const long = { id: 'long01-crazy-day', scene: 'card', parts: ['sh04-the-toast-machine'] }; assert.notEqual(stage(long, 'en', () => false, {}), 'voices'); assert.notEqual(stage(long, 'xx', () => false, {}), 'voices'); });
+
+import { alike } from '../tools/hear.mjs';
+test('a line that says other words is found, small hearing mistakes are not', () => { assert.ok(alike('Very round.', 'I lost my orange.', 'en') < .7); assert.ok(alike('Uno, dos,', 'Uno, dos, tres... ¡estatuas!', 'es') < .7); assert.ok(alike('1 2 3 statues', 'One, two, three... statues!', 'en') > .9); assert.ok(alike('¿Pinto se movió?', '¿Bento se movió?', 'es') > .7); });
+test('voices recorded again have to be heard again', () => { const q = Q.items.find(i => !i.parts), dir = 'voices/' + q.id + '/es/heard.json', old = fs.readFileSync(dir, 'utf8'); try { fs.writeFileSync(dir, JSON.stringify({ files: 'x' })); assert.equal(stage(q, 'es', () => false, {}), 'listen'); } finally { fs.writeFileSync(dir, old); } });
