@@ -6,6 +6,7 @@ on:
       action: { type: choice, options: [read, old-videos, setup, reschedule, hide-old-playlist, ears], default: read }
       privacy: { type: choice, options: [private, public], default: private }
       apply: { type: boolean, default: false }
+      ids: { description: "ears: stories to listen to, e.g. sh05-the-big-sneeze:es sh06-statues", type: string, default: "" }
 permissions: { contents: write }
 concurrency: { group: flow, cancel-in-progress: false }
 jobs:
@@ -32,6 +33,6 @@ jobs:
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data; git diff --cached --quiet || { git commit -qm "chore: new release times [skip ci]"; git pull -q --rebase; git push -q; }
       - if: inputs.action == 'ears'
-        env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}" }
+        env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", IDS: "${{ inputs.ids }}" }
         run: |
-          for x in sh03-the-brave-dog:en sh04-the-toast-machine:es sh04-the-toast-machine:en; do node tools/ears.mjs $x > /tmp/$x.txt 2>&1 & done; wait; cat /tmp/sh0*.txt
+          read -ra ids <<< "$IDS"; for x in "${ids[@]}"; do [[ "$x" =~ ^[a-z0-9-]+(:(es|en))?$ ]] || exit 1; node tools/ears.mjs "$x" || echo "FAILED $x"; done
