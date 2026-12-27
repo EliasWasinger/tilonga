@@ -11,6 +11,14 @@ def save(s): json.dump(s, open(STATE, "w"), indent=1)
 def passed(key):
     try: return json.load(open(f"{FINAL}/{key}.json"))["pass"]
     except (OSError, ValueError, KeyError): return False
+def show_log(folder=FINAL, lines=60):
+    """The end of the notebook log, which Kaggle saves as a JSON list of {data} pieces."""
+    for f in os.listdir(folder):
+        if not f.endswith(".log"): continue
+        t = open(f"{folder}/{f}", encoding="utf-8", errors="replace").read()
+        try: t = "".join(x.get("data", "") for x in json.loads(t))
+        except ValueError: pass
+        print("KAGGLE LOG"); print(*("K| " + l[:300] for l in t.replace("\r", "\n").split("\n")[-lines:] if l.strip()), sep="\n")
 def decide(state, wanted, status):
     """What to do now: ("running", []), ("collect", jobs) or ("start", jobs). A video that failed 3 times waits for a person."""
     if state["jobs"]:
@@ -30,6 +38,7 @@ def main(wanted):
         for k in jobs: s["tries"].pop(k, None) if k in good else s["tries"].__setitem__(k, s["tries"].get(k, 0) + 1)
         s["jobs"] = []; save(s); print("collected", *good)
         for k in set(jobs) - set(good): print(f"::error::{k} did not render, try {s['tries'][k]} of 3 (log in the Kaggle notebook {KERNEL})")
+        if len(good) < len(jobs): show_log()
         sys.exit(0 if len(good) == len(jobs) else 1)
     if act == "start":
         os.makedirs("k/data", exist_ok=True); os.makedirs("k/run", exist_ok=True)
