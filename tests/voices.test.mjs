@@ -1,0 +1,4 @@
+import test from 'node:test'; import assert from 'node:assert/strict'; import { takes } from '../tools/voices.mjs';
+const ep = (id, n) => ({ id, cast: { pip: ['Leda', 'tiny'] }, lines: Array.from({ length: n }, (_, i) => ({ id: 'l' + (i + 1), who: ['pip'], es: 'hola', en: 'hi' })) });
+test('one take covers several stories', () => { const t = takes([ep('a', 2), ep('b', 3)], 'es', () => false); assert.equal(t.length, 1); assert.deepEqual(t[0].lines.map(l => l.file), ['a/es/l1-pip', 'a/es/l2-pip', 'b/es/l1-pip', 'b/es/l2-pip', 'b/es/l3-pip']); });
+test('recorded stories are left out and a long list is cut between stories', () => { assert.equal(takes([ep('a', 2)], 'es', () => true).length, 0); assert.deepEqual(takes([ep('a', 8), ep('b', 8)], 'es', () => false).map(t => t.lines.length), [8, 8]); });

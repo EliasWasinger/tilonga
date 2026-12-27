@@ -29,7 +29,7 @@ jobs:
         env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}" }
         run: |
           set -o pipefail
-          node tools/flow.mjs status | sed -n 's/^\([a-z0-9-]*\) \(..\): voices.*/\1 \2/p' | while read -r id lang; do node tools/voices.mjs "$id" "$lang" < /dev/null || exit 1; done
+          for lang in es en; do ids=$(node tools/flow.mjs status | sed -n "s/^\\([a-z0-9-]*\\) $lang: voices.*/\\1/p" | paste -sd, -); [ -z "$ids" ] || node tools/voices.mjs "$ids" "$lang" || exit 1; done
       - name: Render
         id: render
         continue-on-error: true

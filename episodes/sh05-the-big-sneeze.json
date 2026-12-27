@@ -10,6 +10,7 @@
   {"id":"l4","who":["bento"],"beat":2,"act":"the smallest, most polite sneeze in the world","en":"Ah... choo.","es":"Ah... chís."},
   {"id":"l5","who":["tango"],"beat":2,"act":"puzzled, almost offended","en":"That was it?","es":"¿Eso fue todo?"},
   {"id":"l6","who":["pip"],"beat":3,"act":"tiny nervous voice, nose tickling","en":"Uh-oh. My nose.","es":"Ay, ay. Mi nariz."},
-  {"id":"l7","who":["bento"],"beat":4,"act":"completely calm and kind","en":"Bless you.","es":"Salud."}
+  {"id":"l7","who":["bento"],"beat":4,"act":"completely calm and kind","en":"Bless you.","es":"Salud."},
+  {"id":"l8","who":["pip"],"beat":3,"act":"one gigantic explosive cartoon sneeze","en":"Aaa... CHOO!","es":"¡Aaa... CHÍS!"}
  ]
 }
