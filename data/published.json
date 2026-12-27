@@ -183,12 +183,14 @@
   "video_id": "93JHmsL0Cl4",
   "title": "The Cloud That Follows Tango! 🌧️ | Tilonga",
   "uploaded_at": "2026-12-27T19:55:22.940Z",
-  "publish_at": "2026-12-27T19:55:22.941Z"
+  "publish_at": "2026-12-27T19:55:22.941Z",
+  "captions": false
  },
  "sh13-the-seesaw-en": {
   "video_id": "NWA1IrpYjEk",
   "title": "Three Friends vs One Capybara! 🦋 | Tilonga",
   "uploaded_at": "2026-12-27T19:55:27.481Z",
-  "publish_at": "2026-12-27T19:55:27.481Z"
+  "publish_at": "2026-12-27T19:55:27.481Z",
+  "captions": false
  }
 }
