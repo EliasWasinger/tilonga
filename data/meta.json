@@ -268,5 +268,65 @@
     "Tilonga"
    ]
   }
+ },
+ "sh08-the-lost-orange": {
+  "en": {
+   "title": "Where Is Bento's Orange? 🍊 | Tilonga",
+   "description": "Bento lost his orange. Everybody can see it... except Bento.\n\nTilonga: four animals live on the rooftops and look after the city."
+  },
+  "es": {
+   "title": "¿Dónde está la naranja de Bento? 🍊 | Tilonga",
+   "description": "Bento perdió su naranja. Todos la ven... menos Bento.\n\nTilonga: cuatro animales viven en los tejados y cuidan la ciudad."
+  },
+  "tags": {
+   "en": [
+    "cartoon",
+    "orange",
+    "funny animals",
+    "capybara",
+    "puppy",
+    "raccoon",
+    "Tilonga"
+   ],
+   "es": [
+    "dibujos animados",
+    "naranja",
+    "animales graciosos",
+    "carpincho",
+    "perrito",
+    "mapache",
+    "Tilonga"
+   ]
+  }
+ },
+ "sh09-the-echo": {
+  "en": {
+   "title": "Tango and the Very Strange Echo 📣 | Tilonga",
+   "description": "Tango says hello and the echo answers. But this echo has ears, a tail and a very bad memory.\n\nTilonga: four animals live on the rooftops and look after the city."
+  },
+  "es": {
+   "title": "Tango y el eco más raro del mundo 📣 | Tilonga",
+   "description": "Tango saluda y el eco contesta. Pero este eco tiene orejas, cola y muy mala memoria.\n\nTilonga: cuatro animales viven en los tejados y cuidan la ciudad."
+  },
+  "tags": {
+   "en": [
+    "cartoon",
+    "echo",
+    "funny animals",
+    "capybara",
+    "puppy",
+    "raccoon",
+    "Tilonga"
+   ],
+   "es": [
+    "dibujos animados",
+    "eco",
+    "animales graciosos",
+    "carpincho",
+    "perrito",
+    "mapache",
+    "Tilonga"
+   ]
+  }
  }
 }

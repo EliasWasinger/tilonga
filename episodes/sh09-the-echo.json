@@ -1,0 +1,17 @@
+{
+ "id": "sh09-the-echo",
+ "title": {"en":"The Echo","es":"El eco"},
+ "cast": {"tango":["Puck","young, breathless, eager"],"pip":["Leda","tiny, sweet, bubbling with excitement"],"oliva":["Kore","clever, elegant, dry"],"bento":["Algenib","very deep, very slow, warm, half asleep"]},
+ "beats": [{"at":0,"name":"Hello"},{"at":7,"name":"A strange echo"},{"at":14,"name":"Something hard"},{"at":23,"name":"The slow echo"}],
+ "lines": [
+  {"id":"l1","who":["tango"],"beat":0,"act":"calling out loud, playful","en":"Hello!","es":"¡Hola!"},
+  {"id":"l2","who":["pip"],"beat":0,"act":"imitating an echo, sing-song, hiding a giggle","en":"Hello!","es":"¡Hola!"},
+  {"id":"l3","who":["tango"],"beat":1,"act":"delighted, calling out loud","en":"I am Tango!","es":"¡Soy Tango!"},
+  {"id":"l4","who":["pip"],"beat":1,"act":"imitating an echo, proud, forgetting the game","en":"I am Pip!","es":"¡Soy Pip!"},
+  {"id":"l5","who":["tango"],"beat":1,"act":"puzzled, thinking aloud","en":"What a strange echo.","es":"Qué eco tan raro."},
+  {"id":"l6","who":["oliva"],"beat":2,"act":"amused, she knows the trick","en":"Try something harder.","es":"Prueba algo más difícil."},
+  {"id":"l7","who":["tango"],"beat":2,"act":"very fast tongue twister, proud","en":"Six slick, slippery seals!","es":"¡Tres tristes tigres tragaban trigo!"},
+  {"id":"l8","who":["pip"],"beat":2,"act":"lost, shy little voice","en":"Um... can you say that again?","es":"Eh... ¿me lo repites?"},
+  {"id":"l9","who":["bento"],"beat":3,"act":"extremely late echo, slow and happy","en":"Hello.","es":"Hola."}
+ ]
+}

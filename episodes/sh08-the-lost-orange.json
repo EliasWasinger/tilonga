@@ -1,0 +1,16 @@
+{
+ "id": "sh08-the-lost-orange",
+ "title": {"en":"The Lost Orange","es":"La naranja perdida"},
+ "cast": {"bento":["Algenib","very deep, very slow, warm, half asleep"],"tango":["Puck","young, breathless, eager"],"pip":["Leda","tiny, sweet, bubbling with excitement"],"oliva":["Kore","clever, elegant, dry"]},
+ "beats": [{"at":0,"name":"Lost"},{"at":6,"name":"The search"},{"at":13,"name":"Look up"},{"at":21,"name":"Found"}],
+ "lines": [
+  {"id":"l1","who":["bento"],"beat":0,"act":"slow, a little sad","en":"I lost my orange.","es":"Perdí mi naranja."},
+  {"id":"l2","who":["tango"],"beat":0,"act":"heroic alarm, a captain calling his team","en":"Everybody, search!","es":"¡Todos a buscar!"},
+  {"id":"l3","who":["pip"],"beat":1,"act":"very serious little detective","en":"Was it round?","es":"¿Era redonda?"},
+  {"id":"l4","who":["bento"],"beat":1,"act":"remembering it with love","en":"Very round.","es":"Muy redonda."},
+  {"id":"l5","who":["oliva"],"beat":2,"act":"patient, very dry","en":"Bento. Look up.","es":"Bento. Mira arriba."},
+  {"id":"l6","who":["bento"],"beat":2,"act":"slow, honest, looking at the sky","en":"I see a cloud.","es":"Veo una nube."},
+  {"id":"l7","who":["tango"],"beat":3,"act":"triumphant shout","en":"I found it!","es":"¡La encontré!"},
+  {"id":"l8","who":["bento"],"beat":3,"act":"gentle, shaking his head, completely sure","en":"Not that one. Mine was on my head.","es":"Esa no es. La mía estaba en mi cabeza."}
+ ]
+}
