@@ -1,0 +1,16 @@
+{
+ "id": "sh17-the-big-yawn",
+ "title": {"en":"The Big Yawn","es":"El gran bostezo"},
+ "cast": {"bento":["Algenib","very deep, very slow, warm, half asleep"],"tango":["Puck","young, breathless, eager"],"pip":["Leda","tiny, sweet, bubbling with excitement"],"oliva":["Kore","clever, elegant, dry"]},
+ "beats": [{"at":0,"name":"Not sleepy"},{"at":7,"name":"Catching"},{"at":14,"name":"Resist"},{"at":21,"name":"Good night"}],
+ "lines": [
+  {"id":"l1","who":["pip"],"beat":0,"act":"defiant, wide awake","en":"I am not sleepy!","es":"¡No tengo sueño!"},
+  {"id":"l2","who":["oliva"],"beat":0,"act":"warning, expert, dry","en":"Careful. Yawns are catching.","es":"Cuidado. Los bostezos se contagian."},
+  {"id":"l3","who":["tango"],"beat":1,"act":"proud, sure of himself","en":"I never yawn!","es":"¡Yo nunca bostezo!"},
+  {"id":"l4","who":["oliva"],"beat":1,"act":"superior, elegant","en":"I am stronger than a yawn.","es":"Soy más fuerte que un bostezo."},
+  {"id":"l5","who":["pip"],"beat":2,"act":"stubborn, funny","en":"I will not yawn! No, no, no!","es":"¡No voy a bostezar! ¡No, no, no!"},
+  {"id":"l6","who":["pip"],"beat":3,"act":"whispering, triumphant, sleepy","en":"I won. I was the last one.","es":"Gané. Fui el último."},
+  {"id":"l7","who":["bento"],"beat":3,"act":"half asleep, tender","en":"Good night, Pip.","es":"Buenas noches, Pip."},
+  {"id":"l8","who":["oliva"],"beat":3,"act":"sly, soft, speaking to the viewer","en":"And you? Did you yawn too?","es":"¿Y tú? ¿También bostezaste?"}
+ ]
+}

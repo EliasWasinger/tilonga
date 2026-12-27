@@ -1,0 +1,16 @@
+{
+ "id": "sh19-the-strong-bubble",
+ "title": {"en":"The Bubble That Would Not Pop","es":"La burbuja que no explota"},
+ "cast": {"bento":["Algenib","very deep, very slow, warm, half asleep"],"tango":["Puck","young, breathless, eager"],"pip":["Leda","tiny, sweet, bubbling with excitement"],"oliva":["Kore","clever, elegant, dry"]},
+ "beats": [{"at":0,"name":"Bubble"},{"at":7,"name":"Bounce"},{"at":14,"name":"Chair"},{"at":21,"name":"Magic word"}],
+ "lines": [
+  {"id":"l1","who":["pip"],"beat":0,"act":"proud, amazed","en":"Look at my bubble!","es":"¡Miren mi burbuja!"},
+  {"id":"l2","who":["tango"],"beat":0,"act":"eager, playful","en":"I will pop it!","es":"¡Yo la exploto!"},
+  {"id":"l3","who":["oliva"],"beat":1,"act":"superior, elegant","en":"Watch and learn.","es":"Miren y aprendan."},
+  {"id":"l4","who":["oliva"],"beat":1,"act":"hiding her embarrassment, dry","en":"I meant to do that.","es":"Eso fue a propósito."},
+  {"id":"l5","who":["bento"],"beat":2,"act":"pure comfort, slow","en":"Very comfortable.","es":"Muy cómoda."},
+  {"id":"l6","who":["tango"],"beat":2,"act":"puzzled, frustrated","en":"Why will it not pop?","es":"¿Por qué no explota?"},
+  {"id":"l7","who":["pip"],"beat":3,"act":"whispering politely, sweet","en":"Pop, please.","es":"Explota, por favor."},
+  {"id":"l8","who":["bento"],"beat":3,"act":"calm, wise, slow","en":"The magic word.","es":"La palabra mágica."}
+ ]
+}

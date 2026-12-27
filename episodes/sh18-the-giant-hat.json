@@ -1,0 +1,16 @@
+{
+ "id": "sh18-the-giant-hat",
+ "title": {"en":"The Giant Hat","es":"El sombrero gigante"},
+ "cast": {"bento":["Algenib","very deep, very slow, warm, half asleep"],"tango":["Puck","young, breathless, eager"],"pip":["Leda","tiny, sweet, bubbling with excitement"],"oliva":["Kore","clever, elegant, dry"]},
+ "beats": [{"at":0,"name":"Dark"},{"at":7,"name":"Walking hat"},{"at":14,"name":"Style"},{"at":21,"name":"Guest"}],
+ "lines": [
+  {"id":"l1","who":["tango"],"beat":0,"act":"confused, a little worried","en":"Who turned off the sun?","es":"¿Quién apagó el sol?"},
+  {"id":"l2","who":["pip"],"beat":0,"act":"laughing","en":"It is a giant hat!","es":"¡Es un sombrero gigante!"},
+  {"id":"l3","who":["pip"],"beat":1,"act":"curious, tiny voice in the dark","en":"Hello? Is anybody here?","es":"¿Hola? ¿Hay alguien aquí?"},
+  {"id":"l4","who":["oliva"],"beat":2,"act":"fashion model, very elegant","en":"It is a question of style.","es":"Es una cuestión de estilo."},
+  {"id":"l5","who":["oliva"],"beat":2,"act":"losing her dignity, calling out","en":"Come back here!","es":"¡Vuelve aquí!"},
+  {"id":"l6","who":["tango"],"beat":2,"act":"amazed, delighted","en":"It fits you!","es":"¡Te queda perfecto!"},
+  {"id":"l7","who":["bento"],"beat":3,"act":"slow, warm, a small secret","en":"I have a guest.","es":"Tengo un invitado."},
+  {"id":"l8","who":["pip"],"beat":3,"act":"melting with joy","en":"It has a hat too!","es":"¡Él también tiene sombrero!"}
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "id": "sh16-the-slowest-race",
+ "title": {"en":"The Slowest Race","es":"La carrera más lenta"},
+ "cast": {"bento":["Algenib","very deep, very slow, warm, half asleep"],"tango":["Puck","young, breathless, eager"],"pip":["Leda","tiny, sweet, bubbling with excitement"],"oliva":["Kore","clever, elegant, dry"]},
+ "beats": [{"at":0,"name":"Go"},{"at":7,"name":"Laps"},{"at":14,"name":"Tired"},{"at":21,"name":"Together"}],
+ "lines": [
+  {"id":"l1","who":["pip"],"beat":0,"act":"race starter, thrilled","en":"Ready, steady, go!","es":"En sus marcas, listos, ¡ya!"},
+  {"id":"l2","who":["tango"],"beat":0,"act":"jogging, cheering him on, breathless","en":"Come on, Bento! Run!","es":"¡Vamos, Bento! ¡Corre!"},
+  {"id":"l3","who":["bento"],"beat":0,"act":"completely calm, sincere","en":"I am running.","es":"Estoy corriendo."},
+  {"id":"l4","who":["tango"],"beat":1,"act":"panting, very proud","en":"I went there and back!","es":"¡Ya fui y volví!"},
+  {"id":"l5","who":["oliva"],"beat":1,"act":"bored referee, dry","en":"That is three laps.","es":"Ya van tres vueltas."},
+  {"id":"l6","who":["tango"],"beat":2,"act":"exhausted, sleepy","en":"I need a little rest.","es":"Necesito descansar un poquito."},
+  {"id":"l7","who":["bento"],"beat":3,"act":"kind, warm, slow","en":"We finish together.","es":"Llegamos juntos."},
+  {"id":"l8","who":["pip"],"beat":3,"act":"shouting with joy","en":"You both win!","es":"¡Ganaron los dos!"},
+  {"id":"l9","who":["tango"],"beat":3,"act":"suddenly full of energy","en":"Again! Again!","es":"¡Otra vez! ¡Otra vez!"}
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "id": "sh15-the-shy-plant",
+ "title": {"en":"The Shy Plant","es":"La planta tímida"},
+ "cast": {"bento":["Algenib","very deep, very slow, warm, half asleep"],"tango":["Puck","young, breathless, eager"],"pip":["Leda","tiny, sweet, bubbling with excitement"],"oliva":["Kore","clever, elegant, dry"]},
+ "beats": [{"at":0,"name":"Seed"},{"at":7,"name":"Wait"},{"at":14,"name":"Behind you"},{"at":21,"name":"Bloom"}],
+ "lines": [
+  {"id":"l1","who":["tango"],"beat":0,"act":"proud and excited","en":"I planted a seed!","es":"¡Planté una semilla!"},
+  {"id":"l2","who":["pip"],"beat":0,"act":"cheering it on, sweet","en":"Grow, little plant!","es":"¡Crece, plantita!"},
+  {"id":"l3","who":["oliva"],"beat":0,"act":"patient expert, dry","en":"Plants need time.","es":"Las plantas necesitan tiempo."},
+  {"id":"l4","who":["pip"],"beat":1,"act":"whispering, intrigued","en":"Did you hear that?","es":"¿Escucharon eso?"},
+  {"id":"l5","who":["tango"],"beat":1,"act":"disappointed, dramatic","en":"Nothing! It is not growing!","es":"¡Nada! ¡No crece nada!"},
+  {"id":"l6","who":["bento"],"beat":2,"act":"calm, slow, amused","en":"Look behind you.","es":"Miren detrás de ustedes."},
+  {"id":"l7","who":["pip"],"beat":2,"act":"very tender, soft","en":"Do not be shy. You are beautiful!","es":"No tengas vergüenza. ¡Eres hermosa!"},
+  {"id":"l8","who":["oliva"],"beat":3,"act":"amused, dry","en":"Now Tango is the shy one.","es":"Ahora el tímido es Tango."}
+ ]
+}
