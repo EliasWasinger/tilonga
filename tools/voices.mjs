@@ -1,6 +1,6 @@
 // Gemini TTS, with an acting note per line ("act") and sound tags such as <gasp>: node tools/voices.mjs <story[,story...]> [en,es] [who,who]   (needs GEMINI_API_KEY)
 // The free tier counts requests, not words (10 a day per model), so one take holds everything a character still has to say in all the stories given.
-import fs from 'node:fs'; import { split } from './split.mjs';
+import fs from 'node:fs'; import { split, pieces, align } from './split.mjs'; import { hear, alike } from './hear.mjs';
 // Only the main model: the lite one gives some characters (Tango in English) another voice. --lite allows it as a second choice.
 const ACC = { es: 'neutral Latin American Spanish', en: 'natural American English' }, MODELS = ['gemini-3.8-flash-tts', ...(process.argv.includes('--lite') ? ['gemini-3.8-flash-lite-tts'] : [])], MAX = 12, wait = ms => new Promise(r => setTimeout(r, ms));
 const dig = o => { if (!o || typeof o !== 'object') return; if (typeof o.data === 'string' && (o.type === 'audio' || /audio/.test(o.mime_type || ''))) return o.data; for (const v of Object.values(o)) { const f = dig(v); if (f) return f; } };
@@ -11,10 +11,12 @@ export function takes(eps, lang, done, only) { const by = {};
   // The take that the earliest story needs goes first: when the daily limit stops the work, whole stories are ready and not one character of all of them.
   const rank = t => eps.findIndex(e => t.lines[0].file.startsWith(`${e.id}/`));
   return Object.entries(by).flatMap(([k, l]) => { const [who, voice, notes] = k.split('|'); return l.map(lines => ({ who, voice, notes, lines })); }).sort((a, b) => rank(a) - rank(b)); }
+// More pauses than lines: listen to each piece to know where every line ends. Without the listening service the lengths decide, as before.
+export async function ends(b, texts, lang, listen = hear, ms = 1500) { const ps = pieces(b); if (ps.length <= texts.length) return; const said = []; try { for (const p of ps) { said.push(await listen(p, lang)); await wait(ms); } } catch (e) { console.log('  cut by length:', e.message); return; } console.log('  heard', JSON.stringify(said)); return align(said, texts, (s, t) => alike(s, t, lang)); }
 async function main([ids, langs = 'en,es', only]) { const eps = ids.split(',').map(id => JSON.parse(fs.readFileSync(`episodes/${id}.json`, 'utf8'))), spent = new Set();
   for (const lang of langs.split(',')) for (const t of takes(eps, lang, f => fs.existsSync(`voices/${f}.wav`), only?.split(','))) { let ok = false; for (const l of t.lines) fs.mkdirSync(`voices/${l.file}`.replace(/\/[^/]+$/, ''), { recursive: true });
     for (const model of MODELS) { if (spent.has(model)) continue; const t0 = Date.now(), r = await fetch('https://generativelanguage.googleapis.com/v1beta/interactions', { method: 'POST', headers: { 'x-goog-api-key': process.env.GEMINI_API_KEY, 'content-type': 'application/json' }, body: JSON.stringify({ model, input: [{ type: 'user_input', content: t.lines.map((l, i) => ({ type: 'text', text: l.text + (i < t.lines.length - 1 ? ' <long pause>' : ''), annotations: [{ type: 'speech_metadata', style: `cartoon acting, ${ACC[lang]}, ${t.notes}; ${l.act}` }] })) }], response_format: { type: 'audio', mime_type: 'audio/wav', sample_rate: 24000 }, generation_config: { speech_config: [{ voice: t.voice }] } }) });
       const b = await r.text(), d = r.ok && dig(JSON.parse(b)); console.log('TTS', lang, t.who, t.lines.length, 'lines', model, r.status, d ? 'ok' : b.slice(0, 160)); if (r.status === 429 && /per day/.test(b)) { spent.add(model); continue; } await wait(Math.max(0, 21000 - (Date.now() - t0)));
-      if (d) { try { split(Buffer.from(d, 'base64'), t.lines.map(l => ({ id: l.file, text: l.text.replace(/<[^>]+>/g, '') })), 'voices'); ok = true; break; } catch (e) { console.log('  ', e.message); } } }
+      if (d) { try { const take = Buffer.from(d, 'base64'), ls = t.lines.map(l => ({ id: l.file, text: l.text.replace(/<[^>]+>/g, '') })); split(take, ls, 'voices', await ends(take, ls.map(l => l.text), lang)); ok = true; break; } catch (e) { console.log('  ', e.message); } } }
     if (!ok) { console.error('no voice for', t.who, lang); process.exitCode = 1; } if (spent.size === MODELS.length) { console.error('daily free quota used up'); return; } } }
 if (process.argv[1]?.endsWith('voices.mjs')) await main(process.argv.slice(2));
