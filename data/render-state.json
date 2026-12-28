@@ -1,4 +1,9 @@
 {
- "jobs": [],
+ "jobs": [
+  "sh16-the-slowest-race-es",
+  "sh17-the-big-yawn-es",
+  "sh24-the-giant-carrot-es",
+  "sh23-the-biggest-splash-es"
+ ],
  "tries": {}
 }
