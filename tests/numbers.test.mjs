@@ -1,0 +1,2 @@
+import test from 'node:test'; import assert from 'node:assert/strict'; import { alike } from '../tools/hear.mjs';
+test('numbers written as digits are the same words', () => { for (const [said, text, l] of [['Yo pedí 12.', 'Yo pedí doce.', 'es'], ['8, 9, 10.', '¡Ocho, nueve, diez!', 'es'], ['Hmm. Bueno, 5 minutos.', 'Bueno. Cinco minutos.', 'es'], ['1, 2, 3!', 'One, two, three!', 'en'], ['I ordered 12.', 'I ordered twelve.', 'en']]) assert.ok(alike(said, text, l) >= .7, said); assert.ok(alike('8, 9, 10.', '¿Qué dijo?', 'es') < .7); });

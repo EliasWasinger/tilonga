@@ -11,8 +11,8 @@ export function chunks(pcm, gap = 22) {
   return out.filter(([a, b]) => b - a >= 6).map(([a, b]) => [Math.max(0, a - 5) * HOP * 2, Math.min(pcm.length, (b + 9) * HOP * 2)]);
 }
 // 0..1: how much of the line was heard. Spelling, accents and drawn-out sounds do not count.
-const NUM = { es: ['cero', 'uno', 'dos', 'tres'], en: ['zero', 'one', 'two', 'three'] };
-const plain = (t, lang) => t.toLowerCase().replace(/<[^>]+>/g, '').replace(/[0-3]/g, d => ` ${NUM[lang][d]} `).normalize('NFD').replace(/[^a-z ]/g, '').replace(/(.)\1+/g, '$1').replace(/ +/g, ' ').trim();
+const NUM = { es: 'cero uno dos tres cuatro cinco seis siete ocho nueve diez once doce trece catorce quince dieciseis diecisiete dieciocho diecinueve veinte'.split(' '), en: 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty'.split(' ') };
+const plain = (t, lang) => t.toLowerCase().replace(/<[^>]+>/g, '').replace(/\d+/g, d => ` ${NUM[lang][d] ?? d} `).normalize('NFD').replace(/[^a-z ]/g, '').replace(/(.)\1+/g, '$1').replace(/ +/g, ' ').trim();
 export function alike(said, text, lang = 'es') { const a = plain(said, lang), b = plain(text, lang); let row = Array.from({ length: b.length + 1 }, (_, i) => i); for (let i = 1; i <= a.length; i++) { const n = [i]; for (let j = 1; j <= b.length; j++) n[j] = Math.min(n[j - 1] + 1, row[j] + 1, row[j - 1] + (a[i - 1] !== b[j - 1])); row = n; } return 1 - row[b.length] / Math.max(a.length, b.length, 1); }
 const spent = new Set();
 export async function hear(pcm, lang) { const body = JSON.stringify({ contents: [{ parts: [{ inlineData: { mimeType: 'audio/wav', data: wav(pcm).toString('base64') } }, { text: `Transcribe this short ${lang === 'es' ? 'Spanish' : 'English'} cartoon line. Write only the words that are said, all of them, without comments.` }] }], generationConfig: { temperature: 0 } });
