@@ -7,6 +7,7 @@ on:
     inputs:
       publish: { description: "Upload checked videos now (they become public at their release time)", type: boolean, default: false }
       now: { description: "With publish: only publishes; everything that is ready goes public at once (no recording, no rendering)", type: boolean, default: false }
+      auto: { description: "Behave like a scheduled pass (used by clock.yml)", type: boolean, default: false }
       test: { description: "Only try the cloud render with this video, e.g. sh01-hide-and-seek-es (run again to collect it; kept in the release \"test\")", type: string, default: "" }
   schedule:
     - cron: "12 8 * * *" # soon after the free quotas renew (08:00 UTC)
@@ -15,8 +16,19 @@ on:
 permissions: { contents: write }
 concurrency: { group: flow, cancel-in-progress: false }
 jobs:
+  # GitHub drops many scheduled runs: clock.yml starts the passes, and any pass starts the clock again if it stopped.
+  clock:
+    if: vars.AUTO == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions: { actions: write }
+    env: { GH_TOKEN: "${{ github.token }}", GH_REPO: "${{ github.repository }}" }
+    steps:
+      - run: |
+          n=$(gh run list -w clock.yml -L 10 --json status --jq '[.[]|select(.status!="completed")]|length')
+          [ "$n" -gt 0 ] || gh workflow run clock.yml
   flow:
-    if: github.event_name == 'workflow_dispatch' || vars.AUTO == 'true'
+    if: (github.event_name == 'workflow_dispatch' && !inputs.auto) || vars.AUTO == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     env: { GH_TOKEN: "${{ github.token }}", GH_REPO: "${{ github.repository }}" }
@@ -26,15 +38,15 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - run: |
-          node --test tests/*.test.mjs && python3 tests/cloud_test.py && python3 tests/workflow_test.py && node tools/flow.mjs status
+          node --test tests/*.test.mjs && python3 tests/cloud_test.py && python3 tests/workflow_test.py && python3 tests/workflow_test.py .github/workflows/clock.yml && node tools/flow.mjs status
       - name: Kind of pass
         id: pass
-        if: github.event_name == 'schedule'
+        if: github.event_name == 'schedule' || inputs.auto
         run: node tools/pass.mjs | tee -a "$GITHUB_OUTPUT"
       # Recorded lines are kept, so a run stopped by the daily free quota goes on the next day.
       - name: Voices
         id: voices
-        if: ${{ !inputs.test && !inputs.now && (github.event_name != 'schedule' || steps.pass.outputs.main == 'true') }}
+        if: ${{ !inputs.test && !inputs.now && (!(github.event_name == 'schedule' || inputs.auto) || steps.pass.outputs.main == 'true') }}
         continue-on-error: true
         env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}" }
         run: |
@@ -66,12 +78,12 @@ jobs:
           if ls out/final/*.mp4 > /dev/null 2>&1; then node tools/flow.mjs store; fi
       - name: Publish
         id: publish
-        if: ${{ !cancelled() && !inputs.test && (inputs.publish || (github.event_name == 'schedule' && steps.pass.outputs.main == 'true' && vars.AUTO_PUBLISH == 'true')) }}
+        if: ${{ !cancelled() && !inputs.test && (inputs.publish || ((github.event_name == 'schedule' || inputs.auto) && steps.pass.outputs.main == 'true' && vars.AUTO_PUBLISH == 'true')) }}
         env:
           YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
           YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
-        run: node tools/flow.mjs check && node tools/flow.mjs publish ${{ (inputs.now || github.event_name == 'schedule') && '--now' || '' }}
+        run: node tools/flow.mjs check && node tools/flow.mjs publish ${{ (inputs.now || inputs.auto || github.event_name == 'schedule') && '--now' || '' }}
       - name: Save the state
         if: always()
         run: |

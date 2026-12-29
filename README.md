@@ -15,7 +15,7 @@ Original animated series drawn in code (three.js). See [PLAN.md](PLAN.md).
 `data/queue.json` lists the videos and the weekly release times (UTC). What each one needs is worked out from the files, so running a step twice never repeats it.
 
 1. **Voices**: `voices.mjs`, 10 free requests a day; what is missing goes on the next day.
-2. **Render**: on a Kaggle GPU (`tools/kaggle`, NOT TESTED YET) or on the PC with `node tools/flow.mjs pc --store`. About 3 minutes per video on an RTX 5060.
+2. **Render**: on a Kaggle GPU (`tools/kaggle`; sent again after 3 hours in the queue) or on the PC with `node tools/flow.mjs pc --store`. About 3 minutes per video on an RTX 5060.
 3. **Gate** (`gate.mjs`): distinct pictures, black or still stretches, size, length, loudness, every line heard, titles in one language. A video that fails is not stored or uploaded.
 4. **Storage**: private release `videos` (mp4, srt, report).
 5. **Upload**: private with a release time, made for kids, subtitles; refuses any channel not called like `channel_title`; takes over a video uploaded by a run that died.

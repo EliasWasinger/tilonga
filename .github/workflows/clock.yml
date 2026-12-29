@@ -1,0 +1,19 @@
+name: Clock
+# Starts a pass of flow.yml every hour, at about minute 6. The schedule of GitHub drops most runs, so this workflow starts itself again instead.
+# The environment "clock" has a wait timer of 55 minutes: the waiting costs no machine. It stops when the repository variable AUTO is not "true".
+on: { workflow_dispatch: {} }
+permissions: { actions: write }
+concurrency: { group: clock, cancel-in-progress: false }
+jobs:
+  tick:
+    if: vars.AUTO == 'true'
+    runs-on: ubuntu-latest
+    environment: clock
+    timeout-minutes: 15
+    env: { GH_TOKEN: "${{ github.token }}", GH_REPO: "${{ github.repository }}" }
+    steps:
+      - name: Next tick first, so an error in the pass never stops the clock
+        run: gh workflow run clock.yml
+      - run: |
+          s=$(( (6 - 10#$(date -u +%M) + 60) % 60 )); [ "$s" -gt 8 ] || sleep "${s}m"
+          gh workflow run flow.yml -f auto=true
