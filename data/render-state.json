@@ -1,8 +1,10 @@
 {
  "jobs": [
-  "sh32-the-flying-pancake-es",
-  "sh35-the-treasure-map-es"
+  "sh33-the-little-egg-es",
+  "sh30-the-other-snowman-es",
+  "long07-little-egg-es",
+  "sh32-the-flying-pancake-es"
  ],
  "tries": {},
- "started": 1798564894
+ "started": 1798578777
 }
