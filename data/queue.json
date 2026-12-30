@@ -1,6 +1,7 @@
 {
  "settings": {
   "channel_title": "Tilonga",
+  "max_per_day": 4,
   "slots": [
    {"lang": "es", "day": 0, "time": "21:00"},
    {"lang": "en", "day": 0, "time": "22:00"},
