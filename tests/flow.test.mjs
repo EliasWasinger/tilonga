@@ -12,3 +12,10 @@ import { alike } from '../tools/hear.mjs';
 test('a line that says other words is found, small hearing mistakes are not', () => { assert.ok(alike('Very round.', 'I lost my orange.', 'en') < .7); assert.ok(alike('Uno, dos,', 'Uno, dos, tres... ¡estatuas!', 'es') < .7); assert.ok(alike('1 2 3 statues', 'One, two, three... statues!', 'en') > .9); assert.ok(alike('¿Pinto se movió?', '¿Bento se movió?', 'es') > .7); });
 test('voices recorded again have to be heard again', () => { const q = Q.items.find(i => !i.parts), dir = 'voices/' + q.id + '/es/heard.json', old = fs.readFileSync(dir, 'utf8'); try { fs.writeFileSync(dir, JSON.stringify({ files: 'x' })); assert.equal(stage(q, 'es', () => false, {}), 'listen'); } finally { for (let n = 0; ; n++) try { fs.writeFileSync(dir, old); break; } catch (e) { if (n > 50) throw e; Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, 100); } } });
 test('the daily limit counts from 08:00 UTC, when the shared API units renew', () => { const log = { a: { uploaded_at: '2026-12-30T07:59:00Z' }, b: { uploaded_at: '2026-12-30T10:00:00Z' }, c: { uploaded_at: '2026-12-31T02:00:00Z' } }, at = t => roomToday(log, 4, Date.parse(t)); assert.equal(at('2026-12-31T07:59:00Z'), 2); assert.equal(at('2026-12-31T08:00:00Z'), 4); assert.equal(roomToday(log, 1, Date.parse('2026-12-31T03:00:00Z')), 0); });
+
+test('numbers written in digits are compared as words', async () => {
+  const { alike, words } = await import('../tools/hear.mjs');
+  assert.equal(words(100, 'es'), 'cien'); assert.equal(words(25, 'en'), 'twenty five'); assert.equal(words(342, 'es'), 'trescientos cuarenta y dos');
+  for (const said of ['100 dominoes', '100 Dominos']) assert.ok(alike(said, 'One hundred dominoes!', 'en') > .9, said);
+  assert.ok(alike('100 fichas', '¡Cien fichas!', 'es') > .9); assert.ok(alike('200 dominoes', 'Nobody move.', 'en') < .7);
+});
